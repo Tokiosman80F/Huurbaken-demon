@@ -9,6 +9,9 @@ import { Tenants } from "@/components/sections/tenants";
 import { TimeToSale } from "@/components/sections/time-to-sale";
 import { ValuationCalculator } from "@/components/sections/valuation-calculator";
 import { WhatWeBuy } from "@/components/sections/what-we-buy";
+import { pageMetadata } from "@/lib/metadata";
+
+export const generateMetadata = () => pageMetadata("home", "/");
 
 export default function Home() {
   return (

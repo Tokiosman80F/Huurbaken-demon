@@ -1,16 +1,12 @@
 import { ArrowLeftOutlined } from "@lineiconshq/free-icons";
-import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
-import { getTranslations } from "next-intl/server";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Icon } from "@/components/ui/icon";
 import { Link } from "@/i18n/navigation";
+import { pageMetadata } from "@/lib/metadata";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations("Metadata.thankYou");
-  return { title: t("title"), description: t("description"), robots: { index: false, follow: false } };
-}
+export const generateMetadata = () => pageMetadata("thankYou", "/thank-you", { robots: { index: false, follow: false } });
 
 export default function ThankYouPage() {
   const t = useTranslations("ThankYou");

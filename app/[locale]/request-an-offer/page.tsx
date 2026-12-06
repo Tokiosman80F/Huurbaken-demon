@@ -1,14 +1,10 @@
-import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import { Suspense } from "react";
 import { OfferForm } from "@/components/form/offer-form";
 import { Container } from "@/components/ui/container";
+import { pageMetadata } from "@/lib/metadata";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations("Metadata.requestOffer");
-  return { title: t("title"), description: t("description") };
-}
+export const generateMetadata = () => pageMetadata("requestOffer", "/request-an-offer");
 
 // The hero mini-form sends ?type=…&postcode=…; reading them is request-time, hence the Suspense.
 async function PrefilledForm({ searchParams }: { searchParams: PageProps<"/[locale]/request-an-offer">["searchParams"] }) {
