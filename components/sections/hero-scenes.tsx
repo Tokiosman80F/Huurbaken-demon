@@ -15,7 +15,7 @@ export function HeroScenes() {
 
   return (
     <figure className="mt-6 md:mt-4">
-      <div role="img" aria-label={t("Hero.imageAlt")} className="relative aspect-[1200/480] w-full">
+      <div role="img" aria-label={t("Hero.imageAlt")} className="hero-scenes relative aspect-[1200/480] w-full">
         <AnimatePresence initial={false}>
           <motion.svg
             key={i}

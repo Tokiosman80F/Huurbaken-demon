@@ -263,3 +263,22 @@
 @media (prefers-reduced-motion: reduce) {
   .hb-win, .hb-sold { animation: none; }
 }
+
+/* Hero scene people: standing ones sway, sitting ones breathe, walkers step. */
+.hb-p { transform-box: fill-box; transform-origin: 50% 100%; animation: hb-sway 4s ease-in-out infinite; }
+.hb-sit { animation-name: hb-breathe; animation-duration: 3s; }
+.hb-walk { animation-name: hb-step; animation-duration: 0.9s; }
+@keyframes hb-sway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes hb-breathe { 50% { transform: scaleY(1.035) rotate(-1deg); } }
+@keyframes hb-step { 25%, 75% { transform: translateY(-2px); } 50% { transform: translateY(0) rotate(1.5deg); } }
+
+/* Dark mode: night in the scenes. Everything dims, every window glows, the sky behind back windows goes dark. */
+:root[data-theme="dark"] .hero-scenes svg { filter: brightness(0.8) saturate(0.85); }
+:root[data-theme="dark"] .hero-scenes rect[fill="#CFE0D8"],
+:root[data-theme="dark"] .hero-scenes .hb-win { fill: #FCE7B8; animation: none; }
+:root[data-theme="dark"] .hero-scenes rect[fill="#E1EEE8"] { fill: #22333F; }
+:root[data-theme="dark"] .hero-scenes ellipse[fill="#FCE7B8"] { opacity: 0.85; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hb-p { animation: none; }
+}
