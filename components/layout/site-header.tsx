@@ -8,6 +8,7 @@ import { HeaderShell, MobileMenu, NavLink } from "./header-client";
 import { LanguageSwitch } from "./language-switch";
 import { Logo } from "./logo";
 import { navItems } from "./nav-items";
+import { ThemeToggle } from "./theme-toggle";
 
 export function SiteHeader() {
   const t = useTranslations("Header");
@@ -51,6 +52,7 @@ export function SiteHeader() {
               {phone}
             </a>
             <LanguageSwitch className="hidden lg:flex" />
+            <ThemeToggle />
             <Button asChild className="hidden sm:inline-flex">
               <Link href="/request-an-offer">{t("cta")}</Link>
             </Button>

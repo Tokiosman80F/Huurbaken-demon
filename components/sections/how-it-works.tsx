@@ -1,3 +1,5 @@
+"use client";
+
 import {
   CalendarDaysOutlined,
   CheckOutlined,
@@ -7,19 +9,22 @@ import {
   MapMarker1Outlined,
   StampOutlined,
 } from "@lineiconshq/free-icons";
+import { AnimatePresence, motion } from "motion/react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ArrowLink } from "@/components/ui/arrow-link";
 import { Container } from "@/components/ui/container";
 import { Icon } from "@/components/ui/icon";
+import { useCycle } from "@/lib/use-cycle";
 
 const stepIcons = [FilePencilOutlined, EuroOutlined, Home2Outlined, StampOutlined];
 const card = "glass rounded-[18px]";
 
-// Photo with glass cards that change per step; on the right the steps open one at a time
-// (CSS loop in globals.css, all open under reduced motion).
+// Photo with glass cards that change per step; on the right the active step opens (5 s each).
+// Under reduced motion: first card, all text open.
 export function HowItWorks() {
   const t = useTranslations("Steps");
+  const { i: active, reduced } = useCycle(4, 5000);
   const v = (k: string) => t(`visual.${k}` as "visual.s1.place");
 
   const visuals = [
@@ -73,29 +78,48 @@ export function HowItWorks() {
         <div className="relative h-[460px] overflow-hidden rounded-[28px] border border-border md:h-[600px] lg:col-span-6">
           <Image src="/images/buy-building.webp" alt="" fill sizes="(min-width: 1024px) 600px, 100vw" className="object-cover" />
           <div className="absolute inset-x-4 bottom-4 sm:inset-x-8 sm:bottom-8">
-            {visuals.map((node, i) => (
-              <div key={i} className="hiw-visual absolute inset-x-0 bottom-0">
-                {node}
-              </div>
-            ))}
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.div
+                key={active}
+                className="absolute inset-x-0 bottom-0"
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+              >
+                {visuals[active]}
+              </motion.div>
+            </AnimatePresence>
           </div>
         </div>
         <div className="lg:col-span-5 lg:col-start-8 lg:pt-12">
           <h2 className="max-w-[440px] text-[30px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[52px]">{t("title")}</h2>
           <ol className="mt-10 grid gap-6">
             {(["s1", "s2", "s3", "s4"] as const).map((k, i) => (
-              <li key={k} className="hiw-step grid grid-cols-[36px_1fr] gap-x-4">
+              <li key={k} className="grid grid-cols-[36px_1fr] gap-x-4">
                 <span className="flex size-9 items-center justify-center rounded-[10px] bg-border/70 text-heading">
                   <Icon icon={stepIcons[i]} size={18} />
                 </span>
                 <div className="relative border-b border-border pt-1 pb-6">
                   <h3 className="text-[20px] font-medium leading-snug">{t(`items.${k}.title`)}</h3>
-                  <div className="hiw-desc grid">
-                    <div className="min-h-0 overflow-hidden">
-                      <p className="pt-2 text-base leading-[1.5] text-muted-foreground">{t(`items.${k}.body`)}</p>
-                    </div>
-                  </div>
-                  <span aria-hidden className="hiw-progress absolute -bottom-px left-0 h-[2px] w-full bg-primary" />
+                  <motion.div
+                    initial={false}
+                    animate={reduced || i === active ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
+                    transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+                    className="overflow-hidden"
+                  >
+                    <p className="pt-2 text-base leading-[1.5] text-muted-foreground">{t(`items.${k}.body`)}</p>
+                  </motion.div>
+                  {i === active && !reduced && (
+                    <motion.span
+                      key={active}
+                      aria-hidden
+                      className="absolute -bottom-px left-0 h-[2px] w-full origin-left bg-primary"
+                      initial={{ scaleX: 0 }}
+                      animate={{ scaleX: 1 }}
+                      transition={{ duration: 5, ease: "linear" }}
+                    />
+                  )}
                 </div>
               </li>
             ))}

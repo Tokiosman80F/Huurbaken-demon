@@ -55,7 +55,8 @@
     "openMenu": "Menu openen",
     "menuTitle": "Menu",
     "closeMenu": "Menu sluiten",
-    "callUs": "Bel ons"
+    "callUs": "Bel ons",
+    "themeToggle": "Donkere modus"
   },
   "LanguageSwitch": {
     "label": "Taal",

@@ -55,7 +55,8 @@
     "openMenu": "Open menu",
     "menuTitle": "Menu",
     "closeMenu": "Close menu",
-    "callUs": "Call us"
+    "callUs": "Call us",
+    "themeToggle": "Dark mode"
   },
   "LanguageSwitch": {
     "label": "Language",

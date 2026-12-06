@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { locale as rootLocale } from "next/root-params";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { themeScript } from "@/components/layout/theme-toggle";
 import { MotionProvider } from "@/components/ui/motion";
 import { routing } from "@/i18n/routing";
 import { body, heading } from "../fonts";
@@ -23,7 +24,11 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
   if (!hasLocale(routing.locales, locale)) notFound();
 
   return (
-    <html lang={locale} className={`${heading.variable} ${body.variable}`}>
+    <html lang={locale} className={`${heading.variable} ${body.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Theme before first paint: no light flash for dark-mode visitors. */}
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>
         <NextIntlClientProvider>
           <MotionProvider>
