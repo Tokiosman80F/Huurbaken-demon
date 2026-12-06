@@ -162,9 +162,9 @@ const page = (file, title, body, active = "") => {
   }
   /* Stars: only at night. Two layers, the bigger one twinkles. */
   .stars, .stars::before, .stars::after { position: absolute; top: 0; left: 0; width: 1px; height: 1px; border-radius: 50%; background: transparent; display: none; }
-  .stars { box-shadow: ${starField(160, 1)}; }
-  .stars::after { content: ""; width: 2px; height: 2px; box-shadow: ${starField(40, 2)}; animation: twinkle 4s ease-in-out infinite alternate; }
-  .stars::before { content: ""; width: 4px; height: 4px; box-shadow: ${starField(14, 4)}; animation: twinkle 6s ease-in-out -2s infinite alternate; }
+  .stars { box-shadow: ${starField(70)}; }
+  .stars::after { content: ""; width: 2px; height: 2px; box-shadow: ${starField(18, 2)}; animation: twinkle 4s ease-in-out infinite alternate; }
+  .stars::before { content: ""; width: 4px; height: 4px; box-shadow: ${starField(6, 4)}; animation: twinkle 6s ease-in-out -2s infinite alternate; }
   @keyframes twinkle { from { opacity: 0.35; } to { opacity: 1; } }
   .sky { background: var(--color-muted); }
   @media (prefers-color-scheme: dark) {
