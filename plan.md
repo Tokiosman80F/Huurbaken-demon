@@ -28,7 +28,7 @@ Everything installed, configured and live on HTTPS before any section is built.
 | P1-13 | Environment | `.env.example` with every key, empty values; same keys set in Vercel | [ ] |
 | P1-14 | Repo and first deploy | GitHub repo pushed, Vercel project linked, `/nl` and `/en` live on HTTPS | [ ] |
 | P1-15 | Brand files | `/brand`: logo.svg, logo-mark.svg, logo-light.svg, favicon.svg, favicon.ico, apple-icon.png, colors.md, fonts.md, README.md; mark readable at 16 px | [x] |
-| P1-16 | Photos | Hero building + 6 situation photos from Unsplash/Pexels, optimised WebP in `public/images/`, credits listed for the README | [ ] |
+| P1-16 | Photos | Hero building + 6 situation photos from Unsplash/Pexels, optimised WebP in `public/images/`, credits listed for the README (`docs/photo-credits.md`) | [x] |
 
 ---
 
