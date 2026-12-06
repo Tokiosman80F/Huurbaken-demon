@@ -364,7 +364,7 @@ const pageHero = (title, lead, extra = "") => `
 // ---------- homepage ----------
 const reassuranceChips = () =>
   `<ul class="mt-4 flex flex-wrap justify-center gap-2">
-    ${m.OfferStart.reassurance.split(" · ").map((t) => `<li class="flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-medium text-heading">${icon("CheckOutlined", "size-4 text-primary")}${t}</li>`).join("")}
+    ${m.OfferStart.reassurance.split(" · ").map((t) => `<li class="flex items-center gap-2 rounded-full border border-border bg-background/75 px-4 py-2 text-sm font-medium text-heading backdrop-blur-sm">${icon("CheckOutlined", "size-4 text-primary")}${t}</li>`).join("")}
   </ul>`;
 
 // Centred hero; below it three cutaway scenes crossfade like a short looping video.
