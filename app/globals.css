@@ -20,7 +20,7 @@
   --accent: #e8f3ee; /* mint: highlight panels, selected cards */
   --accent-foreground: #121a17;
 
-  --sun: #fdf3d8; /* light yellow: a few highlight cards */
+  --sun: #fffaeb; /* light yellow: a few highlight cards */
   --muted: #f5f7f6; /* fog: alternate sections, inputs */
   --muted-foreground: #646c68; /* stone: captions, helper text */
 
@@ -49,7 +49,7 @@
     --accent: #173027; /* deep mint panel */
     --accent-foreground: #edf3f0;
 
-    --sun: #2c2716; /* deep warm panel */
+    --sun: #221f16; /* deep warm panel */
     --muted: #151e1a; /* night fog */
     --muted-foreground: #8e9b95;
 
@@ -220,3 +220,18 @@
     inset 0 0 0 1px rgb(255 255 255 / 0.12),
     inset 0 1px 12px rgb(255 255 255 / 0.12);
 }
+
+/* Worked example as a paper payment slip: scalloped tear edges top and bottom, faint paper tone. */
+.paper-slip {
+  --paper: #fffdf8;
+  background: var(--paper);
+  -webkit-mask:
+    radial-gradient(circle at 9px 0, transparent 6px, #000 6.5px) top / 18px 51% repeat-x,
+    radial-gradient(circle at 9px 100%, transparent 6px, #000 6.5px) bottom / 18px 51% repeat-x;
+  mask:
+    radial-gradient(circle at 9px 0, transparent 6px, #000 6.5px) top / 18px 51% repeat-x,
+    radial-gradient(circle at 9px 100%, transparent 6px, #000 6.5px) bottom / 18px 51% repeat-x;
+}
+.paper-slip-shadow { filter: drop-shadow(0 10px 18px rgb(18 26 23 / 0.08)) drop-shadow(0 1px 2px rgb(18 26 23 / 0.08)); }
+:root[data-theme="dark"] .paper-slip { --paper: #1a2420; }
+:root[data-theme="dark"] .paper-slip-shadow { filter: none; }
