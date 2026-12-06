@@ -51,12 +51,12 @@ The system copies Opendoor's discipline, not its colours: a white page, dark ink
 | Soft surface | Fog | `#F5F7F6` | Alternate section background, inputs |
 | Ink | Ink | `#121A17` | Headlines |
 | Body text | Slate | `#3D4743` | Paragraphs |
-| Muted | Stone | `#6B7570` | Captions, helper text |
+| Muted | Stone | `#646C68` | Captions, helper text |
 | Line | Mist | `#E3E8E5` | Borders, dividers |
 | Highlight | Beacon amber | `#F2B33D` | One marker only: the Huurbaken bar in the timeline, small badges |
 | Error | Brick | `#B3412E` | Form errors |
 
-White text on Huur green passes WCAG AA. Never put text on amber except ink.
+White text on Huur green passes WCAG AA. Never put text on amber except ink. Dark-mode values for every role are in the Brand identity doc.
 
 ### Type (Schibsted Grotesk headings, Hanken Grotesk body)
 

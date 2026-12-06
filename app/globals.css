@@ -2,10 +2,13 @@
 
 /*
  * Semantic tokens (shadcn-style). Components use these names only, never raw hex.
- * Brand palette (docs/Brand identity.md) maps onto roles here; a dark theme
- * would be a `.dark { ... }` block overriding the same variables.
+ * Brand palette (docs/Brand identity.md) maps onto roles here. Dark mode follows
+ * the visitor's system setting and overrides the same variables, so components
+ * never need `dark:` classes. Every text pair passes WCAG AA (4.5:1) in both modes.
  */
 :root {
+  color-scheme: light dark; /* native inputs, scrollbars follow the theme */
+
   --background: #ffffff; /* white */
   --foreground: #3d4743; /* slate: body text */
   --heading: #121a17; /* ink: headlines */
@@ -18,7 +21,7 @@
   --accent-foreground: #121a17;
 
   --muted: #f5f7f6; /* fog: alternate sections, inputs */
-  --muted-foreground: #6b7570; /* stone: captions, helper text */
+  --muted-foreground: #646c68; /* stone: captions, helper text */
 
   --highlight: #f2b33d; /* beacon amber: one marker only, ink text on it */
   --highlight-foreground: #121a17;
@@ -28,7 +31,35 @@
   --border: #e3e8e5; /* mist */
   --input: #e3e8e5;
   --ring: #0a6b50;
+}
 
+/* Dark: green-tinted night, never pure black. Huur green lightens so it reads as
+   text and carries dark text on buttons; amber stays the same single marker. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0e1512; /* night */
+    --foreground: #b8c4be; /* body text */
+    --heading: #edf3f0;
+
+    --primary: #4cc79b; /* huur green, lit */
+    --primary-hover: #72d6b1;
+    --primary-foreground: #0b1a14;
+
+    --accent: #173027; /* deep mint panel */
+    --accent-foreground: #edf3f0;
+
+    --muted: #151e1a; /* night fog */
+    --muted-foreground: #8e9b95;
+
+    --highlight: #f2b33d;
+    --highlight-foreground: #121a17;
+
+    --destructive: #f0806b;
+
+    --border: #27322d;
+    --input: #27322d;
+    --ring: #4cc79b;
+  }
 }
 
 @theme inline {

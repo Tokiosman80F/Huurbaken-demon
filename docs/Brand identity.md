@@ -33,12 +33,31 @@ Logo rules:
 | Soft surface | Fog | `#F5F7F6` |
 | Headlines | Ink | `#121A17` |
 | Body text | Slate | `#3D4743` |
-| Muted | Stone | `#6B7570` |
+| Muted | Stone | `#646C68` |
 | Line | Mist | `#E3E8E5` |
 | Highlight | Beacon amber | `#F2B33D` |
 | Error | Brick | `#B3412E` |
 
-This is the list for `/brand/colors.md` and the submission email. Opendoor's own blue (`#1941DD`) is deliberately not used.
+This is the list for `/brand/colors.md` and the submission email. Opendoor's own blue (`#1941DD`) is deliberately not used. Stone was darkened from `#6B7570` to `#646C68` so captions pass WCAG AA on Fog and Mint too.
+
+### Dark mode
+
+The site follows the visitor's system setting. The same roles get night values: a green-tinted dark, never pure black. Huur green is lightened so it reads as text, and buttons carry dark text on it. Every text pair passes WCAG AA (4.5:1).
+
+| Role | Light | Dark |
+| --- | --- | --- |
+| Canvas | White `#FFFFFF` | Night `#0E1512` |
+| Body text | Slate `#3D4743` | `#B8C4BE` |
+| Headlines | Ink `#121A17` | `#EDF3F0` |
+| Brand / action | Huur green `#0A6B50` | Lit green `#4CC79B` |
+| Action hover | Deep green `#08563F` | `#72D6B1` |
+| Text on action | White `#FFFFFF` | `#0B1A14` |
+| Brand tint | Mint `#E8F3EE` | Deep mint `#173027` |
+| Soft surface | Fog `#F5F7F6` | Night fog `#151E1A` |
+| Muted | Stone `#646C68` | `#8E9B95` |
+| Line | Mist `#E3E8E5` | `#27322D` |
+| Highlight | Beacon amber `#F2B33D` | unchanged, ink text |
+| Error | Brick `#B3412E` | `#F0806B` |
 
 ## Typography
 

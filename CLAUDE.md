@@ -44,10 +44,12 @@ White canvas, dark ink text, ONE saturated brand colour for every action, soft t
 | fog | #F5F7F6 | alternate sections, inputs |
 | ink | #121A17 | headlines |
 | slate | #3D4743 | body |
-| stone | #6B7570 | captions, helper text |
+| stone | #646C68 | captions, helper text |
 | mist | #E3E8E5 | borders |
 | amber | #F2B33D | ONE marker only (Huurbaken bar in timeline, tiny badges); only ink text on it |
 | brick | #B3412E | errors |
+
+Dark mode follows the system setting (`prefers-color-scheme`) by overriding the same tokens in `app/globals.css`, so components never need `dark:` classes: night #0E1512, body #B8C4BE, heading #EDF3F0, green #4CC79B (hover #72D6B1, dark text #0B1A14 on it), mint panel #173027, fog #151E1A, stone #8E9B95, mist #27322D, brick #F0806B, amber unchanged. Every text pair passes WCAG AA in both modes. Photos need no change; use `logo-light.svg` on dark.
 
 Type (desktop / mobile): hero 64/40 600 lh 1.05 tracking -2% · section 44/30 600 · card title 22/20 500 · lead 20/18 · body 17 lh 1.6 · caption 14 500 · big number 56/40 600 tabular.
 Layout: max width 1200, 12 cols, 24 gutter, text max 640 px; sections 120 px desktop / 72 mobile, alternate white and fog; radius 12 (inputs, buttons) and 20 (cards, photos); no shadows except sticky header after scroll.

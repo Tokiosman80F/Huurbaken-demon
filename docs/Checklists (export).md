@@ -37,6 +37,7 @@ Tick these off in order; the pre-submit QA list starts 2–3 hours before the de
 - [ ] Form errors show in the right language; going back keeps entered data
 - [ ] Every nav and footer link works in both languages
 - [ ] Tested at 360, 390, 768, 1024, 1440 px; no horizontal scroll anywhere
+- [ ] Every page checked in light and dark mode (system setting); logo, photos and form readable in both
 - [ ] Tested on a real phone over mobile data
 - [ ] Mobile menu opens, closes, traps focus; whole form usable by keyboard
 - [ ] Favicon shows in the browser tab; OG preview looks right when the link is pasted in a chat
