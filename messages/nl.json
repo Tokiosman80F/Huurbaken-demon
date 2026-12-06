@@ -50,8 +50,10 @@
       "about": "Over ons",
       "faq": "Vragen"
     },
+    "navLabel": "Hoofdnavigatie",
     "cta": "Vraag een bod aan",
     "openMenu": "Menu openen",
+    "menuTitle": "Menu",
     "closeMenu": "Menu sluiten",
     "callUs": "Bel ons"
   },

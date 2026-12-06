@@ -50,8 +50,10 @@
       "about": "About us",
       "faq": "FAQ"
     },
+    "navLabel": "Main navigation",
     "cta": "Get an offer",
     "openMenu": "Open menu",
+    "menuTitle": "Menu",
     "closeMenu": "Close menu",
     "callUs": "Call us"
   },

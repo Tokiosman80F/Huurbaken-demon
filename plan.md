@@ -40,7 +40,7 @@ Mobile first. Shared parts, then the homepage top to bottom, then the form, then
 
 | ID | Ticket | Done when | Status |
 | --- | --- | --- | --- |
-| P2-01 | Header | Sticky, logo, 4 links, phone, language switch, green CTA; shadow after 8 px scroll; burger opens a Sheet on mobile with focus trap | [ ] |
+| P2-01 | Header | Sticky, logo, 4 links, phone, language switch, green CTA; shadow after 8 px scroll; burger opens a Sheet on mobile with focus trap | [x] |
 | P2-02 | Language switch | Switches NL/EN and keeps the current page (translated slug) | [ ] |
 | P2-03 | Footer | Tagline, 3 link columns, contact block, Impressum, Privacy, language switch, © year, fictional-company line | [ ] |
 
