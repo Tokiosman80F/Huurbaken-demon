@@ -204,6 +204,13 @@
     inset 0 1px 10px rgb(255 255 255 / 0.95),
     inset 0 -6px 14px rgb(10 107 80 / 0.06);
 }
+.chip-glow-brand {
+  background-color: rgb(255 255 255 / 0.1);
+  backdrop-filter: blur(6px);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.35),
+    inset 0 1px 12px rgb(255 255 255 / 0.3);
+}
 :root[data-theme="dark"] .chip-glow {
   background-color: rgb(255 255 255 / 0.04);
   box-shadow:

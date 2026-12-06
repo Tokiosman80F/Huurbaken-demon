@@ -71,15 +71,16 @@ export function OfferStart({ dark = false, className }: { dark?: boolean; classN
 }
 
 // Reassurance chips: no border, a soft white glow from inside.
-export function ReassuranceChips({ className }: { className?: string }) {
+// `dark`: white glass on the green CTA panel.
+export function ReassuranceChips({ className, dark }: { className?: string; dark?: boolean }) {
   const t = useTranslations("OfferStart");
   return (
     <ul className={cn("mt-5 flex flex-wrap justify-center gap-2", className)}>
       {t("reassurance")
         .split(" · ")
         .map((item) => (
-          <li key={item} className="chip-glow flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-heading">
-            <Icon icon={CheckOutlined} size={16} className="text-primary" />
+          <li key={item} className={cn("flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium", dark ? "chip-glow-brand text-white" : "chip-glow text-heading")}>
+            <Icon icon={CheckOutlined} size={16} className={dark ? "text-white" : "text-primary"} />
             {item}
           </li>
         ))}

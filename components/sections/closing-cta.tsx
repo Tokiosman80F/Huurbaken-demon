@@ -1,6 +1,6 @@
 import { Envelope1Outlined, Telephone1Outlined } from "@lineiconshq/free-icons";
 import { useTranslations } from "next-intl";
-import { OfferStart } from "@/components/form/offer-start";
+import { OfferStart, ReassuranceChips } from "@/components/form/offer-start";
 import { Container } from "@/components/ui/container";
 import { Icon } from "@/components/ui/icon";
 
@@ -34,7 +34,6 @@ export function ContactCard() {
 export function ClosingCta() {
   const t = useTranslations("ClosingCta");
   const cp = useTranslations("ContactPerson");
-  const reassurance = useTranslations("OfferStart")("reassurance").split(" · ");
   const phone = cp("phone");
 
   return (
@@ -45,11 +44,7 @@ export function ClosingCta() {
             <h2 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.02em] text-white md:text-[44px]">{t("title")}</h2>
             <p className="mt-5 text-[18px] text-white/85 md:text-[20px]">{t("body")}</p>
             <OfferStart dark className="mt-8 md:mt-10" />
-            <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium text-white/80">
-              {reassurance.map((r) => (
-                <li key={r}>{r}</li>
-              ))}
-            </ul>
+            <ReassuranceChips dark className="justify-start" />
           </div>
           <div className="lg:col-span-4 lg:col-start-9">
             <ContactCard />
