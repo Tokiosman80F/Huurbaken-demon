@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
 import { locale as rootLocale } from "next/root-params";
+import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { MotionProvider } from "@/components/ui/motion";
 import { routing } from "@/i18n/routing";
@@ -28,6 +29,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
           <MotionProvider>
             <SiteHeader />
             {children}
+            <SiteFooter />
           </MotionProvider>
         </NextIntlClientProvider>
       </body>

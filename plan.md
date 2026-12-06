@@ -42,7 +42,7 @@ Mobile first. Shared parts, then the homepage top to bottom, then the form, then
 | --- | --- | --- | --- |
 | P2-01 | Header | Sticky, logo, 4 links, phone, language switch, green CTA; shadow after 8 px scroll; burger opens a Sheet on mobile with focus trap | [x] |
 | P2-02 | Language switch | Switches NL/EN and keeps the current page (translated slug) | [ ] |
-| P2-03 | Footer | Tagline, 3 link columns, contact block, Impressum, Privacy, language switch, © year, fictional-company line | [ ] |
+| P2-03 | Footer | Tagline, 3 link columns, contact block, Impressum, Privacy, language switch, © year, fictional-company line | [x] |
 
 ### Homepage sections
 
@@ -57,6 +57,9 @@ Mobile first. Shared parts, then the homepage top to bottom, then the form, then
 | P2-10 | How we arrive at our price | 4 factors, worked example table with tabular figures, the price promise, costs line | [ ] |
 | P2-11 | FAQ | 5 homepage questions in an Accordion + "Ask your own question" (mailto or Dialog) | [ ] |
 | P2-12 | Closing CTA | Mint panel, hero input repeated, contact person + phone | [ ] |
+| P2-12a | Valuation calculator | "What is my building worth to Huurbaken?": units + yearly net cold rent + region + condition → indicative range (rent × regional multiplier − repairs − margin, same formula as the worked example); result CTA carries the values into the offer form. Clearly labelled as an estimate, not an offer | [ ] |
+| P2-12b | Recent purchases + map | 6 fictional recent purchases (city, type, units, price, weeks to notary) as cards next to an open-source map (Leaflet + OpenStreetMap tiles, lazy-loaded, no API key) of NRW, Lower Saxony and Rhineland-Palatinate with a pin per purchase; "fictional examples" note | [ ] |
+| P2-12c | People photos | Replace initials avatars (contact person, surveyor, team) with free stock portraits; credited, marked fictional | [ ] |
 | P2-13 | Assemble homepage | All sections in CLAUDE.md order, alternating white/fog, fade-up motion | [ ] |
 
 ### Lead form (protected time)
