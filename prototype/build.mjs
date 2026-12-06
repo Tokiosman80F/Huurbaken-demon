@@ -223,27 +223,28 @@ const closingCta = () => `
   </div>`)}
 </section>`;
 
+// Each question is its own card; the open one shows the answer inside.
 const accordion = (keys, openFirst = true) =>
-  `<div class="border-t border-border">${keys
+  `<div class="grid gap-3">${keys
     .map((k, i) => {
       const it = m.Faq.items[k];
       const open = openFirst && i === 0;
-      return `<div class="border-b border-border">
+      return `<div class="rounded-card border ${open ? "border-primary/40" : "border-border"} bg-background px-7">
         <div class="flex items-center justify-between gap-8 py-6">
-          <h3 class="font-heading text-[20px] font-medium leading-snug text-heading">${it.q}</h3>
-          <span class="flex size-10 shrink-0 items-center justify-center rounded-full ${open ? "bg-primary text-white" : "border border-border text-heading"}">${icon(open ? "MinusOutlined" : "PlusOutlined", "size-5")}</span>
+          <h3 class="font-heading text-[19px] font-medium leading-snug text-heading">${it.q}</h3>
+          ${icon(open ? "MinusOutlined" : "PlusOutlined", "size-5 text-primary")}
         </div>
-        ${open ? `<p class="-mt-2 max-w-[680px] pb-7">${it.a}</p>` : ""}
+        ${open ? `<p class="-mt-1 max-w-[640px] pb-7">${it.a}</p>` : ""}
       </div>`;
     })
     .join("")}</div>`;
 
-const askBox = (cls = "") => `
-  <div class="rounded-card border border-border bg-background p-8 ${cls}">
-    <h3 class="font-heading text-[22px] font-medium text-heading">${m.Faq.ask.title}</h3>
-    <p class="mt-3">${m.Faq.ask.body}</p>
-    ${btnSecondary(`mailto:${f.contact.email}?subject=${encodeURIComponent(m.Faq.ask.emailSubject)}`, icon("Envelope1Outlined", "size-5 text-primary") + m.Faq.ask.button, "mt-6 h-12 text-base")}
-  </div>`;
+// Last card in the list: your own question, by email.
+const askCard = () =>
+  `<a href="mailto:${m.Footer.contact.email}?subject=${encodeURIComponent(m.Faq.ask.emailSubject)}" class="mt-3 flex items-center justify-between gap-8 rounded-card border border-border bg-background px-7 py-6 hover:border-primary/40">
+    <span class="font-heading text-[19px] font-medium text-muted-foreground">${m.Faq.ask.title}</span>
+    ${icon("ArrowRightOutlined", "size-5 text-primary")}
+  </a>`;
 
 const situations = [
   ["apartment", "buy-apartment"],
@@ -463,13 +464,16 @@ const faqHome = section(
   `
   <div class="grid grid-cols-12 gap-6">
     <div class="col-span-4">
-      ${eyebrow(m.Faq.eyebrow)}
       ${h2(m.Faq.title)}
-      ${askBox("mt-10")}
+      <p class="mt-5 max-w-[380px] text-[18px] text-muted-foreground">${m.FaqPage.lead}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="faq.html" class="inline-flex h-12 items-center rounded-control bg-border/70 px-5 font-medium text-heading hover:bg-border">${m.Faq.more}</a>
+        <a href="${tel(phone)}" class="inline-flex h-12 items-center gap-2 rounded-control bg-border/70 px-5 font-medium text-heading hover:bg-border">${icon("Telephone1Outlined", "size-5 text-primary")}${m.Header.callUs}</a>
+      </div>
     </div>
     <div class="col-span-7 col-start-6">
-      ${accordion(["tenantBuys", "tax", "cost", "sellPart", "changeMind"])}
-      <div class="mt-8">${arrowLink("faq.html", m.Faq.more)}</div>
+      ${accordion(["tenantBuys", "tax", "cost", "sellPart", "changeMind"], false)}
+      ${askCard()}
     </div>
   </div>`,
   { tone: "muted" },
@@ -610,7 +614,7 @@ page(
       </ul></nav>
       <div class="col-span-8 col-start-5 grid gap-16">
         ${Object.entries(groups).map(([g, keys], i) => `<div id="${g}"><h2 class="mb-6 font-heading text-[30px] font-semibold tracking-[-0.01em] text-heading">${m.Faq.groups[g]}</h2>${accordion(keys, i === 0)}</div>`).join("")}
-        ${askBox("bg-accent border-0")}
+        ${askCard()}
       </div>
     </div>`)}</section>`,
     closingCta(),
