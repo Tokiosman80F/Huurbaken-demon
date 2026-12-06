@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { ClosingCta } from "@/components/sections/closing-cta";
 import { AskCard, FaqList } from "@/components/sections/faq-list";
+import { FaqJsonLd } from "@/components/seo/json-ld";
 import { PageHero } from "@/components/sections/page-hero";
 import { Container } from "@/components/ui/container";
 import { pageMetadata } from "@/lib/metadata";
@@ -20,6 +21,7 @@ export default function FaqPage() {
   const email = useTranslations("Footer")("contact.email");
   return (
     <main id="main">
+      <FaqJsonLd keys={Object.values(groups).flat()} />
       <PageHero title={t("title")} lead={t("lead")} />
       <section className="pb-18 md:pb-30">
         <Container className="grid gap-12 lg:grid-cols-12">

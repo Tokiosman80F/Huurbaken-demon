@@ -6,11 +6,14 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { themeScript } from "@/components/layout/theme-toggle";
 import { MotionProvider } from "@/components/ui/motion";
+import { OrganizationJsonLd } from "@/components/seo/json-ld";
 import { routing } from "@/i18n/routing";
+import { siteUrl } from "@/lib/site";
 import { body, hand, heading } from "../fonts";
 import "../globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Huurbaken",
 };
 
@@ -31,6 +34,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
       </head>
       <body>
         <NextIntlClientProvider>
+          <OrganizationJsonLd />
           <MotionProvider>
             <SiteHeader />
             {children}

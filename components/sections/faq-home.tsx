@@ -3,7 +3,10 @@ import { useTranslations } from "next-intl";
 import { Container } from "@/components/ui/container";
 import { Icon } from "@/components/ui/icon";
 import { Link } from "@/i18n/navigation";
+import { FaqJsonLd } from "@/components/seo/json-ld";
 import { AskCard, FaqList } from "./faq-list";
+
+const homeKeys = ["tenantBuys", "tax", "cost", "sellPart", "changeMind"];
 
 const square = "flex size-12 items-center justify-center rounded-control bg-border/70 text-heading outline-none hover:bg-border focus-visible:ring-2 focus-visible:ring-ring";
 
@@ -34,7 +37,8 @@ export function FaqHome() {
           </div>
         </div>
         <div className="lg:col-span-7">
-          <FaqList keys={["tenantBuys", "tax", "cost", "sellPart", "changeMind"]} />
+          <FaqList keys={homeKeys} />
+          <FaqJsonLd keys={homeKeys} />
           <AskCard email={email} />
         </div>
       </Container>
