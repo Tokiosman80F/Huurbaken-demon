@@ -84,9 +84,10 @@
     "imageAlt": "Three rented buildings shown open, with the tenants at home in every flat"
   },
   "Proof": {
-    "number": "2",
-    "unit": "working days",
-    "label": "from your details to a fixed offer, with the calculation shown line by line.",
+    "title": "Owners who sold with their tenants in place",
+    "videoCaption": "Signing at the notary in Düsseldorf",
+    "previous": "Previous stories",
+    "next": "Next stories",
     "quotes": {
       "q1": {
         "text": "My mother's two-family house had the same tenants for 22 years. I did not want to put them through a row of viewings. Huurbaken came once, and that was the only visit.",
@@ -102,6 +103,11 @@
         "text": "I live in Utrecht, the building is in Duisburg. Every call was in Dutch, and the notary appointment in Düsseldorf took one morning, with an interpreter at the table.",
         "name": "Pieter de G.",
         "place": "Utrecht, selling in Duisburg"
+      },
+      "q4": {
+        "text": "We were three heirs in two countries, with eight flats in Aachen. Huurbaken spoke to all of us in one call, and six weeks later we signed at the notary.",
+        "name": "Sabine and Erik M.",
+        "place": "Antwerp, selling in Aachen"
       }
     },
     "note": "Quotes from fictional owners, for this demonstration site."

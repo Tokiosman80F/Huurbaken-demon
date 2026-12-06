@@ -303,31 +303,41 @@ const hero = `
   </figure>`)}
 </section>`;
 
-const proof = section(
-  `
-  <div class="grid grid-cols-12 items-end gap-6">
-    <div class="col-span-5">
-      <p class="font-heading font-semibold leading-none tracking-[-0.02em] text-primary tabular-nums"><span class="text-[96px]">${m.Proof.number}</span> <span class="text-[56px]">${m.Proof.unit}</span></p>
-    </div>
-    <p class="col-span-5 col-start-7 pb-2 text-[20px] leading-[1.5] text-heading">${m.Proof.label}</p>
+// Owner stories: a wide video card first, then photo cards; the row runs off the right edge like a slider.
+const pr = m.Proof;
+const storyMedia = { q2: "buy-arrears", q3: "hero-building", q4: "buy-inherited" };
+const storyCard = (key, q) => {
+  const wide = key === "q1";
+  const media = wide
+    ? `<div class="relative h-[330px] overflow-hidden rounded-card bg-heading">
+        <video class="size-full object-cover" src="../public/videos/owner-notary.mp4" poster="../public/videos/owner-notary.webp" autoplay muted loop playsinline aria-hidden="true"></video>
+        <p class="absolute bottom-4 left-4 rounded-control bg-heading/70 px-4 py-2 text-[15px] font-medium text-white backdrop-blur">${pr.videoCaption}</p>
+      </div>`
+    : `<img src="${img(storyMedia[key])}" alt="" class="h-[330px] w-full rounded-card object-cover">`;
+  return `<figure class="flex shrink-0 flex-col ${wide ? "w-[588px]" : "w-[290px]"}">
+    ${media}
+    <blockquote class="mt-5 flex-1 text-[17px] leading-[1.5] text-heading">“${q.text}”</blockquote>
+    <figcaption class="mt-6 border-t border-border pt-5">
+      <p class="font-medium text-heading">${q.name}</p>
+      <p class="text-muted-foreground">${q.place}</p>
+    </figcaption>
+  </figure>`;
+};
+const arrowBtn = (label, name, disabled) =>
+  `<span role="button" aria-label="${label}" ${disabled ? 'aria-disabled="true"' : ""} class="flex size-12 items-center justify-center rounded-control ${disabled ? "bg-border/40 text-muted-foreground/60" : "bg-border/70 text-heading hover:bg-border"}">${icon(name, "size-5")}</span>`;
+
+const proof = `
+<section class="overflow-x-hidden bg-muted py-[120px]">
+  ${container(`
+  <div class="flex items-end justify-between gap-10">
+    <h2 class="max-w-[640px] font-heading text-[52px] font-semibold leading-[1.05] tracking-[-0.025em] text-heading">${pr.title}</h2>
+    <div class="flex gap-2">${arrowBtn(pr.previous, "ArrowLeftOutlined", true)}${arrowBtn(pr.next, "ArrowRightOutlined", false)}</div>
   </div>
-  <div class="mt-16 grid grid-cols-3 gap-6">
-    ${Object.values(m.Proof.quotes)
-      .map(
-        (q) => `<figure class="flex flex-col rounded-card border border-border bg-background p-8">
-        <span class="font-heading text-[48px] leading-none text-primary" aria-hidden="true">“</span>
-        <blockquote class="mt-2 flex-1 text-[17px] leading-[1.6] text-heading">${q.text}</blockquote>
-        <figcaption class="mt-8 border-t border-border pt-5">
-          <p class="font-medium text-heading">${q.name}</p>
-          <p class="text-sm text-muted-foreground">${q.place}</p>
-        </figcaption>
-      </figure>`,
-      )
-      .join("")}
+  <div class="mt-14 mr-[calc(50%-50vw)] flex gap-7">
+    ${Object.entries(pr.quotes).map(([k, q]) => storyCard(k, q)).join("")}
   </div>
-  ${note(m.Proof.note, "mt-6")}`,
-  { tone: "muted" },
-);
+  ${note(pr.note, "mt-8")}`)}
+</section>`;
 
 const steps = section(`
   <div class="flex items-end justify-between gap-10">

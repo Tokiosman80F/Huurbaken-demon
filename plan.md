@@ -49,7 +49,7 @@ Mobile first. Shared parts, then the homepage top to bottom, then the form, then
 | ID | Ticket | Done when | Status |
 | --- | --- | --- | --- |
 | P2-04 | Hero + offer start | Two-sentence headline, one input row (postcode + type + "Get my offer"), reassurance chips, centred; three cutaway SVG scenes crossfading below (from `prototype/hero-scenes.mjs`), static under reduced motion; submits type + postcode to the full form as query params | [ ] |
-| P2-05 | Proof row | Big number "2 working days" + 3 owner quotes with city | [ ] |
+| P2-05 | Owner stories | Title + arrows; slider of 4 story cards (first a muted looping video `public/videos/owner-notary.mp4`, then photos), quote + name + city; video paused under reduced motion; fictional note | [ ] |
 | P2-06 | How it works | 4 numbered steps with icons, link to the full process page | [ ] |
 | P2-07 | Timeline comparison | Huurbaken (amber) vs agent (mist) bars on one week scale, grow on view, "estimate" note | [ ] |
 | P2-08 | Your tenants stay | § 566 BGB lead, 4 points, § 577 exception, Dutch "koop breekt geen huur" note | [ ] |

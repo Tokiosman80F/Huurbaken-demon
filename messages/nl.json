@@ -84,9 +84,10 @@
     "imageAlt": "Drie verhuurde gebouwen in doorsnede, met in elke woning de huurders thuis"
   },
   "Proof": {
-    "number": "2",
-    "unit": "werkdagen",
-    "label": "van uw gegevens tot een vast bod, met de berekening regel voor regel.",
+    "title": "Eigenaren die verkochten met de huurders erin",
+    "videoCaption": "Tekenen bij de notaris in Düsseldorf",
+    "previous": "Vorige verhalen",
+    "next": "Volgende verhalen",
     "quotes": {
       "q1": {
         "text": "In het tweegezinshuis van mijn moeder woonden al 22 jaar dezelfde huurders. Ik wilde hen geen reeks bezichtigingen aandoen. Huurbaken kwam één keer, en daar bleef het bij.",
@@ -102,6 +103,11 @@
         "text": "Ik woon in Utrecht, het gebouw staat in Duisburg. Elk gesprek ging in het Nederlands, en de notaris in Düsseldorf kostte één ochtend, met een tolk aan tafel.",
         "name": "Pieter de G.",
         "place": "Utrecht, verkocht in Duisburg"
+      },
+      "q4": {
+        "text": "We waren drie erfgenamen in twee landen, met acht woningen in Aken. Huurbaken sprak ons allemaal in één gesprek, en zes weken later tekenden we bij de notaris.",
+        "name": "Sabine en Erik M.",
+        "place": "Antwerpen, verkocht in Aken"
       }
     },
     "note": "Citaten van fictieve eigenaren, voor deze demonstratiesite."

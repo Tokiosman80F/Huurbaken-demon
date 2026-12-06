@@ -11,3 +11,11 @@ All photos are free to use under the [Pexels licence](https://www.pexels.com/lic
 | `buy-inherited.webp` | What we buy: inherited | Ramazan Ataş | [Pexels](https://www.pexels.com/photo/a-brick-house-on-the-street-16075970/) |
 | `buy-arrears.webp` | What we buy: rent arrears | KC Shum | [Unsplash](https://unsplash.com/photos/row-of-dark-metal-mailboxes-with-numbers-gSHHRgFnf2w) |
 | `buy-renovation.webp` | What we buy: renovation | Alisa Skripina | [Pexels](https://www.pexels.com/photo/construction-scaffold-on-historic-building-in-bruges-35807066/) |
+
+## Video
+
+| File | Use | Creator | Source |
+| --- | --- | --- | --- |
+| `public/videos/owner-notary.mp4` (+ `owner-notary.webp` still) | Owner stories: first card | Kampus Production | [Pexels](https://www.pexels.com/video/a-person-signing-a-document-8439245/) |
+
+Owner-story cards show hands, buildings and places, never faces: the stock licences do not allow identifiable people to appear to endorse a product.
