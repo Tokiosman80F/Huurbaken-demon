@@ -21,7 +21,7 @@ export function FaqHome() {
   return (
     <section className="bg-muted py-18 md:py-30">
       <Container className="grid gap-10 lg:grid-cols-12 lg:gap-6">
-        <div className="lg:col-span-5 lg:pr-10">
+        <div data-reveal="left" className="lg:col-span-5 lg:pr-10">
           <h2 className="text-[34px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[52px]">{t("title")}</h2>
           <p className="mt-5 max-w-[420px] text-muted-foreground">{lead}</p>
           <div className="mt-8 flex items-center gap-3">
@@ -36,7 +36,7 @@ export function FaqHome() {
             </a>
           </div>
         </div>
-        <div className="lg:col-span-7">
+        <div data-reveal="right" className="lg:col-span-7">
           <FaqList keys={homeKeys} />
           <FaqJsonLd keys={homeKeys} />
           <AskCard email={email} />

@@ -26,7 +26,7 @@ export function ValuationCalculator() {
   return (
     <section className="py-18 md:py-30">
       <Container className="grid gap-4 lg:grid-cols-12">
-        <div className="rounded-card border border-border p-6 md:p-10 lg:col-span-7">
+        <div data-reveal="left" className="rounded-card border border-border p-6 md:p-10 lg:col-span-7">
           <p className="mb-4 text-sm font-semibold tracking-[0.02em] text-primary">{t("eyebrow")}</p>
           <h2 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.02em] md:text-[44px]">{t("title")}</h2>
           <p className="mt-5 max-w-[560px] text-[18px] leading-[1.55]">{t("intro")}</p>
@@ -81,7 +81,7 @@ export function ValuationCalculator() {
             </Field>
           </div>
         </div>
-        <div className="flex flex-col rounded-card bg-accent p-6 md:p-10 lg:col-span-5">
+        <div data-reveal="right" className="flex flex-col rounded-card bg-accent p-6 md:p-10 lg:col-span-5">
           <p className="text-sm font-semibold text-primary">{t("result")}</p>
           <output htmlFor={`${id}-units ${id}-rent ${id}-region ${id}-condition`} aria-live="polite" className="mt-6 block">
             {range ? (

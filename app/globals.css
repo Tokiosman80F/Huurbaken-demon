@@ -291,3 +291,12 @@
 @media (prefers-reduced-motion: reduce) {
   .hb-star { animation: none; }
 }
+
+/* Scroll reveals (components/ui/scroll-reveal.tsx): hidden until Framer Motion animates them in.
+   Only with scripting on and motion allowed, so nothing stays invisible otherwise. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  [data-reveal]:not([data-shown]) { opacity: 0; }
+}
+/* Left/right slides start off-column; clip (not hidden) so sticky columns keep working. */
+main { overflow-x: clip;
+}

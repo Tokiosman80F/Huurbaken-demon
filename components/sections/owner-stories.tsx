@@ -36,7 +36,7 @@ export function OwnerStories() {
     <section className="overflow-hidden bg-muted py-18 md:py-30">
       <Container>
         <div className="flex items-end justify-between gap-6">
-          <h2 className="max-w-[640px] text-[30px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[52px]">{t("title")}</h2>
+          <h2 data-reveal="text" className="max-w-[640px] text-[30px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[52px]">{t("title")}</h2>
           <div className="hidden gap-2 sm:flex">
             <button type="button" aria-label={t("previous")} disabled={edge.start} onClick={() => scroll(-1)} className={arrow}>
               <Icon icon={ArrowLeftOutlined} size={20} />

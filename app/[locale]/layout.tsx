@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { themeScript } from "@/components/layout/theme-toggle";
 import { MotionProvider } from "@/components/ui/motion";
+import { ScrollReveal } from "@/components/ui/scroll-reveal";
 import { OrganizationJsonLd } from "@/components/seo/json-ld";
 import { routing } from "@/i18n/routing";
 import { siteUrl } from "@/lib/site";
@@ -35,6 +36,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
       <body>
         <NextIntlClientProvider>
           <OrganizationJsonLd />
+          <ScrollReveal />
           <MotionProvider>
             <SiteHeader />
             {children}

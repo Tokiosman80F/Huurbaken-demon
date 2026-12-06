@@ -39,7 +39,7 @@ export function WhatWeBuyIndex() {
     <section className="bg-muted py-18 md:py-30">
       <Container>
         <Tabs.Root value={active} onValueChange={(v) => setActive(v as Key)} orientation="vertical" className="grid gap-10 lg:grid-cols-12 lg:gap-6">
-          <div className="min-w-0 lg:col-span-5">
+          <div data-reveal="left" className="min-w-0 lg:col-span-5">
             <p className="mb-4 text-sm font-semibold tracking-[0.02em] text-primary">{t("eyebrow")}</p>
             <h2 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.02em] md:text-[44px]">{t("title")}</h2>
             <p className="mt-5 max-w-[480px] text-[17px] leading-[1.55]">{t("intro")}</p>
@@ -93,7 +93,7 @@ export function WhatWeBuyIndex() {
             </Tabs.List>
           </div>
 
-          <div className="min-w-0 lg:sticky lg:top-24 lg:col-span-7 lg:self-start">
+          <div data-reveal="right" className="min-w-0 lg:sticky lg:top-24 lg:col-span-7 lg:self-start">
             {items.map(([key]) => (
               <Tabs.Content key={key} value={key} className="outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-[28px]">
                 <div className="relative h-[460px] overflow-hidden rounded-[28px] md:h-[620px] lg:h-[min(620px,calc(100svh-9rem))]">

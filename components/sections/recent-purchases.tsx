@@ -32,7 +32,7 @@ export function RecentPurchases() {
       <Container>
         <div className="max-w-[720px]">
           <p className="mb-4 text-sm font-semibold tracking-[0.02em] text-primary">{t("eyebrow")}</p>
-          <h2 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.02em] md:text-[44px]">{t("title")}</h2>
+          <h2 data-reveal="text" className="text-[30px] font-semibold leading-[1.1] tracking-[-0.02em] md:text-[44px]">{t("title")}</h2>
           <p className="mt-5 max-w-[640px] text-[18px] leading-[1.55] md:text-[20px]">{t("intro")}</p>
         </div>
         <div className="mt-10 grid gap-4 md:mt-16 lg:grid-cols-12">
@@ -44,7 +44,7 @@ export function RecentPurchases() {
           >
             {showMap && <PurchasesMap labels={labels} />}
           </div>
-          <ul className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+          <ul data-reveal="right" className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
             {purchases.map((p) => (
               <li key={p.id} className="overflow-hidden rounded-card border border-border bg-background">
                 <Image src={`/images/${p.image}.webp`} alt="" width={600} height={360} sizes="(min-width: 1024px) 340px, (min-width: 640px) 50vw, 100vw" className="aspect-[5/3] w-full object-cover" />

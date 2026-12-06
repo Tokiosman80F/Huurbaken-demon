@@ -116,7 +116,7 @@ export function TimeToSale() {
     <section className="overflow-hidden bg-muted py-18 md:py-30" style={{ "--wk": "8px" } as CSSProperties}>
       <Container className="md:[--wk:12px]">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-6">
-          <div className="relative lg:col-span-5 lg:pt-24">
+          <div data-reveal="left" className="relative lg:col-span-5 lg:pt-24">
             <p className="font-heading text-[18px] font-medium text-muted-foreground md:text-[20px]">{t("eyebrow")}</p>
             <h2 className="mt-2 text-[34px] font-semibold leading-[1.02] tracking-[-0.025em] md:text-[56px]">{t("title")}</h2>
             <p className="mt-5 max-w-[420px]">{t("intro")}</p>
@@ -128,7 +128,7 @@ export function TimeToSale() {
               <figcaption className="mt-3 px-1 text-[14px] leading-snug text-heading">{t("photoCaption")}</figcaption>
             </figure>
           </div>
-          <div className="grid grid-cols-2 lg:col-span-7">
+          <div data-reveal="right" className="grid grid-cols-2 lg:col-span-7">
             {side("huurbaken")}
             {side("agent")}
           </div>

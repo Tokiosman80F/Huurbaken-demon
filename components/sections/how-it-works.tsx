@@ -75,7 +75,7 @@ export function HowItWorks() {
   return (
     <section className="py-18 md:py-30">
       <Container className="grid items-start gap-10 lg:grid-cols-12 lg:gap-6">
-        <div className="relative h-[460px] overflow-hidden rounded-[28px] border border-border md:h-[600px] lg:col-span-6">
+        <div data-reveal="left" className="relative h-[460px] overflow-hidden rounded-[28px] border border-border md:h-[600px] lg:col-span-6">
           <Image src="/images/buy-building.webp" alt="" fill sizes="(min-width: 1024px) 600px, 100vw" className="object-cover" />
           <div className="absolute inset-x-4 bottom-4 sm:inset-x-8 sm:bottom-8">
             <AnimatePresence mode="wait" initial={false}>
@@ -92,7 +92,7 @@ export function HowItWorks() {
             </AnimatePresence>
           </div>
         </div>
-        <div className="lg:col-span-5 lg:col-start-8 lg:pt-12">
+        <div data-reveal="right" className="lg:col-span-5 lg:col-start-8 lg:pt-12">
           <h2 className="max-w-[440px] text-[30px] font-semibold leading-[1.05] tracking-[-0.025em] md:text-[52px]">{t("title")}</h2>
           <ol className="mt-10 grid gap-6">
             {(["s1", "s2", "s3", "s4"] as const).map((k, i) => (

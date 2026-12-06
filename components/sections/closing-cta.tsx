@@ -40,13 +40,13 @@ export function ClosingCta() {
     <section className="pb-18 md:pb-30">
       <Container>
         <div className="grid items-center gap-8 rounded-card bg-brand-grad px-6 py-10 md:px-16 md:py-20 lg:grid-cols-12 lg:gap-6">
-          <div className="lg:col-span-7">
+          <div data-reveal="left" className="lg:col-span-7">
             <h2 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.02em] text-white md:text-[44px]">{t("title")}</h2>
             <p className="mt-5 text-[18px] text-white/85 md:text-[20px]">{t("body")}</p>
             <OfferStart dark className="mt-8 md:mt-10" />
             <ReassuranceChips dark className="justify-start" />
           </div>
-          <div className="lg:col-span-4 lg:col-start-9">
+          <div data-reveal="right" className="lg:col-span-4 lg:col-start-9">
             <ContactCard />
             <p className="mt-4 px-2 text-[15px] text-white/85">
               {t.rich("contact", {
