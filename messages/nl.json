@@ -382,6 +382,13 @@
   },
   "Footer": {
     "tagline": "Wij kopen verhuurd vastgoed in Duitsland, met huurders.",
+    "sky": {
+      "title": "Verkoop het pand.",
+      "accent": "De huurders blijven.",
+      "body": "Vertel ons over uw verhuurde woning. U ontvangt binnen 2 werkdagen een vast bod op papier.",
+      "primary": "Vraag mijn bod aan",
+      "secondary": "Bel ons"
+    },
     "columns": {
       "company": "Huurbaken",
       "help": "Hulp",

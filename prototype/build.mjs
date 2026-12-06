@@ -9,6 +9,10 @@ const m = JSON.parse(readFileSync(new URL("messages/en.json", root), "utf8"));
 const iconSrc = readFileSync(new URL("node_modules/@lineiconshq/free-icons/dist/index.js", root), "utf8");
 
 // ---------- helpers ----------
+let seed = 7;
+const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+const starField = (n, size) =>
+  Array.from({ length: n }, () => `${Math.round(rand() * 1600)}px ${Math.round(rand() * 900)}px 0 ${size === 1 ? 0 : 0}px rgb(237 243 240 / ${(0.35 + rand() * 0.55).toFixed(2)})`).join(", ");
 const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? `{${k}}`);
 const tel = (p) => `tel:${p.replace(/\s/g, "")}`;
 const img = (name) => `../public/images/${name}.webp`;
@@ -36,7 +40,7 @@ const btn = (href, s, cls = "") =>
   `<a href="${href}" class="inline-flex h-14 items-center justify-center gap-2 rounded-control bg-brand-grad px-7 text-[17px] font-medium text-white ${cls}">${s}</a>`;
 // Dark ink button: for green or busy backgrounds, so it never blends in with the brand green.
 const btnDark = (href, s, cls = "") =>
-  `<a href="${href}" class="group inline-flex h-14 items-center gap-4 rounded-full bg-heading py-2 pr-2 pl-7 text-[17px] font-medium text-white hover:bg-[#25302B] ${cls}">${s}<span class="flex size-10 items-center justify-center rounded-full bg-white text-heading transition-transform group-hover:translate-x-0.5">${icon("ArrowRightOutlined", "size-5")}</span></a>`;
+  `<a href="${href}" class="group inline-flex h-14 items-center gap-4 rounded-full bg-heading py-2 pr-2 pl-7 text-[17px] font-medium text-background hover:opacity-90 ${cls}">${s}<span class="flex size-10 items-center justify-center rounded-full bg-background text-heading transition-transform group-hover:translate-x-0.5">${icon("ArrowRightOutlined", "size-5")}</span></a>`;
 const btnSecondary = (href, s, cls = "") =>
   `<a href="${href}" class="inline-flex h-14 items-center justify-center gap-2 rounded-control border border-border bg-background px-7 text-[17px] font-medium text-heading hover:bg-muted ${cls}">${s}</a>`;
 const avatar = (initials, cls = "size-14 text-[20px]") =>
@@ -58,7 +62,7 @@ const siteHeader = (active) => `
 <header class="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
   ${container(`
   <div class="flex h-[72px] items-center gap-10">
-    <a href="index.html" aria-label="${m.Header.homeLabel}"><img src="../brand/logo.svg" alt="Huurbaken" class="h-6 w-auto"></a>
+    <a href="index.html" aria-label="${m.Header.homeLabel}"><picture><source media="(prefers-color-scheme: dark)" srcset="../brand/logo-light.svg"><img src="../brand/logo.svg" alt="Huurbaken" class="h-6 w-auto"></picture></a>
     <nav aria-label="${m.Header.navLabel}">
       <ul class="flex items-center gap-7 font-medium text-heading">
         ${nav.map(([href, s]) => `<li><a href="${href}" class="${href === active ? "text-primary" : "hover:text-primary"}">${s}</a></li>`).join("")}
@@ -88,11 +92,22 @@ const footerCol = (title, links) => `
   </div>`;
 
 const siteFooter = `
-<footer class="border-t border-border bg-muted pt-20 pb-10">
+<footer class="border-t border-border bg-muted pb-10">
+  <div class="sky relative isolate overflow-hidden py-28 text-center">
+    <span aria-hidden="true" class="stars"></span>
+    ${container(`
+    <h2 class="font-heading text-[72px] font-semibold leading-[1.02] tracking-[-0.03em] text-heading">${f.sky.title}<br><span class="font-medium italic text-primary">${f.sky.accent}</span></h2>
+    <p class="mx-auto mt-6 max-w-[560px] text-[18px]">${f.sky.body}</p>
+    <div class="mt-10 flex justify-center gap-3">
+      <a href="request-an-offer.html" class="inline-flex h-12 items-center rounded-full bg-heading px-7 font-medium text-background hover:opacity-90">${f.sky.primary}</a>
+      <a href="${tel(f.contact.phone)}" class="inline-flex h-12 items-center rounded-full border border-heading/25 px-7 font-medium text-heading hover:border-heading/60">${f.sky.secondary}</a>
+    </div>`)}
+  </div>
+  <div class="border-t border-border pt-20"></div>
   ${container(`
   <div class="grid grid-cols-[1.5fr_1fr_1fr_1fr_1.4fr] gap-10">
     <div>
-      <img src="../brand/logo.svg" alt="Huurbaken" class="h-6 w-auto">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="../brand/logo-light.svg"><img src="../brand/logo.svg" alt="Huurbaken" class="h-6 w-auto"></picture>
       <p class="mt-5 max-w-[280px] text-[15px]">${f.tagline}</p>
       <div class="mt-6 -ml-1.5">${langSwitch()}</div>
     </div>
@@ -130,6 +145,28 @@ const page = (file, title, body, active = "") => {
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <style type="text/tailwindcss">
+  /* Dark mode follows the system setting: same tokens, night values (CLAUDE.md). */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #0e1512; --color-foreground: #b8c4be; --color-heading: #edf3f0;
+      --color-primary: #4cc79b; --color-primary-hover: #72d6b1; --color-accent: #173027;
+      --color-muted: #151e1a; --color-muted-foreground: #8e9b95; --color-border: #27322d;
+      --color-destructive: #f0806b; color-scheme: dark;
+    }
+    .hero-lines { background-image: repeating-linear-gradient(90deg, rgb(237 243 240 / 0.05) 0 1px, transparent 1px 9px) !important; }
+  }
+  /* Stars: only at night. Two layers, the bigger one twinkles. */
+  .stars, .stars::after { position: absolute; top: 0; left: 0; width: 1px; height: 1px; border-radius: 50%; background: transparent; display: none; }
+  .stars { box-shadow: ${starField(160, 1)}; }
+  .stars::after { content: ""; width: 2px; height: 2px; box-shadow: ${starField(36, 2)}; animation: twinkle 4s ease-in-out infinite alternate; }
+  @keyframes twinkle { from { opacity: 0.35; } to { opacity: 1; } }
+  .sky { background: var(--color-muted); }
+  @media (prefers-color-scheme: dark) {
+    .stars, .stars::after { display: block; }
+    .hero-night { background: linear-gradient(180deg, #08130f 0%, #0e1512 70%); }
+    .sky { background: linear-gradient(180deg, #08130f 0%, #0d2219 55%, #163a2c 100%); }
+  }
+  @media (prefers-reduced-motion: reduce) { .stars::after { animation: none; } }
   /* Hero background: fine vertical lines that fade out downwards, drifting slower than the page (parallax). */
   .hero-lines {
     background-image: repeating-linear-gradient(90deg, rgb(18 26 23 / 0.07) 0 1px, transparent 1px 9px);
@@ -221,7 +258,7 @@ const offerStart = (dark = false) => `
       <span class="text-[13px] font-medium text-muted-foreground">${m.OfferStart.typeLabel}</span>
       <span class="flex h-8 items-center justify-between text-[17px] text-muted-foreground/90">${m.OfferStart.typePlaceholder}${icon("ChevronDownOutlined", "size-4 text-heading")}</span>
     </label>
-    <a href="request-an-offer.html" class="inline-flex items-center gap-2 rounded-control ${dark ? "bg-heading hover:bg-[#25302B]" : "bg-brand-grad"} px-6 text-[17px] font-medium text-white">${m.OfferStart.submit}${icon("ArrowRightOutlined", "size-5")}</a>
+    <a href="request-an-offer.html" class="inline-flex items-center gap-2 rounded-control ${dark ? "bg-heading text-background hover:opacity-90" : "bg-brand-grad text-white"} px-6 text-[17px] font-medium">${m.OfferStart.submit}${icon("ArrowRightOutlined", "size-5")}</a>
   </form>`;
 
 const contactCard = (cls = "") => `
@@ -326,7 +363,8 @@ const reassuranceChips = () =>
 
 // Centred hero; below it three cutaway scenes crossfade like a short looping video.
 const hero = `
-<section class="relative isolate overflow-hidden pt-12 pb-[96px]">
+<section class="hero-night relative isolate overflow-hidden pt-12 pb-[96px]">
+  <span aria-hidden="true" class="stars -z-10"></span>
   <div aria-hidden="true" class="hero-lines pointer-events-none absolute inset-x-0 -top-[120px] -z-10 h-[1100px]"></div>
   ${container(`
   <div class="mx-auto max-w-[880px] text-center">
@@ -482,7 +520,7 @@ const timeline = `
       </figure>
     </div>
     <div class="col-span-7 grid grid-cols-2">
-      ${column(tl.huurbaken, "huurbaken", `<img src="../brand/logo.svg" alt="${tl.huurbaken.label}" class="h-6 w-auto"><span class="ml-auto rounded-full bg-highlight px-2.5 py-1 text-[12px] font-semibold text-heading">${tl.huurbaken.total}</span>`)}
+      ${column(tl.huurbaken, "huurbaken", `<picture><source media="(prefers-color-scheme: dark)" srcset="../brand/logo-light.svg"><img src="../brand/logo.svg" alt="${tl.huurbaken.label}" class="h-6 w-auto"></picture><span class="ml-auto rounded-full bg-highlight px-2.5 py-1 text-[12px] font-semibold text-heading">${tl.huurbaken.total}</span>`)}
       ${column(tl.agent, "agent", `<span class="font-heading text-[20px] font-medium text-muted-foreground">${tl.agent.label}</span>`)}
     </div>
   </div>
