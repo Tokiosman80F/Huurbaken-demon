@@ -378,7 +378,7 @@
   "ClosingCta": {
     "title": "Ontdek wat uw verhuurde vastgoed ons waard is.",
     "body": "Schriftelijk binnen 2 werkdagen, met de berekening. Vrijblijvend.",
-    "contact": "Liever eerst even praten? Bel {name} op {phone}."
+    "contact": "Liever eerst even praten? Bel {name} op <phone>{phoneNumber}</phone>."
   },
   "Footer": {
     "tagline": "Wij kopen verhuurd vastgoed in Duitsland, met huurders.",

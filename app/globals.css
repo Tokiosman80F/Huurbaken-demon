@@ -220,3 +220,31 @@
   .hero-scene:first-child { opacity: 1; }
   .hero-label:first-child { color: var(--heading); }
 }
+
+/* How it works: 4 steps x 5 s. Glass card, open text and progress line move together. */
+.hiw-visual { opacity: 0; transform: translateY(12px); animation: hiw-visual 20s infinite; }
+.hiw-desc { grid-template-rows: 0fr; opacity: 0; animation: hiw-desc 20s infinite; }
+.hiw-progress { transform: scaleX(0); transform-origin: left; animation: hiw-progress 20s linear infinite; }
+.hiw-visual:nth-child(2), .hiw-step:nth-child(2) .hiw-desc, .hiw-step:nth-child(2) .hiw-progress { animation-delay: 5s; }
+.hiw-visual:nth-child(3), .hiw-step:nth-child(3) .hiw-desc, .hiw-step:nth-child(3) .hiw-progress { animation-delay: 10s; }
+.hiw-visual:nth-child(4), .hiw-step:nth-child(4) .hiw-desc, .hiw-step:nth-child(4) .hiw-progress { animation-delay: 15s; }
+@keyframes hiw-visual {
+  0% { opacity: 0; transform: translateY(12px); }
+  3%, 22% { opacity: 1; transform: none; }
+  25%, 100% { opacity: 0; transform: translateY(-8px); }
+}
+@keyframes hiw-desc {
+  0% { grid-template-rows: 0fr; opacity: 0; }
+  3%, 22% { grid-template-rows: 1fr; opacity: 1; }
+  25%, 100% { grid-template-rows: 0fr; opacity: 0; }
+}
+@keyframes hiw-progress {
+  0% { transform: scaleX(0); }
+  25% { transform: scaleX(1); }
+  25.01%, 100% { transform: scaleX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hiw-visual, .hiw-desc, .hiw-progress { animation: none !important; }
+  .hiw-visual:first-child { opacity: 1; transform: none; }
+  .hiw-desc { grid-template-rows: 1fr; opacity: 1; }
+}

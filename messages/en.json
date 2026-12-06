@@ -378,7 +378,7 @@
   "ClosingCta": {
     "title": "Find out what your rented property is worth to us.",
     "body": "In writing within 2 working days, with the calculation. Without obligation.",
-    "contact": "Prefer to talk first? Call {name} on {phone}."
+    "contact": "Prefer to talk first? Call {name} on <phone>{phoneNumber}</phone>."
   },
   "Footer": {
     "tagline": "We buy rented property in Germany, tenants included.",

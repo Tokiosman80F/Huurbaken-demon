@@ -1,4 +1,4 @@
-[x] |[x] |[x] |[x] |[x] |[x] |# Huurbaken build plan
+[x] |[x] |[x] |[x] |[x] |[x] |[x] |[x] |[x] |[x] |[x] |[x] |[x] |[x] |[x] |# Huurbaken build plan
 
 Three phases, each split into small tickets. One ticket = one focused change and, where it touches code, one commit (`feat:`, `fix:`, `style:`, `chore:`, `docs:`).
 Status: `[x]` done · `[ ]` to do. The lead form (P2-14 to P2-17) is the site's only job: if time runs short, everything else gets trimmed first.
