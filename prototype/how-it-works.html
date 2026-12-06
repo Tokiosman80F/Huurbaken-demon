@@ -28,11 +28,9 @@
   .stars::after { content: ""; width: 2px; height: 2px; box-shadow: 1125px 694px 0 0 rgb(237 243 240 / 0.61), 1125px 694px 8px 2px rgb(170 240 210 / 0.75), 407px 553px 0 0 rgb(237 243 240 / 0.75), 407px 553px 8px 2px rgb(170 240 210 / 0.75), 1501px 512px 0 0 rgb(237 243 240 / 0.62), 1501px 512px 8px 2px rgb(170 240 210 / 0.75), 960px 516px 0 0 rgb(237 243 240 / 0.80), 960px 516px 8px 2px rgb(170 240 210 / 0.75), 914px 145px 0 0 rgb(237 243 240 / 0.56), 914px 145px 8px 2px rgb(170 240 210 / 0.75), 189px 300px 0 0 rgb(237 243 240 / 0.80), 189px 300px 8px 2px rgb(170 240 210 / 0.75), 1399px 580px 0 0 rgb(237 243 240 / 0.66), 1399px 580px 8px 2px rgb(170 240 210 / 0.75), 556px 358px 0 0 rgb(237 243 240 / 0.52), 556px 358px 8px 2px rgb(170 240 210 / 0.75), 248px 48px 0 0 rgb(237 243 240 / 0.71), 248px 48px 8px 2px rgb(170 240 210 / 0.75), 601px 82px 0 0 rgb(237 243 240 / 0.80), 601px 82px 8px 2px rgb(170 240 210 / 0.75), 646px 412px 0 0 rgb(237 243 240 / 0.50), 646px 412px 8px 2px rgb(170 240 210 / 0.75), 1344px 247px 0 0 rgb(237 243 240 / 0.62), 1344px 247px 8px 2px rgb(170 240 210 / 0.75), 194px 183px 0 0 rgb(237 243 240 / 0.69), 194px 183px 8px 2px rgb(170 240 210 / 0.75), 319px 547px 0 0 rgb(237 243 240 / 0.77), 319px 547px 8px 2px rgb(170 240 210 / 0.75), 1206px 706px 0 0 rgb(237 243 240 / 0.72), 1206px 706px 8px 2px rgb(170 240 210 / 0.75), 1387px 616px 0 0 rgb(237 243 240 / 0.52), 1387px 616px 8px 2px rgb(170 240 210 / 0.75), 998px 663px 0 0 rgb(237 243 240 / 0.94), 998px 663px 8px 2px rgb(170 240 210 / 0.75), 928px 871px 0 0 rgb(237 243 240 / 0.61), 928px 871px 8px 2px rgb(170 240 210 / 0.75); animation: twinkle 4s ease-in-out infinite alternate; }
   .stars::before { content: ""; width: 4px; height: 4px; box-shadow: 1592px 34px 0 0 rgb(237 243 240 / 0.51), 1592px 34px 16px 4px rgb(170 240 210 / 0.75), 492px 771px 0 0 rgb(237 243 240 / 0.94), 492px 771px 16px 4px rgb(170 240 210 / 0.75), 1157px 492px 0 0 rgb(237 243 240 / 0.58), 1157px 492px 16px 4px rgb(170 240 210 / 0.75), 855px 699px 0 0 rgb(237 243 240 / 0.55), 855px 699px 16px 4px rgb(170 240 210 / 0.75), 1299px 615px 0 0 rgb(237 243 240 / 0.77), 1299px 615px 16px 4px rgb(170 240 210 / 0.75), 1522px 276px 0 0 rgb(237 243 240 / 0.47), 1522px 276px 16px 4px rgb(170 240 210 / 0.75); animation: twinkle 6s ease-in-out -2s infinite alternate; }
   @keyframes twinkle { from { opacity: 0.35; } to { opacity: 1; } }
-  .sky { background: var(--color-muted); }
   @media (prefers-color-scheme: dark) {
     .stars, .stars::before, .stars::after { display: block; }
     .hero-night { background: linear-gradient(180deg, #08130f 0%, #0e1512 70%); }
-    .sky { background: linear-gradient(180deg, #08130f 0%, #0d2219 55%, #163a2c 100%); }
   }
   @media (prefers-reduced-motion: reduce) { .stars::before, .stars::after { animation: none; } }
   /* Hero background: fine vertical lines that fade out downwards, drifting slower than the page (parallax). */
@@ -211,17 +209,7 @@
 </main>
 
 <footer class="border-t border-border bg-muted pb-10">
-  <div class="sky relative isolate overflow-hidden py-28 text-center">
-    <span aria-hidden="true" class="stars"></span>
-    <div class="mx-auto w-full max-w-[1248px] px-6 ">
-    <h2 class="font-heading text-[72px] font-semibold leading-[1.02] tracking-[-0.03em] text-heading">Sell the building.<br><span class="font-medium italic text-primary">Keep the tenants.</span></h2>
-    <p class="mx-auto mt-6 max-w-[560px] text-[18px]">Tell us about your rented property. You get a fixed offer in writing within 2 working days.</p>
-    <div class="mt-10 flex justify-center gap-3">
-      <a href="request-an-offer.html" class="inline-flex h-12 items-center rounded-full bg-heading px-7 font-medium text-background hover:opacity-90">Get my offer</a>
-      <a href="tel:+4921100000000" class="inline-flex h-12 items-center rounded-full border border-heading/25 px-7 font-medium text-heading hover:border-heading/60">Call us</a>
-    </div></div>
-  </div>
-  <div class="border-t border-border pt-20"></div>
+  <div class="pt-20"></div>
   <div class="mx-auto w-full max-w-[1248px] px-6 ">
   <div class="grid grid-cols-[1.5fr_1fr_1fr_1fr_1.4fr] gap-10">
     <div>

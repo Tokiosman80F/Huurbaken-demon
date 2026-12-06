@@ -98,17 +98,7 @@ const footerCol = (title, links) => `
 
 const siteFooter = `
 <footer class="border-t border-border bg-muted pb-10">
-  <div class="sky relative isolate overflow-hidden py-28 text-center">
-    <span aria-hidden="true" class="stars"></span>
-    ${container(`
-    <h2 class="font-heading text-[72px] font-semibold leading-[1.02] tracking-[-0.03em] text-heading">${f.sky.title}<br><span class="font-medium italic text-primary">${f.sky.accent}</span></h2>
-    <p class="mx-auto mt-6 max-w-[560px] text-[18px]">${f.sky.body}</p>
-    <div class="mt-10 flex justify-center gap-3">
-      <a href="request-an-offer.html" class="inline-flex h-12 items-center rounded-full bg-heading px-7 font-medium text-background hover:opacity-90">${f.sky.primary}</a>
-      <a href="${tel(f.contact.phone)}" class="inline-flex h-12 items-center rounded-full border border-heading/25 px-7 font-medium text-heading hover:border-heading/60">${f.sky.secondary}</a>
-    </div>`)}
-  </div>
-  <div class="border-t border-border pt-20"></div>
+  <div class="pt-20"></div>
   ${container(`
   <div class="grid grid-cols-[1.5fr_1fr_1fr_1fr_1.4fr] gap-10">
     <div>
@@ -168,11 +158,9 @@ const page = (file, title, body, active = "") => {
   .stars::after { content: ""; width: 2px; height: 2px; box-shadow: ${starField(18, 2)}; animation: twinkle 4s ease-in-out infinite alternate; }
   .stars::before { content: ""; width: 4px; height: 4px; box-shadow: ${starField(6, 4)}; animation: twinkle 6s ease-in-out -2s infinite alternate; }
   @keyframes twinkle { from { opacity: 0.35; } to { opacity: 1; } }
-  .sky { background: var(--color-muted); }
   @media (prefers-color-scheme: dark) {
     .stars, .stars::before, .stars::after { display: block; }
     .hero-night { background: linear-gradient(180deg, #08130f 0%, #0e1512 70%); }
-    .sky { background: linear-gradient(180deg, #08130f 0%, #0d2219 55%, #163a2c 100%); }
   }
   @media (prefers-reduced-motion: reduce) { .stars::before, .stars::after { animation: none; } }
   /* Hero background: fine vertical lines that fade out downwards, drifting slower than the page (parallax). */

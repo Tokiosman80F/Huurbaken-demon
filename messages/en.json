@@ -382,13 +382,6 @@
   },
   "Footer": {
     "tagline": "We buy rented property in Germany, tenants included.",
-    "sky": {
-      "title": "Sell the building.",
-      "accent": "Keep the tenants.",
-      "body": "Tell us about your rented property. You get a fixed offer in writing within 2 working days.",
-      "primary": "Get my offer",
-      "secondary": "Call us"
-    },
     "columns": {
       "company": "Huurbaken",
       "help": "Help",
