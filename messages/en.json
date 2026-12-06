@@ -707,7 +707,9 @@
     "perUnit": "about {amount} per unit",
     "empty": "Enter the yearly rent to see a range.",
     "cta": "Get a fixed offer for these figures",
-    "note": "An estimate, not an offer. Your written offer looks at the actual leases, the street and the building, and can be higher or lower."
+    "note": "An estimate, not an offer. Your written offer looks at the actual leases, the street and the building, and can be higher or lower.",
+    "low": "From",
+    "high": "To"
   },
   "Purchases": {
     "eyebrow": "Recent purchases",

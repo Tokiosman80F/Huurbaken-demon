@@ -707,7 +707,9 @@
     "perUnit": "ongeveer {amount} per eenheid",
     "empty": "Vul de jaarhuur in om een bandbreedte te zien.",
     "cta": "Vraag een vast bod aan voor deze cijfers",
-    "note": "Een schatting, geen bod. Uw schriftelijke bod kijkt naar de werkelijke huurcontracten, de straat en het gebouw, en kan hoger of lager uitvallen."
+    "note": "Een schatting, geen bod. Uw schriftelijke bod kijkt naar de werkelijke huurcontracten, de straat en het gebouw, en kan hoger of lager uitvallen.",
+    "low": "Vanaf",
+    "high": "Tot"
   },
   "Purchases": {
     "eyebrow": "Recente aankopen",

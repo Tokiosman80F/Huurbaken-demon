@@ -2,9 +2,11 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { useId, useState } from "react";
-import { Field, FieldDescription, Input, Label, NativeSelect } from "@/components/ui/field";
+import { controlVariants, Field, FieldDescription, Input, Label } from "@/components/ui/field";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Container } from "@/components/ui/container";
 import { DarkButtonLink } from "@/components/ui/dark-button";
+import { cn } from "@/lib/utils";
 import { conditions, estimate, regions, type Condition, type Region } from "@/lib/valuation";
 
 // Indicative range from four inputs; the button carries the figures into the offer form.
@@ -47,39 +49,59 @@ export function ValuationCalculator() {
               />
               <FieldDescription id={`${id}-rent-hint`}>{t("rentHint")}</FieldDescription>
             </Field>
-            <Field>
+            <Field className="sm:col-span-2">
               <Label htmlFor={`${id}-region`}>{t("region")}</Label>
-              <NativeSelect id={`${id}-region`} value={region} onChange={(e) => setRegion(e.target.value as Region)}>
-                {(Object.keys(regions) as Region[]).map((r) => (
-                  <option key={r} value={r}>
-                    {t(`regions.${r}`)}
-                  </option>
-                ))}
-              </NativeSelect>
+              <Select value={region} onValueChange={(v) => setRegion(v as Region)}>
+                <SelectTrigger id={`${id}-region`} className={cn(controlVariants(), "w-full")}>
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {(Object.keys(regions) as Region[]).map((r) => (
+                    <SelectItem key={r} value={r}>
+                      {t(`regions.${r}`)}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
             </Field>
-            <Field>
+            <Field className="sm:col-span-2">
               <Label htmlFor={`${id}-condition`}>{t("condition")}</Label>
-              <NativeSelect id={`${id}-condition`} value={condition} onChange={(e) => setCondition(e.target.value as Condition)}>
-                {(Object.keys(conditions) as Condition[]).map((c) => (
-                  <option key={c} value={c}>
-                    {t(`conditions.${c}`)}
-                  </option>
-                ))}
-              </NativeSelect>
+              <Select value={condition} onValueChange={(v) => setCondition(v as Condition)}>
+                <SelectTrigger id={`${id}-condition`} className={cn(controlVariants(), "w-full")}>
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {(Object.keys(conditions) as Condition[]).map((c) => (
+                    <SelectItem key={c} value={c}>
+                      {t(`conditions.${c}`)}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
             </Field>
           </div>
         </div>
         <div className="flex flex-col rounded-card bg-accent p-6 md:p-10 lg:col-span-5">
           <p className="text-sm font-semibold text-primary">{t("result")}</p>
-          <output htmlFor={`${id}-units ${id}-rent ${id}-region ${id}-condition`} aria-live="polite" className="mt-3 block">
+          <output htmlFor={`${id}-units ${id}-rent ${id}-region ${id}-condition`} aria-live="polite" className="mt-6 block">
             {range ? (
               <>
-                <span className="block font-heading text-[34px] font-semibold leading-[1.05] tracking-[-0.02em] text-heading tabular-nums md:text-[44px]">
-                  {money.format(range.low)}
-                  <span className="text-muted-foreground"> – </span>
-                  {money.format(range.high)}
+                <span className="grid gap-3">
+                  {([["low", range.low], ["high", range.high]] as const).map(([k, v]) => (
+                    <span key={k} className="flex items-baseline justify-between gap-4">
+                      <span className="text-[15px] font-medium text-muted-foreground">{t(k)}</span>
+                      <span className="font-heading text-[30px] font-semibold leading-none tracking-[-0.02em] text-heading md:text-[38px]">
+                        {money.format(v)}
+                      </span>
+                    </span>
+                  ))}
                 </span>
-                <span className="mt-3 block text-[15px]">
+                <span aria-hidden className="relative mt-5 block h-2 rounded-full bg-background">
+                  <span className="absolute inset-y-0 left-[12%] right-[12%] rounded-full bg-primary" />
+                  <span className="absolute top-1/2 left-[12%] size-4 -translate-1/2 rounded-full border-[3px] border-primary bg-background" />
+                  <span className="absolute top-1/2 right-[12%] size-4 translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-primary bg-background" />
+                </span>
+                <span className="mt-6 block border-t border-primary/15 pt-4 text-[15px] text-heading">
                   {t("perUnit", { amount: money.format(Math.round((range.low + range.high) / 2 / unitCount / 1000) * 1000) })}
                 </span>
               </>

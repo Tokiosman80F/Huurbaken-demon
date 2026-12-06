@@ -31,28 +31,28 @@ export function Pricing() {
             ))}
           </div>
           <div className="paper-slip-shadow lg:col-span-6">
-          <div className="paper-slip font-hand text-[20px] leading-snug text-heading px-6 pt-10 pb-12 md:px-10 md:pt-12 md:pb-14">
+          <div className="paper-slip px-6 pt-10 pb-12 md:px-10 md:pt-12 md:pb-14">
             <div className="border-b-2 border-dashed border-border pb-5 text-center">
-              <p className="text-[20px] font-bold text-primary">{t("example.title")}</p>
-              <h3 className="mt-1 font-hand text-[28px] font-bold leading-tight md:text-[32px]">{t("example.subtitle")}</h3>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">{t("example.title")}</p>
+              <h3 className="mt-2 text-[20px] font-medium md:text-[22px]">{t("example.subtitle")}</h3>
             </div>
-            <dl className="mt-2 text-[21px]">
+            <dl className="mt-2 text-[15px]">
               {rows.map((r) =>
                 r === "offer" ? (
-                  <div key={r} className="mt-2 flex flex-wrap items-baseline justify-between gap-x-4 border-t-4 border-double border-heading pt-5">
-                    <dt className="text-[28px] font-bold text-heading md:text-[32px]">{t(`example.rows.${r}.label`)}</dt>
+                  <div key={r} className="mt-2 flex flex-wrap items-baseline justify-between gap-x-4 border-t-4 border-double border-heading pt-5 font-sans">
+                    <dt className="font-heading text-[20px] font-semibold text-heading md:text-[22px]">{t(`example.rows.${r}.label`)}</dt>
                     <dd className="-rotate-2 font-hand text-[48px] font-bold leading-none text-primary md:text-[60px]">{t(`example.rows.${r}.value`)}</dd>
                   </div>
                 ) : (
                   <div key={r} className={cn("flex items-baseline justify-between gap-6 border-b border-dashed border-border py-3.5", r === "reference" && "font-medium text-heading")}>
                     <dt>{t(`example.rows.${r}.label`)}</dt>
-                    <dd className={cn("shrink-0 font-medium", r !== "reference" && "text-heading")}>{t(`example.rows.${r}.value`)}</dd>
+                    <dd className={cn("shrink-0 font-hand text-[22px] leading-none font-medium", r !== "reference" && "text-heading")}>{t(`example.rows.${r}.value`)}</dd>
                   </div>
                 ),
               )}
             </dl>
-            <p className="mt-8 border-t-2 border-dashed border-border pt-5">{t("example.costs")}</p>
-            <p className="mt-3 text-[18px] text-muted-foreground">{t("example.note")}</p>
+            <p className="mt-8 border-t-2 border-dashed border-border pt-5 text-[15px]">{t("example.costs")}</p>
+            <p className="mt-3 text-sm font-medium text-muted-foreground">{t("example.note")}</p>
           </div>
           </div>
           <blockquote className="rounded-card bg-accent px-6 py-7 font-heading text-[20px] font-medium leading-[1.35] tracking-[-0.01em] text-heading md:px-10 md:py-9 md:text-[26px] lg:col-span-12">
