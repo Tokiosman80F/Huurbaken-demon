@@ -1,0 +1,650 @@
+{
+  "Metadata": {
+    "siteName": "Huurbaken",
+    "home": {
+      "title": "Huurbaken | Wij kopen uw verhuurde vastgoed in Duitsland, met huurders",
+      "description": "Verkoop uw verhuurde appartement of pand in Duitsland rechtstreeks aan Huurbaken. Een vast bod binnen 2 werkdagen, één bezoek, notaris in Düsseldorf. Uw huurders blijven."
+    },
+    "howItWorks": {
+      "title": "Zo werkt het | Huurbaken",
+      "description": "Vier stappen van uw gegevens tot de notaris: een vast bod binnen 2 werkdagen, één bezoek ter bevestiging en een contract dat u 14 dagen vooraf kunt lezen."
+    },
+    "whatWeBuy": {
+      "title": "Wat wij kopen | Huurbaken",
+      "description": "Verhuurde appartementen, appartementengebouwen en panden met wonen en bedrijf in Duitsland. Ook geërfd vastgoed, panden met huurachterstand en panden die onderhoud nodig hebben."
+    },
+    "about": {
+      "title": "Over ons | Huurbaken",
+      "description": "Huurbaken is een koper, geen makelaar. Gevestigd in Düsseldorf en koopt verhuurd vastgoed in Duitsland van Nederlandstalige en internationale eigenaren."
+    },
+    "faq": {
+      "title": "Veelgestelde vragen | Huurbaken",
+      "description": "Wat er met uw huurders gebeurt, wat het u kost, hoe wij ons bod berekenen en hoe de afspraak bij de notaris verloopt."
+    },
+    "requestOffer": {
+      "title": "Bod aanvragen | Huurbaken",
+      "description": "Vertel ons in vier korte stappen over uw verhuurde vastgoed. Gratis en vrijblijvend; een vast bod binnen 2 werkdagen."
+    },
+    "thankYou": {
+      "title": "Bedankt | Huurbaken",
+      "description": "Wij hebben uw gegevens ontvangen."
+    },
+    "privacy": {
+      "title": "Privacyverklaring | Huurbaken",
+      "description": "Hoe Huurbaken omgaat met de persoonsgegevens die u ons stuurt."
+    },
+    "impressum": {
+      "title": "Impressum | Huurbaken",
+      "description": "Wettelijke vermelding van Huurbaken GmbH, Düsseldorf."
+    },
+    "notFound": {
+      "title": "Pagina niet gevonden | Huurbaken"
+    }
+  },
+  "Header": {
+    "skipToContent": "Direct naar de inhoud",
+    "homeLabel": "Huurbaken, naar de homepage",
+    "nav": {
+      "howItWorks": "Zo werkt het",
+      "whatWeBuy": "Wat wij kopen",
+      "about": "Over ons",
+      "faq": "Vragen"
+    },
+    "cta": "Vraag een bod aan",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "callUs": "Bel ons"
+  },
+  "LanguageSwitch": {
+    "label": "Taal",
+    "nl": "Nederlands",
+    "en": "English",
+    "switchTo": "Wissel naar {language}"
+  },
+  "OfferStart": {
+    "postcodeLabel": "Postcode van het pand",
+    "postcodePlaceholder": "bijv. 40210",
+    "typeLabel": "Soort vastgoed",
+    "typePlaceholder": "Kies een soort",
+    "submit": "Ontvang mijn bod",
+    "reassurance": "Duurt 2 minuten · Gratis en vrijblijvend · Vast bod binnen 2 werkdagen"
+  },
+  "PropertyTypes": {
+    "apartment": "Verhuurd appartement",
+    "house": "Verhuurd woonhuis",
+    "apartment_building": "Appartementengebouw",
+    "mixed_use": "Pand met wonen en bedrijf",
+    "commercial": "Bedrijfspand"
+  },
+  "Hero": {
+    "title": "Wij kopen uw verhuurde vastgoed. Met huurders en al.",
+    "lead": "Huurbaken koopt verhuurde appartementen en panden in Duitsland rechtstreeks van de eigenaar. Geen bezichtigingen, geen makelaar, niemand hoeft te vertrekken. Binnen twee werkdagen een vast bod.",
+    "imageAlt": "Bakstenen appartementengebouw met huurwoningen in een rustige woonstraat"
+  },
+  "Proof": {
+    "number": "2",
+    "unit": "werkdagen",
+    "label": "van uw gegevens tot een vast bod, met de berekening regel voor regel.",
+    "quotes": {
+      "q1": {
+        "text": "In het tweegezinshuis van mijn moeder woonden al 22 jaar dezelfde huurders. Ik wilde hen geen reeks bezichtigingen aandoen. Huurbaken kwam één keer, en daar bleef het bij.",
+        "name": "Annelies V.",
+        "place": "Venlo, verkocht in Mönchengladbach"
+      },
+      "q2": {
+        "text": "Twee van de zes woningen hadden een huurachterstand. Elke makelaar zei dat ik dat eerst moest oplossen. Huurbaken nam het mee in de prijs en schreef precies op hoeveel.",
+        "name": "Martin K.",
+        "place": "Krefeld"
+      },
+      "q3": {
+        "text": "Ik woon in Utrecht, het gebouw staat in Duisburg. Elk gesprek ging in het Nederlands, en de notaris in Düsseldorf kostte één ochtend, met een tolk aan tafel.",
+        "name": "Pieter de G.",
+        "place": "Utrecht, verkocht in Duisburg"
+      }
+    },
+    "note": "Citaten van fictieve eigenaren, voor deze demonstratiesite."
+  },
+  "Steps": {
+    "eyebrow": "Zo werkt het",
+    "title": "Vier stappen, één bezoek",
+    "intro": "U beslist bij elke stap. Tot u bij de notaris tekent, is niets bindend voor u.",
+    "items": {
+      "s1": {
+        "title": "Vertel ons over het pand",
+        "body": "Postcode, soort, aantal woningen en, als u die weet, de jaarhuur. Dat kost ongeveer vier minuten."
+      },
+      "s2": {
+        "title": "Een vast bod binnen 2 werkdagen",
+        "body": "Een vaste prijs met de berekening erachter: huur, ligging, staat en huursituatie. Per e-mail, of telefonisch als u dat liever heeft."
+      },
+      "s3": {
+        "title": "Eén bezoek",
+        "body": "Een van onze taxateurs komt één keer langs, met u of uw beheerder, om te controleren wat u ons vertelde. Klopt het, dan wordt het bod bindend, 4 weken geldig."
+      },
+      "s4": {
+        "title": "Notaris in Düsseldorf",
+        "body": "U ontvangt het conceptcontract minstens 14 dagen voor de afspraak. De betaling volgt zodra de notaris bevestigt dat aan de voorwaarden is voldaan."
+      }
+    },
+    "more": "Lees het volledige proces"
+  },
+  "Timeline": {
+    "eyebrow": "Tijd tot verkoop",
+    "title": "Weken, geen maanden",
+    "intro": "Een verhuurde woning trekt vooral beleggers, dus een verkoop via een makelaar duurt vaak langer dan eigenaren verwachten. Zo verhouden de twee routes zich.",
+    "huurbaken": {
+      "label": "Verkopen aan Huurbaken",
+      "total": "ongeveer 6 tot 10 weken",
+      "phases": {
+        "estimate": "Vast bod: 2 werkdagen",
+        "visit": "Bezoek en bindend bod: 1 tot 2 weken",
+        "draft": "Conceptcontract en 14 dagen bedenktijd: 2 weken",
+        "payment": "Notaris tot betaling: 3 tot 6 weken"
+      }
+    },
+    "agent": {
+      "label": "Verkopen via een makelaar",
+      "total": "ongeveer 5 tot 9 maanden",
+      "phases": {
+        "prepare": "Waardebepaling, documenten, advertentie: 2 tot 4 weken",
+        "market": "Verkoop en bezichtigingen: 2 tot 6 maanden",
+        "finance": "Hypotheek van de koper: 3 tot 6 weken",
+        "payment": "Notaris tot betaling: 4 tot 8 weken"
+      }
+    },
+    "weeks": "{count, plural, one {# week} other {# weken}}",
+    "note": "Schatting, op basis van gebruikelijke verkopen van verhuurde woningen in Duitsland. Een erfenis, meerdere eigenaren of een ontbrekend energielabel kunnen bij beide routes tijd kosten."
+  },
+  "Tenants": {
+    "eyebrow": "Uw huurders",
+    "title": "Uw huurders blijven. Hun huurcontract ook.",
+    "lead": "Het Duitse recht is duidelijk: Kauf bricht nicht Miete. Een verkoop beëindigt geen huurovereenkomst (§ 566 BGB). Als wij kopen, nemen wij elk huurcontract over zoals het is.",
+    "points": {
+      "p1": {
+        "title": "Huurcontracten lopen ongewijzigd door",
+        "body": "Huur, opzegtermijnen en afspraken blijven zoals ze zijn. Alleen de naam van de verhuurder verandert."
+      },
+      "p2": {
+        "title": "Borgsommen gaan naar ons",
+        "body": "Wij nemen de waarborgsommen over en zijn verantwoordelijk voor de terugbetaling (§ 566a BGB)."
+      },
+      "p3": {
+        "title": "Huurders horen het van ons samen",
+        "body": "Na de notaris schrijven wij uw huurders samen met u, zodat niemand het via via hoort."
+      },
+      "p4": {
+        "title": "Geen stroom bezichtigingen",
+        "body": "Eén bezoek, vooraf met u afgesproken. Wij hoeven niet elke woning te zien."
+      }
+    },
+    "exception": "Eén uitzondering controleren wij voor u: is een woning na het begin van de huur gesplitst in appartementsrechten, dan kan de huurder bij de eerste verkoop een voorkeursrecht hebben (§ 577 BGB). Dat bekijken wij vóór de notaris, niet erna.",
+    "dutchNote": "In Nederland kent u hetzelfde principe: koop breekt geen huur."
+  },
+  "WhatWeBuy": {
+    "eyebrow": "Wat wij kopen",
+    "title": "Verhuurd vastgoed, zoals het is",
+    "intro": "Wij kopen in Noordrijn-Westfalen, Nedersaksen en Rijnland-Palts. Twijfelt u of uw pand past? Stuur de gegevens toch; u krijgt hoe dan ook antwoord.",
+    "cards": {
+      "apartment": {
+        "title": "Verhuurd appartement",
+        "body": "Eén appartementsrecht met een huurder erin, ook in een grote vereniging van eigenaren."
+      },
+      "building": {
+        "title": "Appartementengebouw",
+        "body": "Van 3 tot ongeveer 40 woningen, geheel of deels verhuurd. Oudere gebouwen zijn welkom."
+      },
+      "mixedUse": {
+        "title": "Wonen en bedrijf",
+        "body": "Woningen boven een winkel, kantoor of praktijk. De bedrijfshuurcontracten nemen wij ook over."
+      },
+      "inherited": {
+        "title": "Geërfd vastgoed",
+        "body": "Voor erfgenamen die geen verhuurder willen worden, of de erfenis in geld willen verdelen."
+      },
+      "arrears": {
+        "title": "Huurachterstand",
+        "body": "Huurders met een achterstand of een lopende rechtszaak. Wij rekenen het in de prijs en nemen het over."
+      },
+      "renovation": {
+        "title": "Onderhoud nodig",
+        "body": "Oude verwarming, een dak dat aan de beurt is, vocht in de kelder. U hoeft vóór de verkoop niets te herstellen."
+      }
+    },
+    "more": "Bekijk alles wat wij kopen"
+  },
+  "Calculation": {
+    "eyebrow": "Ons bod",
+    "title": "Zo komen wij tot ons bod",
+    "intro": "Ons bod is gebaseerd op vier factoren. U ziet ze alle vier in uw schriftelijke bod, met de bedragen.",
+    "factors": {
+      "rent": {
+        "title": "Huur",
+        "body": "De huidige kale huur, vergeleken met de lokale huurprijsindex (Mietspiegel) en de wettelijke ruimte voor verhoging."
+      },
+      "location": {
+        "title": "Ligging",
+        "body": "Straat, wijk en stad: vraag naar huurwoningen, bereikbaarheid en de grondwaarde (Bodenrichtwert)."
+      },
+      "condition": {
+        "title": "Staat",
+        "body": "Werk dat binnen vijf jaar nodig is: dak, verwarming, kozijnen, elektra. Wij trekken af wat het kost, niet meer."
+      },
+      "tenancy": {
+        "title": "Huursituatie",
+        "body": "Looptijd van de contracten, achterstanden, leegstand en lopende geschillen. Stabiele huurrelaties verhogen de prijs."
+      }
+    },
+    "example": {
+      "title": "Rekenvoorbeeld",
+      "subtitle": "Appartementengebouw in Krefeld, 6 woningen, bouwjaar 1962",
+      "rows": {
+        "rent": {
+          "label": "Kale huur per jaar",
+          "value": "€ 54.000"
+        },
+        "multiplier": {
+          "label": "Factor voor deze ligging en dit type",
+          "value": "× 16"
+        },
+        "reference": {
+          "label": "Referentiewaarde",
+          "value": "€ 864.000"
+        },
+        "works": {
+          "label": "Verwarming en dak binnen 5 jaar",
+          "value": "− € 72.000"
+        },
+        "risk": {
+          "label": "Onze marge voor risico, financiering en aanhouden (8%)",
+          "value": "− € 63.000"
+        },
+        "offer": {
+          "label": "Ons bod",
+          "value": "€ 729.000"
+        }
+      },
+      "costs": "Daarnaast betaalt u geen makelaarscourtage. Wij betalen de notaris, het kadaster en de overdrachtsbelasting.",
+      "note": "Voorbeeld met afgeronde bedragen. Geen bod."
+    },
+    "promise": "Ons bod verandert alleen als het bezoek iets laat zien wat u ons niet had verteld. Is dat zo, dan laten wij u schriftelijk zien wat en hoeveel."
+  },
+  "Faq": {
+    "eyebrow": "Vragen",
+    "title": "Veelgestelde vragen",
+    "items": {
+      "tenantsLeave": {
+        "q": "Moeten mijn huurders vertrekken?",
+        "a": "Nee. Wij kopen met de huurders erin en nemen elk huurcontract ongewijzigd over (§ 566 BGB). Wij kopen niet om gebouwen leeg te maken."
+      },
+      "cost": {
+        "q": "Wat kost verkopen aan Huurbaken mij?",
+        "a": "Niets voor de verkoop zelf: geen makelaarscourtage, geen kosten voor het bod of het bezoek. Wij betalen de notaris, het kadaster en de overdrachtsbelasting. Staat er nog een hypotheek op het pand, dan zijn de kosten om die uit het kadaster te laten doorhalen voor de verkoper, meestal enkele honderden euro's."
+      },
+      "price": {
+        "q": "Hoe komt u tot de prijs?",
+        "a": "Op basis van de huur, de ligging, de staat en de huursituatie. Uw schriftelijke bod toont elke factor met het bedrag, zodat u het kunt controleren of een second opinion kunt vragen. Het verandert alleen als het bezoek iets laat zien wat u ons niet had verteld."
+      },
+      "abroad": {
+        "q": "Ik woon in Nederland. Moet ik naar Duitsland reizen?",
+        "a": "Hooguit één keer, voor de afspraak bij de notaris in Düsseldorf. Wij regelen een beëdigde tolk, zodat u elk woord begrijpt. Reist u liever niet, dan kunt u ook een volmacht tekenen; wij leggen u de stappen uit."
+      },
+      "heirs": {
+        "q": "Wij hebben het pand met meerdere erfgenamen geërfd. Kunnen wij toch verkopen?",
+        "a": "Ja, als alle erfgenamen akkoord zijn. De notaris heeft een bewijs van erfrecht nodig, meestal een Erbschein of een notarieel testament. Wij spreken graag met alle erfgenamen samen."
+      },
+      "arrears": {
+        "q": "Een van mijn huurders heeft een huurachterstand. Is dat een probleem?",
+        "a": "Niet voor ons. Wij nemen achterstanden en lopende geschillen mee in de prijs en handelen ze na de verkoop af. U hoeft ze niet eerst op te lossen."
+      },
+      "documents": {
+        "q": "Welke documenten heb ik nodig?",
+        "a": "Voor het eerste bod niets. Voor het bindende bod: de huurcontracten of een huurlijst, een recent uittreksel uit het kadaster (Grundbuchauszug) en het energielabel (Energieausweis), dat in Duitsland bij elke verkoop verplicht is. Bij een appartement ook de splitsingsakte en de notulen van de laatste ledenvergaderingen."
+      },
+      "tax": {
+        "q": "Betaal ik belasting over de verkoop?",
+        "a": "In Duitsland is de winst op verhuurd vastgoed dat u langer dan tien jaar bezit meestal belastingvrij (§ 23 EStG). Binnen tien jaar kan het belast zijn. Wij zijn geen belastingadviseur; laat uw situatie door een adviseur bekijken."
+      },
+      "funds": {
+        "q": "Hoe betaalt u het pand?",
+        "a": "Met eigen middelen. Ons contract kent geen financieringsvoorbehoud, dus de verkoop hangt niet af van een bank die ja zegt."
+      },
+      "tenantBuys": {
+        "q": "Kan mijn huurder de woning in plaats daarvan kopen?",
+        "a": "Soms heeft de huurder dat recht. Is een woning gesplitst in appartementsrechten nadat de huurder erin trok, dan mag de huurder bij de eerste verkoop kopen tegen dezelfde voorwaarden (§ 577 BGB). Dat controleren wij vóór de notaris."
+      },
+      "data": {
+        "q": "Wat gebeurt er met de gegevens die ik stuur?",
+        "a": "Wij gebruiken ze alleen om uw bod te maken en contact met u op te nemen. Wij verkopen of delen ze niet. U kunt ons altijd vragen ze te verwijderen."
+      },
+      "changeMind": {
+        "q": "Wat als ik van gedachten verander?",
+        "a": "Het bod en het bezoek zijn gratis en vrijblijvend. Tot u bij de notaris tekent, kunt u op elk moment stoppen, zonder kosten en zonder opgave van reden. Na ondertekening is de koop bindend voor beide partijen; daarom ontvangt u het concept 14 dagen vooraf."
+      },
+      "sellPart": {
+        "q": "Kan ik ook een deel van mijn vastgoed verkopen?",
+        "a": "Ja, als de woningen afzonderlijke appartementsrechten zijn, elk met een eigen inschrijving in het kadaster. Een gebouw dat niet gesplitst is, kan alleen als geheel worden verkocht; eerst splitsen kost maanden en loont zelden. Wij vertellen u wat voor uw pand geldt."
+      }
+    },
+    "ask": {
+      "title": "Staat uw vraag er niet bij?",
+      "body": "Schrijf ons. Binnen één werkdag antwoordt een medewerker, in het Nederlands, Engels of Duits.",
+      "button": "Stel uw vraag",
+      "emailSubject": "Vraag over de verkoop van mijn pand"
+    },
+    "more": "Alle vragen",
+    "groups": {
+      "process": "Werkwijze",
+      "price": "Prijs en kosten",
+      "tenants": "Huurders",
+      "legal": "Juridisch en belasting"
+    }
+  },
+  "ClosingCta": {
+    "title": "Ontdek wat uw verhuurde vastgoed ons waard is.",
+    "body": "Schriftelijk binnen 2 werkdagen, met de berekening. Vrijblijvend.",
+    "contact": "Liever eerst even praten? Bel {name} op {phone}."
+  },
+  "Footer": {
+    "tagline": "Wij kopen verhuurd vastgoed in Duitsland, met huurders.",
+    "columns": {
+      "company": "Huurbaken",
+      "help": "Hulp",
+      "legal": "Juridisch"
+    },
+    "links": {
+      "howItWorks": "Zo werkt het",
+      "whatWeBuy": "Wat wij kopen",
+      "about": "Over ons",
+      "faq": "Veelgestelde vragen",
+      "requestOffer": "Bod aanvragen",
+      "impressum": "Impressum",
+      "privacy": "Privacyverklaring"
+    },
+    "contact": {
+      "title": "Contact",
+      "street": "Kaiserswerther Straße 70",
+      "city": "40477 Düsseldorf, Duitsland",
+      "phone": "+49 211 000 000 00",
+      "email": "kontakt@huurbaken.de",
+      "hours": "Ma t/m vr, 9.00 tot 17.00 uur",
+      "languages": "Wij spreken Nederlands, Duits en Engels."
+    },
+    "copyright": "© {year} Huurbaken GmbH",
+    "fictional": "Huurbaken is een fictief bedrijf. Deze site is gemaakt voor een ontwerpopdracht; er worden geen echte biedingen gedaan."
+  },
+  "HowItWorksPage": {
+    "title": "Zo werkt verkopen aan Huurbaken",
+    "lead": "Van uw gegevens tot het geld op uw rekening in ongeveer 6 tot 10 weken. Dit gebeurt er bij elke stap, wat u doet en wat wij doen.",
+    "youDo": "Wat u doet",
+    "weDo": "Wat wij doen",
+    "duration": "Hoe lang",
+    "steps": {
+      "s1": {
+        "title": "U stuurt ons de gegevens",
+        "youDo": "Vul het formulier in: postcode, soort, aantal woningen en de huur als u die weet.",
+        "weDo": "Een collega belt of mailt u op het tijdstip dat u koos, om een paar punten te bevestigen.",
+        "duration": "Ongeveer 4 minuten"
+      },
+      "s2": {
+        "title": "Wij sturen een vast bod",
+        "youDo": "Lees het. Stel vragen, of vraag iemand die u vertrouwt om een second opinion.",
+        "weDo": "Wij sturen een vaste prijs met elke factor en elk bedrag: huur, ligging, staat, huursituatie.",
+        "duration": "Binnen 2 werkdagen"
+      },
+      "s3": {
+        "title": "Eén bezoek ter bevestiging van het bod",
+        "youDo": "Laat ons één keer binnen, of vraag uw beheerder dat te doen. Stuur de documenten van onze lijst.",
+        "weDo": "Een taxateur bekijkt het gebouw en de woningen die wij afspraken. Klopt het met wat u ons vertelde, dan wordt het bod bindend, 4 weken geldig. Zo niet, dan laten wij u schriftelijk zien wat er verandert en hoeveel.",
+        "duration": "1 tot 2 weken"
+      },
+      "s4": {
+        "title": "Notaris en betaling",
+        "youDo": "Lees het conceptcontract en teken bij de notaris in Düsseldorf, zelf of met een volmacht.",
+        "weDo": "Wij schakelen de notaris in, betalen alle kosten koper, regelen een tolk en maken de koopsom over zodra de notaris bevestigt.",
+        "duration": "5 tot 8 weken, inclusief 14 dagen bedenktijd"
+      }
+    },
+    "documents": {
+      "title": "Documenten voor het bindende bod",
+      "intro": "Voor het eerste bod heeft u deze niet nodig. Ontbreekt er iets, dan helpen wij u het op te vragen.",
+      "items": {
+        "leases": "Huurcontracten of een huurlijst met de huidige huren",
+        "landRegister": "Uittreksel uit het kadaster (Grundbuchauszug), niet ouder dan 3 maanden",
+        "energy": "Energielabel (Energieausweis), wettelijk verplicht bij verkoop",
+        "serviceCharges": "De laatste afrekening servicekosten (Nebenkostenabrechnung)",
+        "division": "Bij een appartement: de splitsingsakte (Teilungserklärung)",
+        "minutes": "Bij een appartement: notulen van de laatste drie ledenvergaderingen"
+      }
+    },
+    "after": {
+      "title": "Na de verkoop",
+      "body": "Wij schrijven de huurders samen met u, nemen de borgsommen over en spreken in het contract af wie de afrekening servicekosten over het lopende jaar maakt. Meestal doen wij dat en verrekenen wij het saldo met u."
+    }
+  },
+  "WhatWeBuyPage": {
+    "title": "Wat wij kopen",
+    "lead": "Verhuurde woningen en panden in Duitsland, in de staat waarin ze zijn. Hieronder de soorten vastgoed en de situaties die wij het vaakst zien.",
+    "typesTitle": "Soorten vastgoed",
+    "types": {
+      "apartment": "Losse verhuurde appartementen, ook in grote verenigingen van eigenaren.",
+      "house": "Verhuurde eengezins- en tweegezinswoningen.",
+      "apartment_building": "Appartementengebouwen van 3 tot ongeveer 40 woningen, geheel of deels verhuurd.",
+      "mixed_use": "Panden met woningen en winkels, kantoren of praktijken.",
+      "commercial": "Bedrijfspanden verhuurd aan winkels, kantoren of praktijken."
+    },
+    "situationsTitle": "Situaties",
+    "notTitle": "Wat wij meestal niet kopen",
+    "notIntro": "Dat zeggen wij liever nu dan na een bezoek.",
+    "not": {
+      "vacantHouse": "Lege gezinswoningen. Een eigenaar-bewoner betaalt op de vrije markt vaak meer.",
+      "land": "Bouwgrond en landbouwgrond.",
+      "holiday": "Vakantiewoningen en kortverhuur.",
+      "abroad": "Vastgoed buiten Duitsland."
+    }
+  },
+  "AboutPage": {
+    "title": "Een koper, geen makelaar",
+    "lead": "Huurbaken koopt verhuurd vastgoed in Duitsland rechtstreeks van de eigenaar. Wij zetten het niet te koop en zoeken geen koper: wij zijn de koper.",
+    "story": {
+      "title": "Waarom wij bestaan",
+      "p1": "Een verhuurde woning is in Duitsland moeilijk te verkopen. Gezinnen die een huis zoeken kunnen er niet in, dus de kopers zijn beleggers, en die willen korting voor elke onzekerheid. Veel eigenaren wachten maanden op een prijs die ze niet hadden verwacht.",
+      "p2": "Wij begonnen Huurbaken in 2019 in Düsseldorf om die verkoop eenvoudig te maken: één bezoek, een berekening die u kunt lezen, en een datum bij de notaris."
+    },
+    "dutch": {
+      "title": "Waarom wij Nederlands spreken",
+      "body": "Düsseldorf ligt een half uur van de Nederlandse grens. Veel eigenaren van verhuurd vastgoed in Noordrijn-Westfalen wonen in Nederland of België, vaak na een erfenis. Ons team spreekt Nederlands, Duits en Engels, en wij vertalen de Duitse papieren voor u."
+    },
+    "principles": {
+      "title": "Hoe wij werken",
+      "items": {
+        "writing": {
+          "title": "Alles op papier",
+          "body": "Elk bod komt met de berekening. U kunt het controleren, ter discussie stellen en aan anderen laten zien."
+        },
+        "oneVisit": {
+          "title": "Eén bezoek",
+          "body": "Wij lopen niet vaker dan één keer door de woningen van uw huurders."
+        },
+        "costs": {
+          "title": "Wij betalen de kosten koper",
+          "body": "Notaris, kadaster en overdrachtsbelasting zijn voor ons. Geen courtage aan uw kant."
+        },
+        "noPressure": {
+          "title": "Geen druk",
+          "body": "Ons bindende bod blijft 4 weken geldig. Zegt u nee, dan bellen wij niet opnieuw."
+        }
+      }
+    },
+    "team": {
+      "title": "Met wie u spreekt",
+      "note": "Fictief team voor deze demonstratiesite.",
+      "members": {
+        "lena": {
+          "name": "Lena Hoffmann",
+          "role": "Directeur",
+          "body": "Beheerde negen jaar de huurportefeuille van een Düsseldorfse woningcoöperatie voordat zij Huurbaken oprichtte."
+        },
+        "sanne": {
+          "name": "Sanne de Vries",
+          "role": "Contactpersoon eigenaren",
+          "body": "Opgegroeid in Nijmegen. Spreekt elke Nederlandse en Belgische eigenaar vóór het bezoek, en gaat mee naar de notaris."
+        },
+        "jonas": {
+          "name": "Jonas Becker",
+          "role": "Taxateur",
+          "body": "Gecertificeerd vastgoedtaxateur. Doet elk bezoek en schrijft elke berekening die u ontvangt."
+        }
+      }
+    },
+    "office": {
+      "title": "Ons kantoor",
+      "body": "Kaiserswerther Straße 70, 40477 Düsseldorf. Bezoek op afspraak."
+    }
+  },
+  "FaqPage": {
+    "title": "Veelgestelde vragen",
+    "lead": "Over uw huurders, de prijs, de kosten en de afspraak bij de notaris."
+  },
+  "OfferForm": {
+    "title": "Bod aanvragen",
+    "lead": "Vier korte stappen. Gratis en vrijblijvend; u ontvangt binnen 2 werkdagen een vast bod.",
+    "progress": "Stap {step} van {total}",
+    "stepNames": {
+      "type": "Vastgoed",
+      "location": "Ligging en huur",
+      "situation": "Situatie",
+      "contact": "Contactgegevens"
+    },
+    "type": {
+      "title": "Om wat voor vastgoed gaat het?",
+      "hint": "Kies wat het beste past."
+    },
+    "location": {
+      "title": "Waar ligt het, en hoe groot is het?",
+      "postcode": "Postcode",
+      "postcodeHint": "Duitse postcode, 5 cijfers",
+      "city": "Plaats",
+      "units": "Aantal verhuurde woningen of units",
+      "unitsHint": "Voor één appartement of woonhuis: 1",
+      "rent": "Kale huur per jaar, in euro (optioneel)",
+      "rentHint": "Een schatting is goed. Zo wordt ons eerste bod preciezer."
+    },
+    "situation": {
+      "title": "Is een van deze situaties van toepassing?",
+      "hint": "Optioneel. Kies alles wat past, of sla deze stap over.",
+      "options": {
+        "inherited": "Ik heb het pand geërfd",
+        "co_owners": "Er zijn meerdere eigenaren of erfgenamen",
+        "arrears": "Een huurder heeft een huurachterstand",
+        "renovation": "Er is onderhoud nodig aan het gebouw",
+        "stop_letting": "Ik wil geen verhuurder meer zijn",
+        "live_abroad": "Ik woon buiten Duitsland",
+        "other": "Iets anders"
+      }
+    },
+    "contact": {
+      "title": "Hoe kunnen wij u bereiken?",
+      "name": "Volledige naam",
+      "email": "E-mailadres",
+      "phone": "Telefoonnummer (optioneel)",
+      "phoneHint": "Met landcode, bijv. +31 of +49",
+      "contactTime": "Beste moment om te bellen",
+      "contactTimes": {
+        "morning": "Ochtend (9.00 tot 12.00 uur)",
+        "afternoon": "Middag (12.00 tot 17.00 uur)",
+        "anytime": "Maakt niet uit",
+        "email_only": "Liever alleen per e-mail"
+      },
+      "consent": "Ik ga ermee akkoord dat Huurbaken deze gegevens gebruikt om een bod te maken en contact met mij op te nemen. Zie de <link>privacyverklaring</link>."
+    },
+    "buttons": {
+      "next": "Volgende",
+      "back": "Vorige",
+      "skip": "Deze stap overslaan",
+      "submit": "Verstuur mijn gegevens",
+      "sending": "Bezig met versturen…"
+    },
+    "errors": {
+      "required": "Vul dit veld in.",
+      "typeRequired": "Kies een soort vastgoed.",
+      "postcode": "Vul een Duitse postcode van 5 cijfers in.",
+      "units": "Vul een heel getal tussen 1 en 500 in.",
+      "rent": "Vul een bedrag in euro in, zonder decimalen.",
+      "email": "Vul een geldig e-mailadres in.",
+      "phone": "Vul een geldig telefoonnummer in.",
+      "name": "Vul uw naam in.",
+      "consent": "Wij hebben uw toestemming nodig om contact met u op te nemen.",
+      "server": "Er ging iets mis aan onze kant. Uw gegevens zijn niet verstuurd. Probeer het opnieuw, of mail ons op kontakt@huurbaken.de.",
+      "rateLimit": "U heeft in korte tijd meerdere aanvragen verstuurd. Wacht een paar minuten en probeer het opnieuw.",
+      "spam": "Uw aanvraag kon niet worden gecontroleerd. Laad de pagina opnieuw en probeer het nog eens."
+    },
+    "aside": {
+      "title": "Liever even praten?",
+      "body": "Bel {name} op {phone}, ma t/m vr 9.00 tot 17.00 uur. Of mail naar {email}."
+    }
+  },
+  "ThankYou": {
+    "title": "Dank u wel. Wij bellen u binnen één werkdag.",
+    "lead": "Dit gebeurt er nu.",
+    "steps": {
+      "s1": "Binnen één werkdag neemt {name} contact met u op, op het tijdstip dat u koos, om een paar punten te bevestigen.",
+      "s2": "Binnen 2 werkdagen ontvangt u schriftelijk het vaste bod, met de volledige berekening.",
+      "s3": "Daarna beslist u of u een bezoek wilt. Tot de notaris is niets bindend."
+    },
+    "home": "Terug naar de homepage"
+  },
+  "NotFound": {
+    "title": "Deze pagina bestaat niet.",
+    "body": "De link is misschien oud of verkeerd getypt.",
+    "home": "Naar de homepage",
+    "offer": "Bod aanvragen"
+  },
+  "Privacy": {
+    "title": "Privacyverklaring",
+    "updated": "Laatst bijgewerkt: 6 december 2026",
+    "sections": {
+      "controller": {
+        "title": "Wie is verantwoordelijk",
+        "body": "Huurbaken GmbH, Kaiserswerther Straße 70, 40477 Düsseldorf, Duitsland, e-mail kontakt@huurbaken.de, is verantwoordelijk voor de verwerking van uw gegevens onder de AVG."
+      },
+      "data": {
+        "title": "Wat wij verzamelen",
+        "body": "Als u een bod aanvraagt: de gegevens over het pand die u invult, uw naam, e-mailadres, telefoonnummer als u dat opgeeft, het gewenste contactmoment, de taal van de pagina en de pagina waarvandaan u het formulier verstuurde. Wij gebruiken geen trackingcookies."
+      },
+      "purpose": {
+        "title": "Waarom wij ze gebruiken",
+        "body": "Om uw bod te maken en daarover contact met u op te nemen (art. 6 lid 1 sub b AVG, stappen vóór een overeenkomst) en met uw toestemming (art. 6 lid 1 sub a AVG). Wij verkopen uw gegevens niet en gebruiken ze niet voor reclame."
+      },
+      "processors": {
+        "title": "Wie ze voor ons verwerkt",
+        "body": "Vercel (hosting van de website), Supabase (database, EU-regio), Resend (e-mailmeldingen) en Cloudflare Turnstile (bescherming tegen spam). Met elk van hen is een verwerkersovereenkomst gesloten."
+      },
+      "retention": {
+        "title": "Hoe lang wij ze bewaren",
+        "body": "Volgt er geen verkoop, dan verwijderen wij uw aanvraag na 12 maanden. Verkoopt u aan ons, dan bewaren wij de gegevens zo lang als het Duitse belasting- en handelsrecht vereist."
+      },
+      "rights": {
+        "title": "Uw rechten",
+        "body": "U kunt inzage, correctie, verwijdering, beperking of een kopie van uw gegevens vragen, bezwaar maken tegen de verwerking en uw toestemming altijd intrekken. Mail naar kontakt@huurbaken.de. U kunt ook een klacht indienen bij een toezichthouder, in Noordrijn-Westfalen de LDI NRW, of in Nederland de Autoriteit Persoonsgegevens."
+      }
+    }
+  },
+  "Impressum": {
+    "title": "Impressum",
+    "intro": "Gegevens volgens § 5 DDG",
+    "company": "Huurbaken GmbH",
+    "address": "Kaiserswerther Straße 70, 40477 Düsseldorf, Duitsland",
+    "representedBy": "Directeur: Lena Hoffmann",
+    "register": "Handelsregister: Amtsgericht Düsseldorf, HRB 00000",
+    "vat": "Btw-nummer: DE000000000",
+    "contact": "Telefoon +49 211 000 000 00 · kontakt@huurbaken.de",
+    "responsible": "Verantwoordelijk voor de inhoud volgens § 18 lid 2 MStV: Lena Hoffmann, adres als boven",
+    "fictional": "Huurbaken GmbH is een fictief bedrijf. Alle namen, nummers en registergegevens op deze pagina zijn voorbeelden voor een ontwerpopdracht."
+  },
+  "ContactPerson": {
+    "name": "Sanne de Vries",
+    "role": "Uw contactpersoon. Spreekt Nederlands, Duits en Engels.",
+    "phone": "+49 211 000 000 01",
+    "email": "sanne.devries@huurbaken.de"
+  }
+}

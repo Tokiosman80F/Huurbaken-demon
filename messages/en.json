@@ -1,0 +1,650 @@
+{
+  "Metadata": {
+    "siteName": "Huurbaken",
+    "home": {
+      "title": "Huurbaken | We buy rented property in Germany, tenants included",
+      "description": "Sell your rented apartment or building in Germany directly to Huurbaken. A fixed offer in 2 working days, one visit, notary in Düsseldorf. Your tenants stay."
+    },
+    "howItWorks": {
+      "title": "How it works | Huurbaken",
+      "description": "Four steps from your details to the notary: a fixed offer in 2 working days, one visit to confirm it and a contract you can read 14 days in advance."
+    },
+    "whatWeBuy": {
+      "title": "What we buy | Huurbaken",
+      "description": "Rented apartments, apartment buildings and mixed-use buildings in Germany. Also inherited property, buildings with rent arrears and buildings that need work."
+    },
+    "about": {
+      "title": "About us | Huurbaken",
+      "description": "Huurbaken is a buyer, not an agent. Based in Düsseldorf, buying rented property in Germany from Dutch-speaking and international owners."
+    },
+    "faq": {
+      "title": "Frequently asked questions | Huurbaken",
+      "description": "What happens to your tenants, what it costs you, how we calculate our offer and how the notary appointment works."
+    },
+    "requestOffer": {
+      "title": "Request an offer | Huurbaken",
+      "description": "Tell us about your rented property in four short steps. Free and without obligation; a fixed offer within 2 working days."
+    },
+    "thankYou": {
+      "title": "Thank you | Huurbaken",
+      "description": "We have received your details."
+    },
+    "privacy": {
+      "title": "Privacy policy | Huurbaken",
+      "description": "How Huurbaken handles the personal data you send us."
+    },
+    "impressum": {
+      "title": "Impressum | Huurbaken",
+      "description": "Legal notice for Huurbaken GmbH, Düsseldorf."
+    },
+    "notFound": {
+      "title": "Page not found | Huurbaken"
+    }
+  },
+  "Header": {
+    "skipToContent": "Skip to content",
+    "homeLabel": "Huurbaken, to the homepage",
+    "nav": {
+      "howItWorks": "How it works",
+      "whatWeBuy": "What we buy",
+      "about": "About us",
+      "faq": "FAQ"
+    },
+    "cta": "Get an offer",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "callUs": "Call us"
+  },
+  "LanguageSwitch": {
+    "label": "Language",
+    "nl": "Nederlands",
+    "en": "English",
+    "switchTo": "Switch to {language}"
+  },
+  "OfferStart": {
+    "postcodeLabel": "Postcode of the property",
+    "postcodePlaceholder": "e.g. 40210",
+    "typeLabel": "Property type",
+    "typePlaceholder": "Choose a type",
+    "submit": "Get my offer",
+    "reassurance": "Takes 2 minutes · Free and without obligation · Fixed offer within 2 working days"
+  },
+  "PropertyTypes": {
+    "apartment": "Rented apartment",
+    "house": "Rented house",
+    "apartment_building": "Apartment building",
+    "mixed_use": "Residential and commercial building",
+    "commercial": "Commercial building"
+  },
+  "Hero": {
+    "title": "We buy your rented property. Tenants included.",
+    "lead": "Huurbaken buys rented apartments and buildings in Germany directly from their owners. No viewings, no estate agent, no notice for anyone. A fixed offer within two working days.",
+    "imageAlt": "Brick apartment building with rented flats on a quiet residential street"
+  },
+  "Proof": {
+    "number": "2",
+    "unit": "working days",
+    "label": "from your details to a fixed offer, with the calculation shown line by line.",
+    "quotes": {
+      "q1": {
+        "text": "My mother's two-family house had the same tenants for 22 years. I did not want to put them through a row of viewings. Huurbaken came once, and that was the only visit.",
+        "name": "Annelies V.",
+        "place": "Venlo, selling in Mönchengladbach"
+      },
+      "q2": {
+        "text": "Two of the six flats were behind on rent. Every agent told me to sort that out first. Huurbaken took it into the price and wrote down exactly how much.",
+        "name": "Martin K.",
+        "place": "Krefeld"
+      },
+      "q3": {
+        "text": "I live in Utrecht, the building is in Duisburg. Every call was in Dutch, and the notary appointment in Düsseldorf took one morning, with an interpreter at the table.",
+        "name": "Pieter de G.",
+        "place": "Utrecht, selling in Duisburg"
+      }
+    },
+    "note": "Quotes from fictional owners, for this demonstration site."
+  },
+  "Steps": {
+    "eyebrow": "How it works",
+    "title": "Four steps, one visit",
+    "intro": "You decide at every step. Until you sign at the notary, nothing is binding for you.",
+    "items": {
+      "s1": {
+        "title": "Tell us about the property",
+        "body": "Postcode, type, number of units and, if you know it, the annual rent. It takes about four minutes."
+      },
+      "s2": {
+        "title": "A fixed offer in 2 working days",
+        "body": "A fixed price with the calculation behind it: rent, location, condition and tenancy. By email, or by phone if you prefer."
+      },
+      "s3": {
+        "title": "One visit",
+        "body": "One of our surveyors visits once, with you or your property manager, to check what you told us. If it matches, the offer becomes binding, valid for 4 weeks."
+      },
+      "s4": {
+        "title": "Notary in Düsseldorf",
+        "body": "You receive the draft contract at least 14 days before the appointment. Payment follows as soon as the notary confirms the conditions are met."
+      }
+    },
+    "more": "Read the full process"
+  },
+  "Timeline": {
+    "eyebrow": "Time to sale",
+    "title": "Weeks, not months",
+    "intro": "A tenanted property mostly interests investors, so a sale through an agent often takes longer than owners expect. Here is how the two routes compare.",
+    "huurbaken": {
+      "label": "Selling to Huurbaken",
+      "total": "about 6 to 10 weeks",
+      "phases": {
+        "estimate": "Fixed offer: 2 working days",
+        "visit": "Visit and binding offer: 1 to 2 weeks",
+        "draft": "Draft contract and 14-day review: 2 weeks",
+        "payment": "Notary to payment: 3 to 6 weeks"
+      }
+    },
+    "agent": {
+      "label": "Selling through an agent",
+      "total": "about 5 to 9 months",
+      "phases": {
+        "prepare": "Valuation, documents, listing: 2 to 4 weeks",
+        "market": "Marketing and viewings: 2 to 6 months",
+        "finance": "Buyer's mortgage approval: 3 to 6 weeks",
+        "payment": "Notary to payment: 4 to 8 weeks"
+      }
+    },
+    "weeks": "{count, plural, one {# week} other {# weeks}}",
+    "note": "Estimate, based on typical sales of tenanted residential property in Germany. Inheritances, several owners or a missing energy certificate can add time to either route."
+  },
+  "Tenants": {
+    "eyebrow": "Your tenants",
+    "title": "Your tenants stay. Their leases do too.",
+    "lead": "German law is clear: Kauf bricht nicht Miete. A sale does not end a lease (§ 566 BGB). When we buy, we take over every lease exactly as it is.",
+    "points": {
+      "p1": {
+        "title": "Leases continue unchanged",
+        "body": "Rent, notice periods and agreements stay as they are. Only the name of the landlord changes."
+      },
+      "p2": {
+        "title": "Deposits move to us",
+        "body": "We take over the rent deposits and are responsible for returning them (§ 566a BGB)."
+      },
+      "p3": {
+        "title": "Tenants hear it from both of us",
+        "body": "We write to your tenants together with you, after the notary appointment, so nobody hears it second-hand."
+      },
+      "p4": {
+        "title": "No stream of viewings",
+        "body": "One visit, agreed with you in advance. We do not need to see every flat."
+      }
+    },
+    "exception": "One exception we check for you: if a flat became a condominium after the tenant moved in, that tenant may have a right of first refusal on the first sale (§ 577 BGB). We look at this before the notary appointment, not after.",
+    "dutchNote": "Owners from the Netherlands know the same principle: koop breekt geen huur."
+  },
+  "WhatWeBuy": {
+    "eyebrow": "What we buy",
+    "title": "Rented property, as it is",
+    "intro": "We buy in North Rhine-Westphalia, Lower Saxony and Rhineland-Palatinate. Not sure if yours fits? Send the details anyway; we answer either way.",
+    "cards": {
+      "apartment": {
+        "title": "Rented apartment",
+        "body": "A single condominium with a tenant in it, including flats in a larger owners' association."
+      },
+      "building": {
+        "title": "Apartment building",
+        "body": "From 3 to around 40 units, fully or partly let. Older buildings welcome."
+      },
+      "mixedUse": {
+        "title": "Residential and commercial",
+        "body": "Flats above a shop, office or practice. We take over the commercial leases too."
+      },
+      "inherited": {
+        "title": "Inherited property",
+        "body": "For heirs who do not want to become landlords, or who want to divide the inheritance in money."
+      },
+      "arrears": {
+        "title": "Rent arrears",
+        "body": "Tenants behind on rent or a court case running. We price it in and take it over."
+      },
+      "renovation": {
+        "title": "Needs work",
+        "body": "Old heating, a roof that is due, damp in the cellar. You do not repair anything before the sale."
+      }
+    },
+    "more": "See everything we buy"
+  },
+  "Calculation": {
+    "eyebrow": "Our offer",
+    "title": "How we arrive at our price",
+    "intro": "Our offer is based on four factors. You see each of them in your written offer, with the amounts.",
+    "factors": {
+      "rent": {
+        "title": "Rent",
+        "body": "The current net cold rent, compared with the local rent index (Mietspiegel) and the legal room for increases."
+      },
+      "location": {
+        "title": "Location",
+        "body": "Street, neighbourhood and town: demand for rental homes, transport and the land value (Bodenrichtwert)."
+      },
+      "condition": {
+        "title": "Condition",
+        "body": "Work due in the next five years: roof, heating, windows, wiring. We deduct what it costs, nothing more."
+      },
+      "tenancy": {
+        "title": "Tenancy",
+        "body": "Length of the leases, arrears, vacancies and open disputes. Stable tenancies raise the price."
+      }
+    },
+    "example": {
+      "title": "Worked example",
+      "subtitle": "Apartment building in Krefeld, 6 units, built 1962",
+      "rows": {
+        "rent": {
+          "label": "Net cold rent per year",
+          "value": "€54,000"
+        },
+        "multiplier": {
+          "label": "Multiplier for this location and type",
+          "value": "× 16"
+        },
+        "reference": {
+          "label": "Reference value",
+          "value": "€864,000"
+        },
+        "works": {
+          "label": "Heating and roof due within 5 years",
+          "value": "− €72,000"
+        },
+        "risk": {
+          "label": "Our margin for risk, financing and holding (8%)",
+          "value": "− €63,000"
+        },
+        "offer": {
+          "label": "Our offer",
+          "value": "€729,000"
+        }
+      },
+      "costs": "On top of that, you pay no agent commission. We pay the notary, the land registry and the property transfer tax.",
+      "note": "Illustrative example with rounded figures. Not an offer."
+    },
+    "promise": "Our offer only changes if the visit shows something you did not tell us. If it does, we show you in writing what and by how much."
+  },
+  "Faq": {
+    "eyebrow": "Questions",
+    "title": "Frequently asked questions",
+    "items": {
+      "tenantsLeave": {
+        "q": "Do my tenants have to move out?",
+        "a": "No. We buy with the tenants in place and take over every lease unchanged (§ 566 BGB). We do not buy to empty buildings."
+      },
+      "cost": {
+        "q": "What does selling to Huurbaken cost me?",
+        "a": "Nothing for the sale itself: no agent commission, no costs for the offer or the visit. We pay the notary, the land registry and the property transfer tax. If a mortgage is still registered on the property, removing it from the land register is the seller's cost, usually a few hundred euros."
+      },
+      "price": {
+        "q": "How do you arrive at the price?",
+        "a": "From the rent, the location, the condition and the tenancy. Your written offer shows each factor with the amount, so you can check it or ask for a second opinion. It only changes if the visit shows something you did not tell us."
+      },
+      "abroad": {
+        "q": "I live in the Netherlands. Do I have to travel to Germany?",
+        "a": "Once at most, for the notary appointment in Düsseldorf, and we arrange a sworn interpreter so you understand every word. If you prefer not to travel, you can sign a power of attorney instead; we explain the steps."
+      },
+      "heirs": {
+        "q": "We inherited the property with several heirs. Can we still sell?",
+        "a": "Yes, as long as all heirs agree. The notary needs proof of inheritance, usually a certificate of inheritance (Erbschein) or a notarised will. We are happy to speak with all heirs together."
+      },
+      "arrears": {
+        "q": "One of my tenants is behind on rent. Is that a problem?",
+        "a": "Not for us. We take arrears and running disputes into the price and handle them after the sale. You do not need to solve them first."
+      },
+      "documents": {
+        "q": "Which documents do I need?",
+        "a": "For the first offer, nothing. For the binding offer: the leases or a rent list, a recent land register extract and the energy certificate, which German law requires for any sale. For a condominium also the declaration of division and the minutes of the last owners' meetings."
+      },
+      "tax": {
+        "q": "Do I pay tax on the sale?",
+        "a": "In Germany, the profit on a rented property you have owned for more than ten years is usually tax-free (§ 23 EStG). Within ten years it can be taxable. We are not tax advisors; please check your situation with one."
+      },
+      "funds": {
+        "q": "How do you pay for the property?",
+        "a": "With our own funds. Our contract has no financing condition, so the sale does not depend on a bank saying yes."
+      },
+      "tenantBuys": {
+        "q": "Could my tenant buy the flat instead?",
+        "a": "Sometimes they have that right. If a flat was turned into a condominium after the tenant moved in, the tenant may buy it on the same terms on the first sale (§ 577 BGB). We check this before the notary appointment."
+      },
+      "data": {
+        "q": "What happens to the details I send you?",
+        "a": "We use them only to prepare your offer and contact you. We do not sell or share them. You can ask us to delete them at any time."
+      },
+      "changeMind": {
+        "q": "What if I change my mind?",
+        "a": "The offer and the visit are free and without obligation. Until you sign at the notary, you can stop at any time, without costs and without giving a reason. After signing, the sale is binding for both sides, which is why you receive the draft 14 days in advance."
+      },
+      "sellPart": {
+        "q": "Can I sell only part of my property?",
+        "a": "Yes, if the units are separate condominiums, each with its own land register entry. A building that has not been divided can only be sold as a whole; dividing it first takes months and is rarely worth it. We tell you which applies to yours."
+      }
+    },
+    "ask": {
+      "title": "Your question is not here?",
+      "body": "Write to us. A person answers within one working day, in Dutch, English or German.",
+      "button": "Ask your question",
+      "emailSubject": "Question about selling my property"
+    },
+    "more": "All questions",
+    "groups": {
+      "process": "Process",
+      "price": "Price and costs",
+      "tenants": "Tenants",
+      "legal": "Legal and tax"
+    }
+  },
+  "ClosingCta": {
+    "title": "Find out what your rented property is worth to us.",
+    "body": "In writing within 2 working days, with the calculation. Without obligation.",
+    "contact": "Prefer to talk first? Call {name} on {phone}."
+  },
+  "Footer": {
+    "tagline": "We buy rented property in Germany, tenants included.",
+    "columns": {
+      "company": "Huurbaken",
+      "help": "Help",
+      "legal": "Legal"
+    },
+    "links": {
+      "howItWorks": "How it works",
+      "whatWeBuy": "What we buy",
+      "about": "About us",
+      "faq": "FAQ",
+      "requestOffer": "Request an offer",
+      "impressum": "Impressum",
+      "privacy": "Privacy policy"
+    },
+    "contact": {
+      "title": "Contact",
+      "street": "Kaiserswerther Straße 70",
+      "city": "40477 Düsseldorf, Germany",
+      "phone": "+49 211 000 000 00",
+      "email": "kontakt@huurbaken.de",
+      "hours": "Mon to Fri, 9:00 to 17:00",
+      "languages": "We speak Dutch, German and English."
+    },
+    "copyright": "© {year} Huurbaken GmbH",
+    "fictional": "Huurbaken is a fictional company. This site was made for a design assignment; no real offers are made."
+  },
+  "HowItWorksPage": {
+    "title": "How selling to Huurbaken works",
+    "lead": "From your details to the money in your account in about 6 to 10 weeks. Here is what happens at each step, what you do and what we do.",
+    "youDo": "What you do",
+    "weDo": "What we do",
+    "duration": "How long",
+    "steps": {
+      "s1": {
+        "title": "You send us the details",
+        "youDo": "Fill in the form: postcode, type, units and the rent if you know it.",
+        "weDo": "A colleague calls or emails you at the time you chose, to confirm a few points.",
+        "duration": "About 4 minutes"
+      },
+      "s2": {
+        "title": "We send a fixed offer",
+        "youDo": "Read it. Ask questions, or ask someone you trust for a second opinion.",
+        "weDo": "We send a fixed price with each factor and amount: rent, location, condition, tenancy.",
+        "duration": "Within 2 working days"
+      },
+      "s3": {
+        "title": "One visit to confirm the offer",
+        "youDo": "Let us in once, or ask your property manager to. Send the documents from our list.",
+        "weDo": "A surveyor checks the building and the units we agreed on. If it matches what you told us, the offer becomes binding, valid for 4 weeks. If not, we show you in writing what changed and by how much.",
+        "duration": "1 to 2 weeks"
+      },
+      "s4": {
+        "title": "Notary and payment",
+        "youDo": "Read the draft contract and sign at the notary in Düsseldorf, in person or by power of attorney.",
+        "weDo": "We commission the notary, pay all buyer costs, arrange an interpreter and transfer the price as soon as the notary confirms.",
+        "duration": "5 to 8 weeks, including the 14-day review"
+      }
+    },
+    "documents": {
+      "title": "Documents for the binding offer",
+      "intro": "You do not need these for the first offer. If something is missing, we help you request it.",
+      "items": {
+        "leases": "Leases or a rent list with current rents",
+        "landRegister": "Land register extract (Grundbuchauszug), not older than 3 months",
+        "energy": "Energy certificate (Energieausweis), required by law for a sale",
+        "serviceCharges": "The last service charge statement (Nebenkostenabrechnung)",
+        "division": "For a condominium: declaration of division (Teilungserklärung)",
+        "minutes": "For a condominium: minutes of the last three owners' meetings"
+      }
+    },
+    "after": {
+      "title": "After the sale",
+      "body": "We write to the tenants together with you, take over the deposits and agree in the contract who prepares the service charge statement for the current year. Usually we do, and settle the balance with you."
+    }
+  },
+  "WhatWeBuyPage": {
+    "title": "What we buy",
+    "lead": "Rented homes and buildings in Germany, in the state they are in. Below are the property types and the situations we see most.",
+    "typesTitle": "Property types",
+    "types": {
+      "apartment": "Single rented condominiums, also in large owners' associations.",
+      "house": "Rented single- and two-family houses.",
+      "apartment_building": "Apartment buildings from 3 to around 40 units, fully or partly let.",
+      "mixed_use": "Buildings with flats and shops, offices or practices.",
+      "commercial": "Commercial buildings let to shops, offices or practices."
+    },
+    "situationsTitle": "Situations",
+    "notTitle": "What we usually do not buy",
+    "notIntro": "We would rather say it now than after a visit.",
+    "not": {
+      "vacantHouse": "Empty family houses. An owner-occupier will often pay more on the open market.",
+      "land": "Building plots and agricultural land.",
+      "holiday": "Holiday homes and short-stay rentals.",
+      "abroad": "Property outside Germany."
+    }
+  },
+  "AboutPage": {
+    "title": "A buyer, not an agent",
+    "lead": "Huurbaken buys rented property in Germany directly from its owners. We do not list it, we do not search for a buyer: we are the buyer.",
+    "story": {
+      "title": "Why we exist",
+      "p1": "A rented home is hard to sell in Germany. Families looking for a home cannot move in, so the buyers are investors, and they want a discount for every unknown. Many owners end up waiting months for a price they did not expect.",
+      "p2": "We started Huurbaken in Düsseldorf in 2019 to make that sale plain: one visit, a calculation you can read, and a date at the notary."
+    },
+    "dutch": {
+      "title": "Why we speak Dutch",
+      "body": "Düsseldorf is half an hour from the Dutch border. Many owners of rented property in North Rhine-Westphalia live in the Netherlands or Belgium, often after an inheritance. Our team speaks Dutch, German and English, and we translate the German paperwork for you."
+    },
+    "principles": {
+      "title": "How we work",
+      "items": {
+        "writing": {
+          "title": "Everything in writing",
+          "body": "Every offer comes with the calculation. You can check it, question it and show it to others."
+        },
+        "oneVisit": {
+          "title": "One visit",
+          "body": "We do not walk through your tenants' homes more than once."
+        },
+        "costs": {
+          "title": "We pay the buyer costs",
+          "body": "Notary, land registry and transfer tax are ours. No commission on your side."
+        },
+        "noPressure": {
+          "title": "No pressure",
+          "body": "Our binding offer stays valid for 4 weeks. If you say no, we do not call again."
+        }
+      }
+    },
+    "team": {
+      "title": "Who you will speak to",
+      "note": "Fictional team for this demonstration site.",
+      "members": {
+        "lena": {
+          "name": "Lena Hoffmann",
+          "role": "Managing director",
+          "body": "Managed the rental portfolio of a Düsseldorf housing cooperative for nine years before founding Huurbaken."
+        },
+        "sanne": {
+          "name": "Sanne de Vries",
+          "role": "Owner contact",
+          "body": "Grew up in Nijmegen. Speaks with every Dutch and Belgian owner before the visit, and joins them at the notary."
+        },
+        "jonas": {
+          "name": "Jonas Becker",
+          "role": "Surveyor",
+          "body": "Certified property surveyor. Makes every visit and writes every calculation you receive."
+        }
+      }
+    },
+    "office": {
+      "title": "Our office",
+      "body": "Kaiserswerther Straße 70, 40477 Düsseldorf. Visits by appointment."
+    }
+  },
+  "FaqPage": {
+    "title": "Frequently asked questions",
+    "lead": "About your tenants, the price, the costs and the notary appointment."
+  },
+  "OfferForm": {
+    "title": "Request an offer",
+    "lead": "Four short steps. Free and without obligation; you receive a fixed offer within 2 working days.",
+    "progress": "Step {step} of {total}",
+    "stepNames": {
+      "type": "Property",
+      "location": "Location and rent",
+      "situation": "Situation",
+      "contact": "Contact details"
+    },
+    "type": {
+      "title": "What kind of property is it?",
+      "hint": "Choose the one that fits best."
+    },
+    "location": {
+      "title": "Where is it, and how large?",
+      "postcode": "Postcode",
+      "postcodeHint": "German postcode, 5 digits",
+      "city": "Town or city",
+      "units": "Number of rented units",
+      "unitsHint": "For a single apartment or house: 1",
+      "rent": "Net cold rent per year, in euros (optional)",
+      "rentHint": "An estimate is fine. It makes our first offer more precise."
+    },
+    "situation": {
+      "title": "Does any of this apply?",
+      "hint": "Optional. Choose all that apply, or skip this step.",
+      "options": {
+        "inherited": "I inherited the property",
+        "co_owners": "There are several owners or heirs",
+        "arrears": "A tenant is behind on rent",
+        "renovation": "Work is due on the building",
+        "stop_letting": "I no longer want to be a landlord",
+        "live_abroad": "I live outside Germany",
+        "other": "Something else"
+      }
+    },
+    "contact": {
+      "title": "How can we reach you?",
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone number (optional)",
+      "phoneHint": "Include the country code, e.g. +31 or +49",
+      "contactTime": "Best time to call",
+      "contactTimes": {
+        "morning": "Morning (9:00 to 12:00)",
+        "afternoon": "Afternoon (12:00 to 17:00)",
+        "anytime": "Any time",
+        "email_only": "Email only, please"
+      },
+      "consent": "I agree that Huurbaken uses these details to prepare an offer and contact me. See the <link>privacy policy</link>."
+    },
+    "buttons": {
+      "next": "Next",
+      "back": "Back",
+      "skip": "Skip this step",
+      "submit": "Send my details",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "required": "Please fill in this field.",
+      "typeRequired": "Please choose a property type.",
+      "postcode": "Please enter a German postcode of 5 digits.",
+      "units": "Please enter a whole number between 1 and 500.",
+      "rent": "Please enter an amount in euros, without decimals.",
+      "email": "Please enter a valid email address.",
+      "phone": "Please enter a valid phone number.",
+      "name": "Please enter your name.",
+      "consent": "We need your consent to contact you.",
+      "server": "Something went wrong on our side. Your details were not sent. Please try again, or email us at kontakt@huurbaken.de.",
+      "rateLimit": "You have sent several requests in a short time. Please wait a few minutes and try again.",
+      "spam": "Your request could not be verified. Please reload the page and try again."
+    },
+    "aside": {
+      "title": "Prefer to talk?",
+      "body": "Call {name} on {phone}, Mon to Fri 9:00 to 17:00. Or email {email}."
+    }
+  },
+  "ThankYou": {
+    "title": "Thank you. We will call you within one working day.",
+    "lead": "Here is what happens next.",
+    "steps": {
+      "s1": "Within one working day, {name} contacts you at the time you chose to confirm a few points.",
+      "s2": "Within 2 working days, you receive the fixed offer in writing, with the full calculation.",
+      "s3": "Then you decide whether you want a visit. Until the notary, nothing is binding."
+    },
+    "home": "Back to the homepage"
+  },
+  "NotFound": {
+    "title": "This page does not exist.",
+    "body": "The link may be old or mistyped.",
+    "home": "Go to the homepage",
+    "offer": "Request an offer"
+  },
+  "Privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: 6 December 2026",
+    "sections": {
+      "controller": {
+        "title": "Who is responsible",
+        "body": "Huurbaken GmbH, Kaiserswerther Straße 70, 40477 Düsseldorf, Germany, email kontakt@huurbaken.de, is responsible for processing your data under the GDPR."
+      },
+      "data": {
+        "title": "What we collect",
+        "body": "When you request an offer: the property details you enter, your name, email address, phone number if given, preferred contact time, the language of the page and the page you sent the form from. We do not use tracking cookies."
+      },
+      "purpose": {
+        "title": "Why we use it",
+        "body": "To prepare your offer and contact you about it (Art. 6(1)(b) GDPR, steps before a contract) and with your consent (Art. 6(1)(a) GDPR). We do not sell your data or use it for advertising."
+      },
+      "processors": {
+        "title": "Who processes it for us",
+        "body": "Vercel (website hosting), Supabase (database, EU region), Resend (email notifications) and Cloudflare Turnstile (spam protection). Each works under a data processing agreement."
+      },
+      "retention": {
+        "title": "How long we keep it",
+        "body": "If no sale follows, we delete your request after 12 months. If you sell to us, we keep the records for as long as German tax and commercial law requires."
+      },
+      "rights": {
+        "title": "Your rights",
+        "body": "You can ask for access, correction, deletion, restriction or a copy of your data, object to processing and withdraw your consent at any time. Email kontakt@huurbaken.de. You can also complain to a data protection authority, in North Rhine-Westphalia the LDI NRW."
+      }
+    }
+  },
+  "Impressum": {
+    "title": "Impressum",
+    "intro": "Information according to § 5 DDG",
+    "company": "Huurbaken GmbH",
+    "address": "Kaiserswerther Straße 70, 40477 Düsseldorf, Germany",
+    "representedBy": "Managing director: Lena Hoffmann",
+    "register": "Commercial register: Amtsgericht Düsseldorf, HRB 00000",
+    "vat": "VAT ID: DE000000000",
+    "contact": "Phone +49 211 000 000 00 · kontakt@huurbaken.de",
+    "responsible": "Responsible for content under § 18(2) MStV: Lena Hoffmann, address as above",
+    "fictional": "Huurbaken GmbH is a fictional company. All names, numbers and register entries on this page are placeholders for a design assignment."
+  },
+  "ContactPerson": {
+    "name": "Sanne de Vries",
+    "role": "Your contact person. Speaks Dutch, German and English.",
+    "phone": "+49 211 000 000 01",
+    "email": "sanne.devries@huurbaken.de"
+  }
+}
