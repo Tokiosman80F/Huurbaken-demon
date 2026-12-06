@@ -9,6 +9,8 @@ The site has one job: get a property owner to fill in the offer form, so Huurbak
 
 ![Huurbaken logo](brand/preview.png)
 
+![Scrolling through the Huurbaken homepage in dark mode](docs/demo.gif)
+
 ## What is in it
 
 - **Homepage**

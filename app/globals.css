@@ -291,18 +291,3 @@
 @media (prefers-reduced-motion: reduce) {
   .hb-star { animation: none; }
 }
-
-/* Cursor: amber dot with an ink edge (reads on white and on night), trailed by .cursor-ring
-   (components/layout/cursor-ring.tsx), which grows over anything clickable. Text fields keep the text cursor. */
-html, a, button, [role="button"], [role="tab"], [role="option"], [role="combobox"], label, select, summary {
-  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Ccircle cx='10' cy='10' r='6' fill='%23F2B33D' stroke='%23121A17' stroke-width='1.5'/%3E%3C/svg%3E") 10 10, auto;
-}
-.cursor-ring {
-  position: fixed; left: 0; top: 0; z-index: 100; pointer-events: none;
-  width: 36px; height: 36px; margin: -18px 0 0 -18px; border-radius: 9999px;
-  border: 1.5px solid #F2B33D; opacity: 0;
-  transition: opacity 0.2s, width 0.25s, height 0.25s, margin 0.25s, background-color 0.25s;
-}
-.cursor-ring[data-on="true"] { opacity: 1; }
-.cursor-ring[data-hover="true"] { width: 56px; height: 56px; margin: -28px 0 0 -28px; background-color: rgb(242 179 61 / 0.15); }
-input, textarea { cursor: text; }
