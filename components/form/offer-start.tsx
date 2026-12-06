@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 
 // Postcode + type, then on to the full form with both prefilled (?postcode=…&type=…).
 // One bar: two fields and the button on a fixed grid, so the button always sits centred in it.
-export function OfferStart({ dark = false, className }: { dark?: boolean; className?: string }) {
+export function OfferStart({ dark = false, shine = false, className }: { dark?: boolean; shine?: boolean; className?: string }) {
   const t = useTranslations("OfferStart");
   const types = useTranslations("PropertyTypes");
   const locale = useLocale();
@@ -22,7 +22,7 @@ export function OfferStart({ dark = false, className }: { dark?: boolean; classN
     <div className={cn("@container w-full max-w-[640px]", className)}>
       <form
         action={getPathname({ href: "/request-an-offer", locale })}
-        className="grid gap-1 rounded-[18px] border border-border bg-background p-2 text-left @lg:grid-cols-[1fr_1px_1fr_auto] @lg:items-center @lg:gap-0"
+        className={cn("grid gap-1 rounded-[18px] border border-border bg-background p-2 text-left @lg:grid-cols-[1fr_1px_1fr_auto] @lg:items-center @lg:gap-0", shine && "shine-border")}
       >
         <label htmlFor={`${id}-postcode`} className="flex min-h-14 cursor-text flex-col justify-center rounded-control px-4 py-1.5 focus-within:bg-muted">
           <span className="text-[13px] font-medium text-muted-foreground">{t("postcodeLabel")}</span>

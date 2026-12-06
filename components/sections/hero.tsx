@@ -31,7 +31,7 @@ export function Hero() {
             <p className="mx-auto mt-5 max-w-[640px] text-[18px] leading-[1.55] md:text-[20px]">{t("lead")}</p>
           </Reveal>
           <Reveal order={2} className="mt-8 flex justify-center">
-            <OfferStart />
+            <OfferStart shine />
           </Reveal>
           <Reveal order={3}>
             <ReassuranceChips />

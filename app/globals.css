@@ -233,3 +233,23 @@
 .paper-slip-shadow { filter: drop-shadow(0 10px 18px rgb(18 26 23 / 0.08)) drop-shadow(0 1px 2px rgb(18 26 23 / 0.08)); }
 :root[data-theme="dark"] .paper-slip { --paper: #1a2420; }
 :root[data-theme="dark"] .paper-slip-shadow { filter: none; }
+
+/* Hero offer bar: a light that runs around the border. Static ring under reduced motion. */
+@property --shine-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+.shine-border {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(var(--background), var(--background)) padding-box,
+    conic-gradient(from var(--shine-angle), var(--border) 0 60%, color-mix(in oklab, var(--primary) 40%, var(--border)) 75%, var(--primary) 87%, var(--border)) border-box;
+  animation: shine-spin 4s linear infinite;
+}
+@keyframes shine-spin {
+  to { --shine-angle: 360deg; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shine-border { animation: none; }
+}
