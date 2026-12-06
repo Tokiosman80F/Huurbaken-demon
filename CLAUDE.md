@@ -57,7 +57,7 @@ Motion: fade-up 16 px / 300 ms / stagger 60 ms; timeline bars grow on view; form
 
 ## Homepage order
 1. Sticky header: logo, How it works, What we buy, About us, FAQ, phone, NL/EN switch, green "Get an offer"
-2. Hero: two-sentence headline + ONE input row (postcode + property type + "Get my offer"), reassurance line under it ("Takes 2 minutes · Free and without obligation · Fixed offer within 2 working days"), photo of a brick rental building right (below on mobile)
+2. Hero: two-sentence headline + ONE input row (postcode + property type + "Get my offer"), reassurance chips under it ("Takes 2 minutes · Free and without obligation · Fixed offer within 2 working days"), all centred; below it a wide stage where three original SVG cutaway scenes (apartment building, shop with flats, rented house; tenants at home inside) crossfade like a looping video, with labelled progress bars. Scenes live in `prototype/hero-scenes.mjs`; first scene only under reduced motion
 3. Proof row: one big number + 2–3 short owner quotes with city (fictional)
 4. How it works: 4 numbered steps (details → fixed offer in 2 working days → one visit to confirm → notary)
 5. Timeline comparison: Huurbaken weeks vs agent sale (label as estimate)
