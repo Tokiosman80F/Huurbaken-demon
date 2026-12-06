@@ -285,7 +285,7 @@ const situationCards = () => {
   };
   return `<div class="mt-16 grid auto-rows-[260px] grid-cols-4 gap-4">
     ${situations.map(tile).join("")}
-    <a href="request-an-offer.html" class="flex flex-col justify-between rounded-card bg-primary p-6 text-white hover:bg-[#08563F]">
+    <a href="request-an-offer.html" class="flex flex-col justify-between rounded-card bg-[linear-gradient(180deg,#12886A_0%,#0A6B50_55%,#064534_100%)] p-6 text-white hover:brightness-110">
       ${icon("Buildings1Outlined", "size-8")}
       <span><span class="block font-heading text-[22px] font-medium leading-tight">${m.Header.cta}</span>
       <span class="mt-3 inline-flex items-center gap-2 text-[15px] text-white/85">${m.WhatWeBuy.more}${icon("ArrowRightOutlined", "size-4")}</span></span>
@@ -475,7 +475,7 @@ const timeline = `
 const tn = m.Tenants;
 const tenants = section(`
   <div class="grid grid-cols-12 gap-4">
-    <div class="relative col-span-6 row-span-2 flex flex-col overflow-hidden rounded-card bg-primary p-10 text-white">
+    <div class="relative col-span-6 row-span-2 flex flex-col overflow-hidden rounded-card bg-[linear-gradient(180deg,#12886A_0%,#0A6B50_55%,#064534_100%)] p-10 text-white">
       <span aria-hidden="true" class="pointer-events-none absolute -right-4 -bottom-10 font-heading text-[220px] font-semibold leading-none tracking-[-0.04em] text-white/[0.07]">§ 566</span>
       <p class="mb-4 text-sm font-semibold tracking-[0.02em] text-white/75">${tn.eyebrow}</p>
       <h2 class="font-heading text-[44px] font-semibold leading-[1.08] tracking-[-0.02em]">${tn.title}</h2>
