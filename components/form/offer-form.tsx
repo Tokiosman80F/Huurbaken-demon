@@ -15,6 +15,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { useId, useRef, useState } from "react";
 import { Controller, useForm, type FieldPath } from "react-hook-form";
 import { submitOffer } from "@/app/[locale]/request-an-offer/actions";
+import { Turnstile } from "./turnstile";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Field, FieldDescription, FieldError, Input, Label } from "@/components/ui/field";
@@ -55,6 +56,7 @@ export function OfferForm({ prefill }: { prefill: Prefill }) {
   const [step, setStep] = useState(0);
   const [direction, setDirection] = useState(1);
   const [serverError, setServerError] = useState<"server" | "rateLimit" | "spam" | null>(null);
+  const [failures, setFailures] = useState(0);
 
   const validType = propertyTypes.find((p) => p === prefill.property_type);
   const {
@@ -109,9 +111,13 @@ export function OfferForm({ prefill }: { prefill: Prefill }) {
     setServerError(null);
     const form = document.getElementById(`${id}-form`) as HTMLFormElement | null;
     const website = (form?.elements.namedItem("website") as HTMLInputElement | null)?.value ?? "";
-    const result = await submitOffer(values, { locale, sourcePage: document.referrer || location.pathname, website });
+    const turnstile = (form?.elements.namedItem("cf-turnstile-response") as HTMLInputElement | null)?.value ?? "";
+    const result = await submitOffer(values, { locale, sourcePage: document.referrer || location.pathname, website, turnstile });
     if (result.ok) router.push("/thank-you");
-    else setServerError(result.error === "invalid" ? "server" : result.error);
+    else {
+      setServerError(result.error === "invalid" ? "server" : result.error);
+      setFailures((n) => n + 1);
+    }
   });
 
   const busy = isSubmitting || isSubmitSuccessful;
@@ -327,6 +333,8 @@ export function OfferForm({ prefill }: { prefill: Prefill }) {
           )}
         </motion.fieldset>
       </AnimatePresence>
+
+      {last && <Turnstile locale={locale} resetKey={failures} />}
 
       {serverError && (
         <p role="alert" className="mt-6 rounded-control bg-destructive/10 p-4 text-[15px] font-medium text-destructive">

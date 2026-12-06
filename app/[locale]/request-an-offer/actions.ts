@@ -17,15 +17,35 @@ function limited(ip: string) {
   return recent.length > 5;
 }
 
+// Cloudflare Turnstile: skipped only when no secret is configured (local dev without keys).
+async function humanVerified(token: string, ip: string) {
+  const secret = process.env.TURNSTILE_SECRET_KEY;
+  if (!secret) return true;
+  if (!token) return false;
+  try {
+    const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+      method: "POST",
+      body: new URLSearchParams({ secret, response: token, remoteip: ip }),
+    });
+    const data = (await res.json()) as { success: boolean; "error-codes"?: string[] };
+    if (!data.success) console.warn("[lead] turnstile rejected", data["error-codes"]);
+    return data.success;
+  } catch (error) {
+    console.error("[lead] turnstile check failed", error);
+    return false;
+  }
+}
+
 export async function submitOffer(
   values: OfferInput,
-  meta: { locale: string; sourcePage: string; website: string },
+  meta: { locale: string; sourcePage: string; website: string; turnstile: string },
 ): Promise<SubmitResult> {
   // Honeypot: a hidden field people never see. Bots fill it in.
   if (meta.website) return { ok: false, error: "spam" };
 
   const ip = (await headers()).get("x-forwarded-for")?.split(",")[0]?.trim() ?? "local";
   if (limited(ip)) return { ok: false, error: "rateLimit" };
+  if (!(await humanVerified(meta.turnstile, ip))) return { ok: false, error: "spam" };
 
   const parsed = offerSchema.safeParse(values);
   if (!parsed.success) return { ok: false, error: "invalid" };
@@ -62,6 +82,7 @@ export async function submitOffer(
           .map(([k, v]) => `${k}: ${Array.isArray(v) ? v.join(", ") || "-" : (v ?? "-")}`)
           .join("\n"),
       });
+      if (error) console.error("[lead] alert email rejected", error);
     } catch (error) {
       console.error("[lead] alert email failed", error);
     }
