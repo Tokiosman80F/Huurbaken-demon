@@ -134,6 +134,31 @@
         "body": "You receive the draft contract at least 14 days before the appointment. Payment follows as soon as the notary confirms the conditions are met."
       }
     },
+    "visual": {
+      "s1": {
+        "place": "47798 Krefeld",
+        "items": {
+          "type": "Apartment building, 6 units",
+          "built": "Built 1962",
+          "rent": "Net cold rent €54,000 a year"
+        }
+      },
+      "s2": {
+        "label": "Fixed offer",
+        "value": "€729,000",
+        "note": "Rent, location, condition and tenancy, line by line"
+      },
+      "s3": {
+        "title": "One visit",
+        "date": "17 December, 10:00",
+        "person": "Jonas Becker, surveyor"
+      },
+      "s4": {
+        "title": "Notary appointment",
+        "date": "Düsseldorf, 14 January, 9:30",
+        "draft": "Draft contract sent on 31 December"
+      }
+    },
     "more": "Read the full process"
   },
   "Timeline": {

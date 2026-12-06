@@ -59,7 +59,7 @@ Motion: fade-up 16 px / 300 ms / stagger 60 ms; timeline bars grow on view; form
 1. Sticky header: logo, How it works, What we buy, About us, FAQ, phone, NL/EN switch, green "Get an offer"
 2. Hero: two-sentence headline + ONE input row (postcode + property type + "Get my offer"), reassurance chips under it ("Takes 2 minutes · Free and without obligation · Fixed offer within 2 working days"), all centred; below it a wide stage where three original SVG cutaway scenes (apartment building, shop with flats, rented house; tenants at home inside) crossfade like a looping video, with labelled progress bars. Scenes live in `prototype/hero-scenes.mjs`; first scene only under reduced motion
 3. Owner stories: two-line title + prev/next arrows; a row of cards running off the right edge, first a wide muted looping video card (hands signing at the notary, caption on it), then photo cards; each card: quote, divider, name + city (fictional, noted). No faces: stock licences forbid implying endorsement by identifiable people
-4. How it works: 4 numbered steps (details → fixed offer in 2 working days → one visit to confirm → notary)
+4. How it works: photo card left with glass cards that change per step (Krefeld details → €729,000 fixed offer → visit with Jonas Becker → notary date); right: two-line title + 4 steps (icon tile, title); the active step opens its text with a green progress line, auto-advancing every 5 s; all text open, first card only under reduced motion
 5. Timeline comparison: Huurbaken weeks vs agent sale (label as estimate)
 6. Your tenants stay: § 566 BGB in plain words ("Kauf bricht nicht Miete")
 7. What we buy: 6 situation cards (apartment, building, mixed-use, inherited, arrears, renovation)

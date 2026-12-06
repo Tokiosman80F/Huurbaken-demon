@@ -134,6 +134,31 @@
         "body": "U ontvangt het conceptcontract minstens 14 dagen voor de afspraak. De betaling volgt zodra de notaris bevestigt dat aan de voorwaarden is voldaan."
       }
     },
+    "visual": {
+      "s1": {
+        "place": "47798 Krefeld",
+        "items": {
+          "type": "Appartementengebouw, 6 woningen",
+          "built": "Bouwjaar 1962",
+          "rent": "Kale huur € 54.000 per jaar"
+        }
+      },
+      "s2": {
+        "label": "Vast bod",
+        "value": "€ 729.000",
+        "note": "Huur, ligging, staat en huursituatie, regel voor regel"
+      },
+      "s3": {
+        "title": "Eén bezoek",
+        "date": "17 december, 10:00",
+        "person": "Jonas Becker, taxateur"
+      },
+      "s4": {
+        "title": "Afspraak bij de notaris",
+        "date": "Düsseldorf, 14 januari, 9:30",
+        "draft": "Conceptakte verstuurd op 31 december"
+      }
+    },
     "more": "Lees het volledige proces"
   },
   "Timeline": {

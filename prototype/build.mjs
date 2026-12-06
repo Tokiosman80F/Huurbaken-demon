@@ -158,6 +158,21 @@ const page = (file, title, body, active = "") => {
     .hero-scene:first-child { opacity: 1; }
     .hero-label:first-child { color: var(--color-heading); }
   }
+  /* How it works: 4 steps x 5 s */
+  .hiw-visual { opacity: 0; transform: translateY(12px); animation: hiw-visual 20s infinite; }
+  .hiw-desc { grid-template-rows: 0fr; opacity: 0; animation: hiw-desc 20s infinite; }
+  .hiw-progress { transform: scaleX(0); transform-origin: left; animation: hiw-progress 20s linear infinite; }
+  .hiw-visual:nth-child(2), .hiw-step:nth-child(2) .hiw-desc, .hiw-step:nth-child(2) .hiw-progress { animation-delay: 5s; }
+  .hiw-visual:nth-child(3), .hiw-step:nth-child(3) .hiw-desc, .hiw-step:nth-child(3) .hiw-progress { animation-delay: 10s; }
+  .hiw-visual:nth-child(4), .hiw-step:nth-child(4) .hiw-desc, .hiw-step:nth-child(4) .hiw-progress { animation-delay: 15s; }
+  @keyframes hiw-visual { 0% { opacity: 0; transform: translateY(12px); } 3%, 22% { opacity: 1; transform: none; } 25%, 100% { opacity: 0; transform: translateY(-8px); } }
+  @keyframes hiw-desc { 0% { grid-template-rows: 0fr; opacity: 0; } 3%, 22% { grid-template-rows: 1fr; opacity: 1; } 25%, 100% { grid-template-rows: 0fr; opacity: 0; } }
+  @keyframes hiw-progress { 0% { transform: scaleX(0); } 25% { transform: scaleX(1); } 25.01%, 100% { transform: scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) {
+    .hiw-visual, .hiw-desc, .hiw-progress { animation: none; }
+    .hiw-visual:first-child { opacity: 1; transform: none; }
+    .hiw-desc { grid-template-rows: 1fr; opacity: 1; }
+  }
 </style>
 </head>
 <body>
@@ -339,22 +354,55 @@ const proof = `
   ${note(pr.note, "mt-8")}`)}
 </section>`;
 
-const steps = section(`
-  <div class="flex items-end justify-between gap-10">
-    ${header(m.Steps.eyebrow, m.Steps.title, m.Steps.intro)}
-    ${arrowLink("how-it-works.html", m.Steps.more)}
-  </div>
-  <ol class="mt-16 grid grid-cols-4 gap-6">
-    ${Object.values(m.Steps.items)
-      .map(
-        (s, i) => `<li class="border-t-2 ${i === 0 ? "border-primary" : "border-border"} pt-6">
-        <span class="font-heading text-[15px] font-semibold text-primary tabular-nums">0${i + 1}</span>
-        <h3 class="mt-4 font-heading text-[22px] font-medium leading-snug text-heading">${s.title}</h3>
-        <p class="mt-3">${s.body}</p>
-      </li>`,
-      )
-      .join("")}
-  </ol>`);
+// How it works: photo card with glass "app" cards that change per step; the steps on the right
+// open one at a time with a progress line, like an autoplaying walkthrough (CSS only).
+const sv = m.Steps.visual;
+const stepIcons = ["FilePencilOutlined", "EuroOutlined", "Home2Outlined", "StampOutlined"];
+const glass = "rounded-[16px] border border-white/70 bg-white/90 backdrop-blur-md";
+const checkRow = (t) => `<li class="flex items-center gap-3"><span class="flex size-[18px] items-center justify-center rounded-[5px] bg-primary text-white">${icon("CheckOutlined", "size-3")}</span>${t}</li>`;
+const stepVisuals = [
+  `<div class="${glass} flex items-center gap-3 px-5 py-4 text-heading">${icon("MapMarker1Outlined", "size-5 text-primary")}${sv.s1.place}</div>
+   <ul class="${glass} mt-3 grid gap-3 px-5 py-5 text-[15px] text-heading">${Object.values(sv.s1.items).map(checkRow).join("")}</ul>`,
+  `<div class="${glass} px-6 py-6"><p class="text-sm font-semibold text-primary">${sv.s2.label}</p>
+   <p class="mt-1 font-heading text-[48px] font-semibold leading-none tracking-[-0.02em] text-heading">${sv.s2.value}</p>
+   <p class="mt-3 text-[15px]">${sv.s2.note}</p></div>`,
+  `<div class="${glass} flex items-center gap-4 px-5 py-5"><span class="flex size-12 items-center justify-center rounded-control bg-accent text-primary">${icon("CalendarDaysOutlined")}</span>
+   <div><p class="font-medium text-heading">${sv.s3.title}</p><p class="text-[15px]">${sv.s3.date}</p></div></div>
+   <div class="${glass} mt-3 flex items-center gap-3 px-5 py-4">${avatar("JB", "size-9 text-[14px]")}<p class="text-[15px] text-heading">${sv.s3.person}</p></div>`,
+  `<div class="${glass} px-6 py-6"><div class="flex items-center gap-3">${icon("StampOutlined", "size-6 text-primary")}<p class="font-medium text-heading">${sv.s4.title}</p></div>
+   <p class="mt-2 font-heading text-[22px] font-medium text-heading">${sv.s4.date}</p>
+   <p class="mt-3 flex items-center gap-2 text-[15px]">${icon("CheckOutlined", "size-4 text-primary")}${sv.s4.draft}</p></div>`,
+];
+const steps = `
+<section class="py-[120px]">
+  ${container(`
+  <div class="grid grid-cols-12 items-start gap-6">
+    <div class="relative col-span-6 h-[600px] overflow-hidden rounded-[28px] border border-border">
+      <img src="${img("buy-building")}" alt="" class="size-full object-cover">
+      <div class="absolute inset-x-8 bottom-8">
+        ${stepVisuals.map((v) => `<div class="hiw-visual absolute inset-x-0 bottom-0">${v}</div>`).join("")}
+      </div>
+    </div>
+    <div class="col-span-5 col-start-8 pt-12">
+      <h2 class="max-w-[440px] font-heading text-[52px] font-semibold leading-[1.05] tracking-[-0.025em] text-heading">${m.Steps.title}</h2>
+      <ol class="mt-10 grid gap-6">
+        ${Object.values(m.Steps.items)
+          .map(
+            (st, i) => `<li class="hiw-step grid grid-cols-[36px_1fr] gap-x-4">
+            <span class="flex size-9 items-center justify-center rounded-[10px] bg-border/70 text-heading">${icon(stepIcons[i], "size-[18px]")}</span>
+            <div class="relative border-b border-border pt-1 pb-6">
+              <h3 class="text-[20px] font-medium leading-snug text-heading">${st.title}</h3>
+              <div class="hiw-desc grid"><div class="min-h-0 overflow-hidden"><p class="pt-2 text-[16px] leading-[1.5] text-muted-foreground">${st.body}</p></div></div>
+              <span class="hiw-progress absolute -bottom-px left-0 h-[2px] w-full bg-primary"></span>
+            </div>
+          </li>`,
+          )
+          .join("")}
+      </ol>
+      <div class="mt-8">${arrowLink("how-it-works.html", m.Steps.more)}</div>
+    </div>
+  </div>`)}
+</section>`;
 
 // Week scale 0..40. Solid = shortest estimate, lighter tail = longest.
 const tl = m.Timeline;
