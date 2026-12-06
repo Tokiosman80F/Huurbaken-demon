@@ -46,15 +46,15 @@ The brief makes the company German but the site Dutch and English. Decide one st
 
 ## Tech stack
 
-The chosen stack works, with one flag: **Astryx is in beta and built for app UIs**, so it needs heavy theming to look like a premium marketing site.
+The stack is deliberately small: Tailwind for all styling, shadcn-style components written in the repo, and Radix primitives only where a component needs keyboard, focus and ARIA handling.
 
 ### Your choices, checked
 
 | Layer | Choice | Verdict | Notes |
 | --- | --- | --- | --- |
-| Framework | Next.js (App Router) + TypeScript | Keep | Matches their must-have list. Use React 19 (Astryx requires it) |
-| UI system | [Astryx](https://github.com/facebook/astryx) (Meta) | Keep, with care | Beta. React 19 + StyleX, 150+ components, themed by CSS custom properties. Default themes look like internal tools; override tokens (colour, radius, type, spacing) or it will look generic. Use it for form controls, dialogs, accordion; hand-build hero and marketing sections |
-| Styling | Tailwind CSS v4 | Add | Astryx documents a Tailwind setup with a token bridge (`@astryxdesign/core/tailwind-theme.css`). Use Tailwind for layout, Astryx for components |
+| Framework | Next.js (App Router) + TypeScript | Keep | Matches their must-have list. React 19 |
+| UI components | shadcn-style, written in the repo: Tailwind + `class-variance-authority` + `cn()` (`clsx` + `tailwind-merge`) + [Radix primitives](https://www.radix-ui.com/primitives) (`radix-ui`) | Keep | Composable sub-parts and `asChild` slots; Radix for accordion, dialog, checkbox, radio, select. No component library to theme, so nothing looks default. `sonner` only if a toast is needed |
+| Styling | Tailwind CSS v4 | Keep | Semantic CSS variables in `globals.css` mapped to Tailwind colours; brand hex lives in one place |
 | Animation | Framer Motion (package now named `motion`, import from `motion/react`) | Keep | Subtle only: fade/slide on scroll, form step transitions. Respect `prefers-reduced-motion` |
 | Font | Schibsted Grotesk (headings) + Hanken Grotesk (body) via `next/font/google` | Keep | Free, SIL Open Font License, safe in a public repo. See Font setup below |
 | Database | Supabase | Keep | Free tier, Postgres, easy insert from a server action. Enough for one `leads` table |
@@ -73,14 +73,14 @@ Two free Google Fonts under the SIL Open Font License, so the repo can be public
 import { Schibsted_Grotesk, Hanken_Grotesk } from "next/font/google";
 
 export const heading = Schibsted_Grotesk({
-  subsets: ["latin"], weight: ["500", "600"], variable: "--font-heading", display: "swap",
+  subsets: ["latin"], weight: ["500", "600"], variable: "--font-schibsted", display: "swap",
 });
 export const body = Hanken_Grotesk({
-  subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-body", display: "swap",
+  subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-hanken", display: "swap",
 });
 ```
 
-Font stack: `var(--font-body), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif` (headings use `--font-heading` with the same fallbacks).
+Font stack: `var(--font-hanken), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif` (headings use `--font-schibsted` with the same fallbacks).
 
 ### Database: Supabase vs alternatives
 
@@ -154,8 +154,8 @@ The lead form gets the biggest protected block because it is the site's only job
 
 ## Sources
 
-- [Astryx repository and README](https://github.com/facebook/astryx)
-- [Astryx core quick start (Next.js, Tailwind)](https://raw.githubusercontent.com/facebook/astryx/HEAD/packages/core/README.md)
+- [Radix Primitives](https://www.radix-ui.com/primitives)
+- [shadcn/ui: component architecture](https://ui.shadcn.com/docs)
 - [Schibsted Grotesk (Google Fonts)](https://fonts.google.com/specimen/Schibsted+Grotesk)
 - [Hanken Grotesk (Google Fonts)](https://fonts.google.com/specimen/Hanken+Grotesk)
 - [Lineicons React package docs](https://lineicons.com/docs/packages/react)

@@ -14,9 +14,11 @@ This is a 24-hour hiring challenge. Reviewers reject anything that looks AI-gene
 
 ## Stack
 - Next.js (App Router) + TypeScript (strict) + React 19
-- Astryx design system (`@astryxdesign/core`, beta) themed with our tokens; Tailwind CSS v4 for layout via Astryx's Tailwind bridge
-  - Run `npx @astryxdesign/cli init` first and follow the guide it writes. Look up component docs with `npx astryx component <Name>` — never guess token or prop names.
-  - Use Astryx for form controls, select, checkbox, accordion, dialog. Build hero and marketing sections by hand.
+- UI: Tailwind CSS v4 + shadcn-style components (no component library installed)
+  - Styling and variants: Tailwind classes on semantic CSS variables (`app/globals.css`: background, foreground, heading, primary, accent, muted, highlight, destructive, border, ring). Never raw hex in components. Variants with `class-variance-authority`, class merging with `cn()` from `lib/utils.ts`.
+  - Composition: split components into composable sub-parts (`Card`, `CardHeader`, `CardTitle`…) and support `asChild` via Radix `Slot`, instead of one wrapper with many props.
+  - Accessible primitives: interactive components (accordion, dialog, checkbox, radio group, select) wrap unstyled Radix primitives from the `radix-ui` package for keyboard, focus and ARIA. Plain elements (input, label, button) stay native.
+  - Add `sonner` only if a toast is genuinely needed; form errors stay inline.
 - `motion` (Framer Motion), import from `motion/react`
 - `next-intl` for i18n (`/nl`, `/en`, translated pathnames)
 - `react-hook-form` + `zod` (one shared schema for client and server)
@@ -25,9 +27,9 @@ This is a 24-hour hiring challenge. Reviewers reject anything that looks AI-gene
 - Cloudflare Turnstile or honeypot + simple rate limit
 - Icons: Lineicons free, outlined only (`@lineiconshq/react-lineicons` + `@lineiconshq/free-icons`)
 - Fonts (both SIL Open Font License, free, safe in a public repo) via `next/font/google`:
-  - Headings: **Schibsted Grotesk** 500/600 → `--font-heading`
-  - Body, UI, form: **Hanken Grotesk** 400/500/600 → `--font-body`
-  - Stack: `var(--font-body), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif` (same fallbacks for headings)
+  - Headings: **Schibsted Grotesk** 500/600 → `--font-schibsted`, Tailwind `font-heading`
+  - Body, UI, form: **Hanken Grotesk** 400/500/600 → `--font-hanken`, Tailwind `font-sans` (body default)
+  - Stack: `var(--font-hanken), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif` (same fallbacks for headings)
 - Hosting: Vercel
 
 ## Design system (Opendoor-style discipline, Huurbaken identity)

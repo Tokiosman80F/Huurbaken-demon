@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
+/*
+ * Semantic tokens (shadcn-style). Components use these names only, never raw hex.
+ * Brand palette (docs/Brand identity.md) maps onto roles here; a dark theme
+ * would be a `.dark { ... }` block overriding the same variables.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #ffffff; /* white */
+  --foreground: #3d4743; /* slate: body text */
+  --heading: #121a17; /* ink: headlines */
+
+  --primary: #0a6b50; /* huur green: every action */
+  --primary-hover: #08563f; /* deep green */
+  --primary-foreground: #ffffff;
+
+  --accent: #e8f3ee; /* mint: highlight panels, selected cards */
+  --accent-foreground: #121a17;
+
+  --muted: #f5f7f6; /* fog: alternate sections, inputs */
+  --muted-foreground: #6b7570; /* stone: captions, helper text */
+
+  --highlight: #f2b33d; /* beacon amber: one marker only, ink text on it */
+  --highlight-foreground: #121a17;
+
+  --destructive: #b3412e; /* brick: errors */
+
+  --border: #e3e8e5; /* mist */
+  --input: #e3e8e5;
+  --ring: #0a6b50;
+
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-heading: var(--heading);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-highlight: var(--highlight);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-control: 12px; /* inputs, buttons: rounded-control */
+  --radius-card: 20px; /* cards, photos: rounded-card */
+
+  --font-sans: var(--font-hanken), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-heading: var(--font-schibsted), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans text-[17px] leading-[1.6] antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-heading text-heading;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

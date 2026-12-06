@@ -13,7 +13,7 @@ The rule behind every line below: Marstark expects you to use AI and will reject
 | Lineicons outlined, one size, one colour | Emoji as icons, mixed icon sets |
 | Subtle motion that helps reading | Bouncing, spinning, parallax everywhere, scroll hijacking |
 | Big readable type (body 17–18 px) | Tiny grey text, ALL CAPS paragraphs |
-| Theme Astryx fully with your tokens | Ship Astryx's default look, which reads as an internal tool |
+| Own every component: shadcn-style parts on semantic tokens, Radix for behaviour | A component library's default look, or raw hex scattered through components |
 
 ## Copy
 

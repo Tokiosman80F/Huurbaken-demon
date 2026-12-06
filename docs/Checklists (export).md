@@ -8,14 +8,14 @@ Tick these off in order; the pre-submit QA list starts 2–3 hours before the de
 - [ ] Fonts settled: Schibsted Grotesk + Hanken Grotesk via `next/font/google` (free, OFL), so the repo can be public
 - [ ] Decide the company story (Düsseldorf, buys from Dutch-speaking and international owners)
 - [ ] Create GitHub repo, Vercel project, Supabase project (leads table + RLS), Resend account
-- [ ] Scaffold: Next.js + TypeScript + Tailwind v4 + Astryx + next-intl + motion + Lineicons
-- [ ] Run `npx @astryxdesign/cli init` and read the guide it writes
+- [ ] Scaffold: Next.js + TypeScript + Tailwind v4 + CVA/cn() + Radix + next-intl + motion + Lineicons
+- [ ] Semantic colour tokens and fonts in `app/globals.css`; `cn()` in `lib/utils.ts`
 - [ ] First deploy live on HTTPS with a placeholder page in `/nl` and `/en`
 
 ## During the build
 
 - [ ] `/brand` folder complete: logo variants, favicon set, `colors.md`, `fonts.md`
-- [ ] Astryx theme overridden with brand tokens; no default look left
+- [ ] Every component uses semantic tokens only; no raw hex, no default library look
 - [ ] All copy in both translation files, nothing hard-coded
 - [ ] Language switch keeps the same page; `<html lang>` changes
 - [ ] Header, footer, homepage sections built mobile-first

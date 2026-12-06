@@ -47,7 +47,7 @@ Two free grotesques, both SIL Open Font License, loaded with `next/font/google` 
 - **Schibsted Grotesk** for headings and big numbers, weights 500 and 600
 - **Hanken Grotesk** for body, UI and form text, weights 400, 500 and 600
 
-Stack: `var(--font-body), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif`; headings use `var(--font-heading)` with the same fallbacks.
+Stack: `var(--font-hanken), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif`; headings use `var(--font-schibsted)` with the same fallbacks.
 
 | Style | Font | Size desktop / mobile | Weight | Line height |
 | --- | --- | --- | --- | --- |
@@ -70,14 +70,14 @@ Type rules: body never below 17 px (older audience), headings with tight trackin
 - **Motion**: 300 ms fade-ups, growing timeline bars, sliding form steps; nothing bouncing
 - **Icons**: Lineicons outlined only, 20–24 px, Ink or Huur green
 
-## Astryx theme
+## Component theme
 
-Astryx themes are CSS custom-property overrides layered after the component styles, so map the palette, radius, type and motion into one theme block in `globals.css`.
+Components follow the shadcn pattern: Tailwind classes on semantic CSS variables, so the palette lives in one place (`app/globals.css`).
 
-- Start from `@astryxdesign/theme-neutral`, then override its tokens with the values above
-- Look up the exact token names with the CLI (`npx astryx --help`, `npx astryx component Button`) instead of guessing
-- Neutral ships with Lucide icons; render Lineicons yourself in buttons and lists so one icon set is used everywhere
-- Check every Astryx component you use (Button, TextField, Select, Checkbox, Accordion, Dialog) on White, on Fog and on the Mint panel
+- Roles, not colours: `primary` (Huur green), `accent` (Mint), `muted` (Fog), `highlight` (Beacon amber), `heading` (Ink), `foreground` (Slate), `muted-foreground` (Stone), `border` (Mist), `destructive` (Brick)
+- Radius tokens: `rounded-control` (12 px) and `rounded-card` (20 px)
+- Variants with `class-variance-authority`; merge classes with `cn()`
+- Interactive parts (Accordion, Dialog, Checkbox, RadioGroup, Select) wrap unstyled Radix primitives; check each on White, on Fog and on the Mint panel
 
 ## /brand folder contents
 

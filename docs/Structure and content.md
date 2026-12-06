@@ -110,8 +110,7 @@ huurbaken/
 │  │  │  ├─ privacy/
 │  │  │  ├─ impressum/
 │  │  │  └─ not-found.tsx
-│  │  ├─ globals.css          # Astryx + Tailwind layers, theme tokens
-│  │  ├─ providers.tsx        # 'use client', Astryx Theme + LinkProvider
+│  │  ├─ globals.css          # Tailwind + semantic tokens
 │  │  ├─ fonts.ts             # Schibsted Grotesk + Hanken Grotesk (next/font/google)
 │  │  ├─ icon.svg  apple-icon.png  opengraph-image.tsx
 │  │  ├─ sitemap.ts  robots.ts
@@ -119,12 +118,14 @@ huurbaken/
 │  │  ├─ layout/              # Header, Footer, LanguageSwitch
 │  │  ├─ sections/            # Hero, Proof, Steps, Timeline, Tenants, Profile, Pricing, Faq, Cta
 │  │  ├─ form/                # LeadForm, steps, schema.ts
-│  │  └─ ui/                  # small shared pieces, motion wrappers
+│  │  └─ ui/                  # shadcn-style primitives (Button, Input, Accordion…), motion wrappers
 │  ├─ i18n/                   # routing.ts, request.ts, navigation.ts (next-intl)
 │  ├─ lib/                    # supabase.ts, resend.ts, turnstile.ts
 │  └─ actions/submit-lead.ts  # server action
 ├─ .env.example
 └─ README.md
 ```
+
+In this repo the code lives at the root (`app/`, `components/`, `lib/`), without the `src/` folder shown above.
 
 Translated slugs (`zo-werkt-het`) are mapped with `next-intl` pathnames, so the folder names stay English.
