@@ -20,6 +20,7 @@
   --accent: #e8f3ee; /* mint: highlight panels, selected cards */
   --accent-foreground: #121a17;
 
+  --sun: #fdf3d8; /* light yellow: a few highlight cards */
   --muted: #f5f7f6; /* fog: alternate sections, inputs */
   --muted-foreground: #646c68; /* stone: captions, helper text */
 
@@ -48,6 +49,7 @@
     --accent: #173027; /* deep mint panel */
     --accent-foreground: #edf3f0;
 
+    --sun: #2c2716; /* deep warm panel */
     --muted: #151e1a; /* night fog */
     --muted-foreground: #8e9b95;
 
@@ -68,6 +70,7 @@
   --color-primary: var(--primary);
   --color-primary-hover: var(--primary-hover);
   --color-primary-foreground: var(--primary-foreground);
+  --color-sun: var(--sun);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-muted: var(--muted);

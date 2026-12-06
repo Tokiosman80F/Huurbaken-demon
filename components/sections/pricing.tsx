@@ -20,8 +20,8 @@ export function Pricing() {
         </div>
         <div className="mt-10 grid gap-4 md:mt-16 lg:grid-cols-12">
           <div className="grid gap-4 sm:grid-cols-2 lg:col-span-6">
-            {(Object.keys(factors) as (keyof typeof factors)[]).map((k) => (
-              <div key={k} className="rounded-card border border-border p-6 md:p-7">
+            {(Object.keys(factors) as (keyof typeof factors)[]).map((k, i) => (
+              <div key={k} className={`rounded-card p-6 md:p-7 ${i % 3 === 0 ? "bg-sun" : "border border-border"}`}>
                 <span className="flex size-11 items-center justify-center rounded-control bg-accent text-primary">
                   <Icon icon={factors[k]} />
                 </span>
@@ -51,7 +51,7 @@ export function Pricing() {
             <p className="mt-8 text-[15px]">{t("example.costs")}</p>
             <p className="mt-3 text-sm font-medium text-muted-foreground">{t("example.note")}</p>
           </div>
-          <blockquote className="rounded-card bg-accent px-6 py-7 font-heading text-[20px] font-medium leading-[1.35] tracking-[-0.01em] text-heading md:px-10 md:py-9 md:text-[26px] lg:col-span-12">
+          <blockquote className="rounded-card bg-sun px-6 py-7 font-heading text-[20px] font-medium leading-[1.35] tracking-[-0.01em] text-heading md:px-10 md:py-9 md:text-[26px] lg:col-span-12">
             {t("promise")}
           </blockquote>
         </div>

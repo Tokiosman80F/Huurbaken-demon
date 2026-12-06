@@ -60,8 +60,8 @@ export default function HowItWorksPage() {
         <Container>
           <SectionHeading title={t("documents.title")} intro={t("documents.intro")} />
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {(Object.keys(docIcons) as (keyof typeof docIcons)[]).map((k) => (
-              <li key={k} className="flex items-start gap-4 rounded-card bg-background p-6">
+            {(Object.keys(docIcons) as (keyof typeof docIcons)[]).map((k, i) => (
+              <li key={k} className={`flex items-start gap-4 rounded-card p-6 ${i % 3 === 1 ? "bg-sun" : "bg-background"}`}>
                 <span className="flex size-11 shrink-0 items-center justify-center rounded-control bg-accent text-primary">
                   <Icon icon={docIcons[k]} />
                 </span>

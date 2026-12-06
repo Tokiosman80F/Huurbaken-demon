@@ -38,7 +38,7 @@ export default function AboutPage() {
           <SectionHeading title={t("principles.title")} />
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {(Object.keys(principleIcons) as (keyof typeof principleIcons)[]).map((k, i) => (
-              <div key={k} className={i % 2 ? "rounded-card bg-accent p-6 md:p-7" : "rounded-card bg-background p-6 md:p-7"}>
+              <div key={k} className={i % 2 ? "rounded-card bg-sun p-6 md:p-7" : "rounded-card bg-background p-6 md:p-7"}>
                 <span className="flex size-11 items-center justify-center rounded-control bg-muted text-primary">
                   <Icon icon={principleIcons[k]} />
                 </span>
