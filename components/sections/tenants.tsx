@@ -43,7 +43,7 @@ export function Tenants() {
             <p className="mt-2 text-[15px] leading-[1.55]">{t(`points.${p}.body`)}</p>
           </div>
         ))}
-        <div className="flex items-start gap-4 rounded-card bg-sun p-6 md:col-span-2 md:gap-5 md:p-7 lg:col-span-12">
+        <div className="flex items-start gap-4 rounded-card border border-border p-6 md:col-span-2 md:gap-5 md:p-7 lg:col-span-12">
           <Icon icon={Shield2CheckOutlined} size={28} className="shrink-0 text-primary" />
           <p className="max-w-[900px] text-heading">{t("exception")}</p>
         </div>

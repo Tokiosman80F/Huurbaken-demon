@@ -7,7 +7,7 @@ import { SiteHeader } from "@/components/layout/site-header";
 import { themeScript } from "@/components/layout/theme-toggle";
 import { MotionProvider } from "@/components/ui/motion";
 import { routing } from "@/i18n/routing";
-import { body, heading } from "../fonts";
+import { body, hand, heading } from "../fonts";
 import "../globals.css";
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
   if (!hasLocale(routing.locales, locale)) notFound();
 
   return (
-    <html lang={locale} className={`${heading.variable} ${body.variable}`} suppressHydrationWarning>
+    <html lang={locale} className={`${heading.variable} ${body.variable} ${hand.variable}`} suppressHydrationWarning>
       <head>
         {/* Theme before first paint: no light flash for dark-mode visitors. */}
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />

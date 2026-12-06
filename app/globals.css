@@ -20,7 +20,6 @@
   --accent: #e8f3ee; /* mint: highlight panels, selected cards */
   --accent-foreground: #121a17;
 
-  --sun: #fffaeb; /* light yellow: a few highlight cards */
   --muted: #f5f7f6; /* fog: alternate sections, inputs */
   --muted-foreground: #646c68; /* stone: captions, helper text */
 
@@ -49,7 +48,6 @@
     --accent: #173027; /* deep mint panel */
     --accent-foreground: #edf3f0;
 
-    --sun: #221f16; /* deep warm panel */
     --muted: #151e1a; /* night fog */
     --muted-foreground: #8e9b95;
 
@@ -70,7 +68,6 @@
   --color-primary: var(--primary);
   --color-primary-hover: var(--primary-hover);
   --color-primary-foreground: var(--primary-foreground);
-  --color-sun: var(--sun);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-muted: var(--muted);
@@ -120,6 +117,7 @@
   }
 
   --font-sans: var(--font-hanken), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-hand: var(--font-caveat), "Segoe Print", "Bradley Hand", cursive;
   --font-heading: var(--font-schibsted), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif;
 }
 
@@ -223,7 +221,7 @@
 
 /* Worked example as a paper payment slip: scalloped tear edges top and bottom, faint paper tone. */
 .paper-slip {
-  --paper: #fffdf8;
+  --paper: #ffffff;
   background: var(--paper);
   -webkit-mask:
     radial-gradient(circle at 9px 0, transparent 6px, #000 6.5px) top / 18px 51% repeat-x,
