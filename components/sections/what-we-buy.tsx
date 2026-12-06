@@ -1,8 +1,6 @@
 import { ArrowRightOutlined, Buildings1Outlined } from "@lineiconshq/free-icons";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { ArrowLink } from "@/components/ui/arrow-link";
-import { Container } from "@/components/ui/container";
 import { Icon } from "@/components/ui/icon";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -49,26 +47,5 @@ export function SituationGrid() {
         </span>
       </Link>
     </div>
-  );
-}
-
-export function WhatWeBuy() {
-  const t = useTranslations("WhatWeBuy");
-  return (
-    <section className="bg-muted py-18 md:py-30">
-      <Container>
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-10">
-          <div className="max-w-[720px]">
-            <p className="mb-4 text-sm font-semibold tracking-[0.02em] text-primary">{t("eyebrow")}</p>
-            <h2 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.02em] md:text-[44px]">{t("title")}</h2>
-            <p className="mt-5 max-w-[640px] text-[18px] leading-[1.55] md:text-[20px]">{t("intro")}</p>
-          </div>
-          <ArrowLink href="/what-we-buy" className="shrink-0">
-            {t("more")}
-          </ArrowLink>
-        </div>
-        <SituationGrid />
-      </Container>
-    </section>
   );
 }

@@ -224,30 +224,38 @@
     "cards": {
       "apartment": {
         "title": "Rented apartment",
-        "body": "A single condominium with a tenant in it, including flats in a larger owners' association."
+        "body": "A single condominium with a tenant in it, including flats in a larger owners' association.",
+        "tag": "Tenant stays"
       },
       "building": {
         "title": "Apartment building",
-        "body": "From 3 to around 40 units, fully or partly let. Older buildings welcome."
+        "body": "From 3 to around 40 units, fully or partly let. Older buildings welcome.",
+        "tag": "3 to 40 units"
       },
       "mixedUse": {
         "title": "Residential and commercial",
-        "body": "Flats above a shop, office or practice. We take over the commercial leases too."
+        "body": "Flats above a shop, office or practice. We take over the commercial leases too.",
+        "tag": "Commercial leases included"
       },
       "inherited": {
         "title": "Inherited property",
-        "body": "For heirs who do not want to become landlords, or who want to divide the inheritance in money."
+        "body": "For heirs who do not want to become landlords, or who want to divide the inheritance in money.",
+        "tag": "Divide it in money"
       },
       "arrears": {
         "title": "Rent arrears",
-        "body": "Tenants behind on rent or a court case running. We price it in and take it over."
+        "body": "Tenants behind on rent or a court case running. We price it in and take it over.",
+        "tag": "Priced in, taken over"
       },
       "renovation": {
         "title": "Needs work",
-        "body": "Old heating, a roof that is due, damp in the cellar. You do not repair anything before the sale."
+        "body": "Old heating, a roof that is due, damp in the cellar. You do not repair anything before the sale.",
+        "tag": "No repairs first"
       }
     },
-    "more": "See everything we buy"
+    "more": "See everything we buy",
+    "ctaFor": "Get an offer for this",
+    "index": "Situations we buy"
   },
   "Calculation": {
     "eyebrow": "Our offer",

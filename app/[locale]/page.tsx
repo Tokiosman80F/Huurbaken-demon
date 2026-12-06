@@ -8,7 +8,7 @@ import { RecentPurchases } from "@/components/sections/recent-purchases";
 import { Tenants } from "@/components/sections/tenants";
 import { TimeToSale } from "@/components/sections/time-to-sale";
 import { ValuationCalculator } from "@/components/sections/valuation-calculator";
-import { WhatWeBuy } from "@/components/sections/what-we-buy";
+import { WhatWeBuyIndex } from "@/components/sections/what-we-buy-index";
 import { pageMetadata } from "@/lib/metadata";
 
 export const generateMetadata = () => pageMetadata("home", "/");
@@ -21,7 +21,7 @@ export default function Home() {
       <HowItWorks />
       <TimeToSale />
       <Tenants />
-      <WhatWeBuy />
+      <WhatWeBuyIndex />
       <RecentPurchases />
       <Pricing />
       <ValuationCalculator />

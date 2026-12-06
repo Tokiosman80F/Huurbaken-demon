@@ -224,30 +224,38 @@
     "cards": {
       "apartment": {
         "title": "Verhuurd appartement",
-        "body": "Eén appartementsrecht met een huurder erin, ook in een grote vereniging van eigenaren."
+        "body": "Eén appartementsrecht met een huurder erin, ook in een grote vereniging van eigenaren.",
+        "tag": "Huurder blijft"
       },
       "building": {
         "title": "Appartementengebouw",
-        "body": "Van 3 tot ongeveer 40 woningen, geheel of deels verhuurd. Oudere gebouwen zijn welkom."
+        "body": "Van 3 tot ongeveer 40 woningen, geheel of deels verhuurd. Oudere gebouwen zijn welkom.",
+        "tag": "3 tot 40 woningen"
       },
       "mixedUse": {
         "title": "Wonen en bedrijf",
-        "body": "Woningen boven een winkel, kantoor of praktijk. De bedrijfshuurcontracten nemen wij ook over."
+        "body": "Woningen boven een winkel, kantoor of praktijk. De bedrijfshuurcontracten nemen wij ook over.",
+        "tag": "Inclusief bedrijfshuur"
       },
       "inherited": {
         "title": "Geërfd vastgoed",
-        "body": "Voor erfgenamen die geen verhuurder willen worden, of de erfenis in geld willen verdelen."
+        "body": "Voor erfgenamen die geen verhuurder willen worden, of de erfenis in geld willen verdelen.",
+        "tag": "Verdelen in geld"
       },
       "arrears": {
         "title": "Huurachterstand",
-        "body": "Huurders met een achterstand of een lopende rechtszaak. Wij rekenen het in de prijs en nemen het over."
+        "body": "Huurders met een achterstand of een lopende rechtszaak. Wij rekenen het in de prijs en nemen het over.",
+        "tag": "Ingeprijsd en overgenomen"
       },
       "renovation": {
         "title": "Onderhoud nodig",
-        "body": "Oude verwarming, een dak dat aan de beurt is, vocht in de kelder. U hoeft vóór de verkoop niets te herstellen."
+        "body": "Oude verwarming, een dak dat aan de beurt is, vocht in de kelder. U hoeft vóór de verkoop niets te herstellen.",
+        "tag": "Geen herstel vooraf"
       }
     },
-    "more": "Bekijk alles wat wij kopen"
+    "more": "Bekijk alles wat wij kopen",
+    "ctaFor": "Vraag hiervoor een bod aan",
+    "index": "Situaties die wij kopen"
   },
   "Calculation": {
     "eyebrow": "Ons bod",
