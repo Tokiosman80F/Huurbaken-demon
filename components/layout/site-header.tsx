@@ -10,6 +10,10 @@ import { Logo } from "./logo";
 import { navItems } from "./nav-items";
 import { ThemeToggle } from "./theme-toggle";
 
+function Sep({ show }: { show: string }) {
+  return <span aria-hidden className={`${show} h-5 w-px shrink-0 bg-border`} />;
+}
+
 export function SiteHeader() {
   const t = useTranslations("Header");
   const phone = useTranslations("Footer")("contact.phone");
@@ -32,6 +36,8 @@ export function SiteHeader() {
             <Logo title="" aria-hidden className="h-[22px] w-auto lg:h-6" />
           </Link>
 
+          <Sep show="hidden lg:block" />
+
           <nav aria-label={t("navLabel")} className="hidden lg:block">
             <ul className="flex items-center gap-7 text-base font-medium text-heading">
               {navItems.map(({ href, key }) => (
@@ -51,8 +57,11 @@ export function SiteHeader() {
               <Icon icon={Telephone1Outlined} size={20} className="text-primary" />
               {phone}
             </a>
+            <Sep show="hidden xl:block" />
             <LanguageSwitch className="hidden lg:flex" />
+            <Sep show="hidden lg:block" />
             <ThemeToggle />
+            <Sep show="hidden sm:block" />
             <Button asChild className="hidden sm:inline-flex">
               <Link href="/request-an-offer">{t("cta")}</Link>
             </Button>
