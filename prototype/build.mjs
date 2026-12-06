@@ -34,6 +34,9 @@ const arrowLink = (href, s) =>
   `<a href="${href}" class="inline-flex items-center gap-2 font-medium text-primary hover:underline underline-offset-4">${s}${icon("ArrowRightOutlined", "size-5")}</a>`;
 const btn = (href, s, cls = "") =>
   `<a href="${href}" class="inline-flex h-14 items-center justify-center gap-2 rounded-control bg-brand-grad px-7 text-[17px] font-medium text-white ${cls}">${s}</a>`;
+// Dark ink button: for green or busy backgrounds, so it never blends in with the brand green.
+const btnDark = (href, s, cls = "") =>
+  `<a href="${href}" class="group inline-flex h-14 items-center gap-4 rounded-full bg-heading py-2 pr-2 pl-7 text-[17px] font-medium text-white hover:bg-[#25302B] ${cls}">${s}<span class="flex size-10 items-center justify-center rounded-full bg-white text-heading transition-transform group-hover:translate-x-0.5">${icon("ArrowRightOutlined", "size-5")}</span></a>`;
 const btnSecondary = (href, s, cls = "") =>
   `<a href="${href}" class="inline-flex h-14 items-center justify-center gap-2 rounded-control border border-border bg-background px-7 text-[17px] font-medium text-heading hover:bg-muted ${cls}">${s}</a>`;
 const avatar = (initials, cls = "size-14 text-[20px]") =>
@@ -64,7 +67,7 @@ const siteHeader = (active) => `
     <div class="ml-auto flex items-center gap-5">
       <a href="${tel(phone)}" class="flex items-center gap-2 font-medium tabular-nums text-heading hover:text-primary">${icon("Telephone1Outlined", "size-5 text-primary")}${phone}</a>
       ${langSwitch()}
-      <a href="request-an-offer.html" class="inline-flex h-11 items-center rounded-control bg-brand-grad px-5 font-medium text-white">${m.Header.cta}</a>
+      <a href="request-an-offer.html" class="inline-flex h-11 items-center rounded-full bg-brand-grad px-6 font-medium text-white">${m.Header.cta}</a>
     </div>
   </div>`)}
 </header>`;
@@ -197,7 +200,7 @@ const reassurance = (dark = false) =>
     ${m.OfferStart.reassurance.split(" · ").map((s) => `<li class="flex items-center gap-2">${icon("CheckOutlined", `size-4 ${dark ? "text-white" : "text-primary"}`)}${s}</li>`).join("")}
   </ul>`;
 
-const offerStart = () => `
+const offerStart = (dark = false) => `
   <form action="request-an-offer.html" class="flex w-full max-w-[620px] items-stretch rounded-[16px] border border-border bg-background p-2">
     <label class="flex flex-1 flex-col justify-center px-4">
       <span class="text-[13px] font-medium text-muted-foreground">${m.OfferStart.postcodeLabel}</span>
@@ -208,7 +211,7 @@ const offerStart = () => `
       <span class="text-[13px] font-medium text-muted-foreground">${m.OfferStart.typeLabel}</span>
       <span class="flex h-8 items-center justify-between text-[17px] text-muted-foreground/90">${m.OfferStart.typePlaceholder}${icon("ChevronDownOutlined", "size-4 text-heading")}</span>
     </label>
-    <a href="request-an-offer.html" class="inline-flex items-center rounded-control bg-brand-grad px-6 text-[17px] font-medium text-white">${m.OfferStart.submit}</a>
+    <a href="request-an-offer.html" class="inline-flex items-center gap-2 rounded-control ${dark ? "bg-heading hover:bg-[#25302B]" : "bg-brand-grad"} px-6 text-[17px] font-medium text-white">${m.OfferStart.submit}${icon("ArrowRightOutlined", "size-5")}</a>
   </form>`;
 
 const contactCard = (cls = "") => `
@@ -231,7 +234,7 @@ const closingCta = () => `
     <div class="col-span-7">
       <h2 class="font-heading text-[44px] font-semibold leading-[1.1] tracking-[-0.02em] text-white">${m.ClosingCta.title}</h2>
       <p class="mt-5 text-[20px] text-white/85">${m.ClosingCta.body}</p>
-      <div class="mt-10">${offerStart()}</div>
+      <div class="mt-10">${offerStart(true)}</div>
       ${reassurance(true)}
     </div>
     <div class="col-span-4 col-start-9">
@@ -461,7 +464,7 @@ const timeline = `
       <p class="font-heading text-[20px] font-medium text-muted-foreground">${tl.eyebrow}</p>
       <h2 class="mt-2 font-heading text-[56px] font-semibold leading-[1.02] tracking-[-0.025em] text-heading">${tl.title}</h2>
       <p class="mt-5 max-w-[420px] text-[17px] text-foreground">${tl.intro}</p>
-      ${btn("request-an-offer.html", m.OfferStart.submit, "mt-8")}
+      ${btnDark("request-an-offer.html", m.OfferStart.submit, "mt-8")}
       <figure class="absolute top-[480px] left-[90px] w-[280px] -rotate-[4deg] rounded-[6px] border border-border bg-background p-3 pb-4">
         <img src="${img("buy-apartment")}" alt="" class="aspect-[4/3] w-full rounded-[3px] object-cover">
         <figcaption class="mt-3 px-1 text-[14px] leading-snug text-heading">${tl.photoCaption}</figcaption>
