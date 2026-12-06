@@ -616,7 +616,7 @@
     },
     "aside": {
       "title": "Prefer to talk?",
-      "body": "Call {name} on {phone}, Mon to Fri 9:00 to 17:00. Or email {email}."
+      "body": "Call {name} on <phone>{phoneNumber}</phone>, Mon to Fri 9:00 to 17:00. Or email <email>{emailAddress}</email>."
     }
   },
   "ThankYou": {

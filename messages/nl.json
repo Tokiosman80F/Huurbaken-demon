@@ -616,7 +616,7 @@
     },
     "aside": {
       "title": "Liever even praten?",
-      "body": "Bel {name} op {phone}, ma t/m vr 9.00 tot 17.00 uur. Of mail naar {email}."
+      "body": "Bel {name} op <phone>{phoneNumber}</phone>, ma t/m vr 9.00 tot 17.00 uur. Of mail naar <email>{emailAddress}</email>."
     }
   },
   "ThankYou": {
