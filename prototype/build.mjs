@@ -413,14 +413,9 @@ const weeks = {
   agent: { prepare: [2, 4], market: [9, 26], finance: [3, 6], payment: [4, 8] },
 };
 const stripes = (c) => `bg-[repeating-linear-gradient(135deg,transparent_0_7px,${c}_7px_8px)]`;
-// Flat sticker drawings in the hero-scene palette (no emoji: copy rules ban them).
-const stickerArt = {
-  banknote: `<rect x="2" y="8" width="24" height="13" rx="2" fill="#9CC2AE" stroke="#0A6B50" stroke-width="1.5"/><rect x="5" y="11" width="18" height="7" rx="1" fill="none" stroke="#0A6B50" stroke-width="1" opacity=".5"/><circle cx="14" cy="14.5" r="2.6" fill="#0A6B50"/>`,
-  key: `<circle cx="9" cy="14" r="5" fill="none" stroke="#C99A5B" stroke-width="3"/><path d="M14 14h11M21 14v4M24.5 14v3" fill="none" stroke="#C99A5B" stroke-width="3" stroke-linecap="round"/>`,
-  letter: `<path d="M6 3h11l5 5v17H6z" fill="#fff" stroke="#121A17" stroke-width="1.4" stroke-linejoin="round"/><path d="M17 3v5h5" fill="none" stroke="#121A17" stroke-width="1.4" stroke-linejoin="round"/><path d="M9.5 11h6M9.5 14h8" stroke="#9AA39F" stroke-width="1.4" stroke-linecap="round"/><circle cx="17.5" cy="20.5" r="4.5" fill="#0A6B50"/><path d="m15.6 20.6 1.3 1.3 2.5-2.6" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>`,
-};
+// Fluent Emoji stickers (MIT, credited in docs/photo-credits.md).
 const sticker = (name, pos, tilt) => `<span aria-hidden="true" class="absolute ${pos} grid size-10 place-items-center rounded-[10px] border border-b-2 border-border bg-background" style="transform:rotate(${tilt}deg)">
-    <svg viewBox="0 0 28 28" class="size-7">${stickerArt[name]}</svg></span>`;
+    <img src="../public/stickers/${name}.svg" alt="" class="size-7"></span>`;
 const phaseBlock = (text, [min, max], ours, stickers = "") => {
   const [label, dur] = text.split(": ");
   return `<div class="relative rounded-[12px] ${ours ? "bg-accent" : "bg-border/70"}">
@@ -439,8 +434,8 @@ const column = (side, key, header) => {
   return `<div class="border-l border-border px-3 ${ours ? "" : "border-r"}">
     <div class="flex h-14 items-center px-1">${header}</div>
     <div class="grid gap-2">
-      ${Object.entries(side.phases).map(([k, t]) => phaseBlock(t, weeks[key][k], ours, ours && k === "estimate" ? sticker("letter", "-top-3 left-32", 6) : "")).join("")}
-      ${paidCard(side.total, ours ? sticker("key", "-top-5 right-14", -8) + sticker("banknote", "-top-4 right-3", 7) : sticker("banknote", "-top-4 right-3", -6))}
+      ${Object.entries(side.phases).map(([k, t]) => phaseBlock(t, weeks[key][k], ours, ours && k === "estimate" ? sticker("offer-page", "-top-3 left-32", 6) : "")).join("")}
+      ${paidCard(side.total, ours ? sticker("key", "-top-5 right-14", -8) + sticker("euro-banknote", "-top-4 right-3", 7) : sticker("money-bag", "-top-4 right-3", -6))}
     </div>
     ${ours ? `<div class="mt-6 flex items-center gap-3 px-1 text-[13px] text-muted-foreground"><span class="h-px flex-1 bg-border"></span><span class="max-w-[200px] text-center">${side.after}</span><span class="h-px flex-1 bg-border"></span></div>` : ""}
   </div>`;

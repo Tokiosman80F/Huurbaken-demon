@@ -19,3 +19,9 @@ All photos are free to use under the [Pexels licence](https://www.pexels.com/lic
 | `public/videos/owner-notary.mp4` (+ `owner-notary.webp` still) | Owner stories: first card | Kampus Production | [Pexels](https://www.pexels.com/video/a-person-signing-a-document-8439245/) |
 
 Owner-story cards show hands, buildings and places, never faces: the stock licences do not allow identifiable people to appear to endorse a product.
+
+## Stickers
+
+| File | Use | Source | Licence |
+| --- | --- | --- | --- |
+| `public/stickers/euro-banknote.svg`, `key.svg`, `offer-page.svg`, `money-bag.svg` | Time to sale: card stickers | [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft (Color style) | [MIT](https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE), © Microsoft Corporation |
