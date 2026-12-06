@@ -158,7 +158,7 @@
   "Tenants": {
     "eyebrow": "Uw huurders",
     "title": "Uw huurders blijven. Hun huurcontract ook.",
-    "lead": "Het Duitse recht is duidelijk: Kauf bricht nicht Miete. Een verkoop beëindigt geen huurovereenkomst (§ 566 BGB). Als wij kopen, nemen wij elk huurcontract over zoals het is.",
+    "lead": "Het Duitse recht is duidelijk: Kauf bricht nicht Miete. Een verkoop beëindigt geen huurovereenkomst (§ 566 BGB). Als wij kopen, nemen wij elk huurcontract over zoals het is.",
     "points": {
       "p1": {
         "title": "Huurcontracten lopen ongewijzigd door",
@@ -166,7 +166,7 @@
       },
       "p2": {
         "title": "Borgsommen gaan naar ons",
-        "body": "Wij nemen de waarborgsommen over en zijn verantwoordelijk voor de terugbetaling (§ 566a BGB)."
+        "body": "Wij nemen de waarborgsommen over en zijn verantwoordelijk voor de terugbetaling (§ 566a BGB)."
       },
       "p3": {
         "title": "Huurders horen het van ons samen",
@@ -177,7 +177,7 @@
         "body": "Eén bezoek, vooraf met u afgesproken. Wij hoeven niet elke woning te zien."
       }
     },
-    "exception": "Eén uitzondering controleren wij voor u: is een woning na het begin van de huur gesplitst in appartementsrechten, dan kan de huurder bij de eerste verkoop een voorkeursrecht hebben (§ 577 BGB). Dat bekijken wij vóór de notaris, niet erna.",
+    "exception": "Eén uitzondering controleren wij voor u: is een woning na het begin van de huur gesplitst in appartementsrechten, dan kan de huurder bij de eerste verkoop een voorkeursrecht hebben (§ 577 BGB). Dat bekijken wij vóór de notaris, niet erna.",
     "dutchNote": "In Nederland kent u hetzelfde principe: koop breekt geen huur."
   },
   "WhatWeBuy": {
@@ -274,7 +274,7 @@
     "items": {
       "tenantsLeave": {
         "q": "Moeten mijn huurders vertrekken?",
-        "a": "Nee. Wij kopen met de huurders erin en nemen elk huurcontract ongewijzigd over (§ 566 BGB). Wij kopen niet om gebouwen leeg te maken."
+        "a": "Nee. Wij kopen met de huurders erin en nemen elk huurcontract ongewijzigd over (§ 566 BGB). Wij kopen niet om gebouwen leeg te maken."
       },
       "cost": {
         "q": "Wat kost verkopen aan Huurbaken mij?",
@@ -302,7 +302,7 @@
       },
       "tax": {
         "q": "Betaal ik belasting over de verkoop?",
-        "a": "In Duitsland is de winst op verhuurd vastgoed dat u langer dan tien jaar bezit meestal belastingvrij (§ 23 EStG). Binnen tien jaar kan het belast zijn. Wij zijn geen belastingadviseur; laat uw situatie door een adviseur bekijken."
+        "a": "In Duitsland is de winst op verhuurd vastgoed dat u langer dan tien jaar bezit meestal belastingvrij (§ 23 EStG). Binnen tien jaar kan het belast zijn. Wij zijn geen belastingadviseur; laat uw situatie door een adviseur bekijken."
       },
       "funds": {
         "q": "Hoe betaalt u het pand?",
@@ -310,7 +310,7 @@
       },
       "tenantBuys": {
         "q": "Kan mijn huurder de woning in plaats daarvan kopen?",
-        "a": "Soms heeft de huurder dat recht. Is een woning gesplitst in appartementsrechten nadat de huurder erin trok, dan mag de huurder bij de eerste verkoop kopen tegen dezelfde voorwaarden (§ 577 BGB). Dat controleren wij vóór de notaris."
+        "a": "Soms heeft de huurder dat recht. Is een woning gesplitst in appartementsrechten nadat de huurder erin trok, dan mag de huurder bij de eerste verkoop kopen tegen dezelfde voorwaarden (§ 577 BGB). Dat controleren wij vóór de notaris."
       },
       "data": {
         "q": "Wat gebeurt er met de gegevens die ik stuur?",
@@ -631,14 +631,14 @@
   },
   "Impressum": {
     "title": "Impressum",
-    "intro": "Gegevens volgens § 5 DDG",
+    "intro": "Gegevens volgens § 5 DDG",
     "company": "Huurbaken GmbH",
     "address": "Kaiserswerther Straße 70, 40477 Düsseldorf, Duitsland",
     "representedBy": "Directeur: Lena Hoffmann",
     "register": "Handelsregister: Amtsgericht Düsseldorf, HRB 00000",
     "vat": "Btw-nummer: DE000000000",
     "contact": "Telefoon +49 211 000 000 00 · kontakt@huurbaken.de",
-    "responsible": "Verantwoordelijk voor de inhoud volgens § 18 lid 2 MStV: Lena Hoffmann, adres als boven",
+    "responsible": "Verantwoordelijk voor de inhoud volgens § 18 lid 2 MStV: Lena Hoffmann, adres als boven",
     "fictional": "Huurbaken GmbH is een fictief bedrijf. Alle namen, nummers en registergegevens op deze pagina zijn voorbeelden voor een ontwerpopdracht."
   },
   "ContactPerson": {

@@ -158,7 +158,7 @@
   "Tenants": {
     "eyebrow": "Your tenants",
     "title": "Your tenants stay. Their leases do too.",
-    "lead": "German law is clear: Kauf bricht nicht Miete. A sale does not end a lease (§ 566 BGB). When we buy, we take over every lease exactly as it is.",
+    "lead": "German law is clear: Kauf bricht nicht Miete. A sale does not end a lease (§ 566 BGB). When we buy, we take over every lease exactly as it is.",
     "points": {
       "p1": {
         "title": "Leases continue unchanged",
@@ -166,7 +166,7 @@
       },
       "p2": {
         "title": "Deposits move to us",
-        "body": "We take over the rent deposits and are responsible for returning them (§ 566a BGB)."
+        "body": "We take over the rent deposits and are responsible for returning them (§ 566a BGB)."
       },
       "p3": {
         "title": "Tenants hear it from both of us",
@@ -177,7 +177,7 @@
         "body": "One visit, agreed with you in advance. We do not need to see every flat."
       }
     },
-    "exception": "One exception we check for you: if a flat became a condominium after the tenant moved in, that tenant may have a right of first refusal on the first sale (§ 577 BGB). We look at this before the notary appointment, not after.",
+    "exception": "One exception we check for you: if a flat became a condominium after the tenant moved in, that tenant may have a right of first refusal on the first sale (§ 577 BGB). We look at this before the notary appointment, not after.",
     "dutchNote": "Owners from the Netherlands know the same principle: koop breekt geen huur."
   },
   "WhatWeBuy": {
@@ -274,7 +274,7 @@
     "items": {
       "tenantsLeave": {
         "q": "Do my tenants have to move out?",
-        "a": "No. We buy with the tenants in place and take over every lease unchanged (§ 566 BGB). We do not buy to empty buildings."
+        "a": "No. We buy with the tenants in place and take over every lease unchanged (§ 566 BGB). We do not buy to empty buildings."
       },
       "cost": {
         "q": "What does selling to Huurbaken cost me?",
@@ -302,7 +302,7 @@
       },
       "tax": {
         "q": "Do I pay tax on the sale?",
-        "a": "In Germany, the profit on a rented property you have owned for more than ten years is usually tax-free (§ 23 EStG). Within ten years it can be taxable. We are not tax advisors; please check your situation with one."
+        "a": "In Germany, the profit on a rented property you have owned for more than ten years is usually tax-free (§ 23 EStG). Within ten years it can be taxable. We are not tax advisors; please check your situation with one."
       },
       "funds": {
         "q": "How do you pay for the property?",
@@ -310,7 +310,7 @@
       },
       "tenantBuys": {
         "q": "Could my tenant buy the flat instead?",
-        "a": "Sometimes they have that right. If a flat was turned into a condominium after the tenant moved in, the tenant may buy it on the same terms on the first sale (§ 577 BGB). We check this before the notary appointment."
+        "a": "Sometimes they have that right. If a flat was turned into a condominium after the tenant moved in, the tenant may buy it on the same terms on the first sale (§ 577 BGB). We check this before the notary appointment."
       },
       "data": {
         "q": "What happens to the details I send you?",
@@ -631,14 +631,14 @@
   },
   "Impressum": {
     "title": "Impressum",
-    "intro": "Information according to § 5 DDG",
+    "intro": "Information according to § 5 DDG",
     "company": "Huurbaken GmbH",
     "address": "Kaiserswerther Straße 70, 40477 Düsseldorf, Germany",
     "representedBy": "Managing director: Lena Hoffmann",
     "register": "Commercial register: Amtsgericht Düsseldorf, HRB 00000",
     "vat": "VAT ID: DE000000000",
     "contact": "Phone +49 211 000 000 00 · kontakt@huurbaken.de",
-    "responsible": "Responsible for content under § 18(2) MStV: Lena Hoffmann, address as above",
+    "responsible": "Responsible for content under § 18(2) MStV: Lena Hoffmann, address as above",
     "fictional": "Huurbaken GmbH is a fictional company. All names, numbers and register entries on this page are placeholders for a design assignment."
   },
   "ContactPerson": {

@@ -18,11 +18,11 @@ Everything installed, configured and live on HTTPS before any section is built.
 | P1-03 | Theme tokens and fonts | Semantic colour tokens (light + dark, WCAG AA), radius tokens, Schibsted + Hanken, `cn()` | [x] |
 | P1-04 | Remove boilerplate | Starter page and SVGs deleted (default README replaced in P3-13) | [x] |
 | P1-05 | i18n routing | `i18n/routing.ts` with `nl` default + `en` and translated pathnames, `request.ts`, `navigation.ts`, `proxy.ts`; `app/[locale]/layout.tsx` sets `<html lang>`; `/nl` and `/en` render | [x] |
-| P1-06 | Layout primitives | `Container` (1200 px, 24 px gutter) and `Section` (120/72 px spacing, white/fog/mint variants) | [ ] |
-| P1-07 | Button | CVA variants (primary, secondary, ghost, link) and sizes (default 44 px, lg 56 px), `asChild` via Radix Slot, focus ring | [ ] |
-| P1-08 | Form primitives | `Input`, `Label`, `FieldError`, `Select` (native) styled on tokens; error state uses brick + `aria-invalid` | [ ] |
-| P1-09 | Radix primitives | `Accordion`, `Dialog`/`Sheet`, `Checkbox`, `RadioGroup` (selectable cards) wrapped in shadcn-style sub-parts | [ ] |
-| P1-10 | Icon and motion helpers | `Icon` wrapper for outlined Lineicons (20/24 px); `FadeUp` / stagger wrapper with `MotionConfig reducedMotion="user"` | [ ] |
+| P1-06 | Layout primitives | `Container` (1200 px, 24 px gutter) and `Section` (120/72 px spacing, white/fog/mint variants) | [x] |
+| P1-07 | Button | CVA variants (primary, secondary, ghost, link) and sizes (default 44 px, lg 56 px), `asChild` via Radix Slot, focus ring | [x] |
+| P1-08 | Form primitives | `Input`, `Label`, `FieldError`, `Select` (native) styled on tokens; error state uses brick + `aria-invalid` | [x] |
+| P1-09 | Radix primitives | `Accordion`, `Dialog`/`Sheet`, `Checkbox`, `RadioGroup` (selectable cards) wrapped in shadcn-style sub-parts | [x] |
+| P1-10 | Icon and motion helpers | `Icon` wrapper for outlined Lineicons (20/24 px); `FadeUp` / stagger wrapper with `MotionConfig reducedMotion="user"` | [x] |
 | P1-11 | Supabase | Project created, `leads` table with the enums from CLAUDE.md, RLS on with no public policies, server-only client in `lib/supabase.ts` | [ ] |
 | P1-12 | Resend | Account + API key, `lib/resend.ts`, test email arrives at `LEAD_NOTIFY_EMAIL` | [ ] |
 | P1-13 | Environment | `.env.example` with every key, empty values; same keys set in Vercel | [ ] |

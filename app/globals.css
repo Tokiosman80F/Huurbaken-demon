@@ -83,6 +83,40 @@
   --radius-control: 12px; /* inputs, buttons: rounded-control */
   --radius-card: 20px; /* cards, photos: rounded-card */
 
+  /* Radix open/close states (data-state). The reduced-motion rule below shortens them all. */
+  --animate-accordion-down: accordion-down 200ms ease-out;
+  --animate-accordion-up: accordion-up 200ms ease-out;
+  --animate-overlay-in: fade-in 200ms ease-out;
+  --animate-overlay-out: fade-out 150ms ease-in;
+  --animate-sheet-in: sheet-in 250ms ease-out;
+  --animate-sheet-out: sheet-out 200ms ease-in;
+  --animate-dialog-in: dialog-in 200ms ease-out;
+  --animate-dialog-out: fade-out 150ms ease-in;
+
+  @keyframes accordion-down {
+    from { height: 0; }
+    to { height: var(--radix-accordion-content-height); }
+  }
+  @keyframes accordion-up {
+    from { height: var(--radix-accordion-content-height); }
+    to { height: 0; }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+  }
+  @keyframes fade-out {
+    to { opacity: 0; }
+  }
+  @keyframes sheet-in {
+    from { transform: translateX(100%); }
+  }
+  @keyframes sheet-out {
+    to { transform: translateX(100%); }
+  }
+  @keyframes dialog-in {
+    from { opacity: 0; transform: translateY(16px); }
+  }
+
   --font-sans: var(--font-hanken), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif;
   --font-heading: var(--font-schibsted), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", sans-serif;
 }
