@@ -17,7 +17,7 @@ Everything installed, configured and live on HTTPS before any section is built.
 | P1-02 | Install the stack | motion, next-intl, react-hook-form, zod, Supabase, Resend, Lineicons, CVA, clsx, tailwind-merge, radix-ui installed; build passes | [x] |
 | P1-03 | Theme tokens and fonts | Semantic colour tokens (light + dark, WCAG AA), radius tokens, Schibsted + Hanken, `cn()` | [x] |
 | P1-04 | Remove boilerplate | Starter page and SVGs deleted (default README replaced in P3-13) | [x] |
-| P1-05 | i18n routing | `i18n/routing.ts` with `nl` default + `en` and translated pathnames, `request.ts`, `navigation.ts`, `proxy.ts`; `app/[locale]/layout.tsx` sets `<html lang>`; `/nl` and `/en` render | [ ] |
+| P1-05 | i18n routing | `i18n/routing.ts` with `nl` default + `en` and translated pathnames, `request.ts`, `navigation.ts`, `proxy.ts`; `app/[locale]/layout.tsx` sets `<html lang>`; `/nl` and `/en` render | [x] |
 | P1-06 | Layout primitives | `Container` (1200 px, 24 px gutter) and `Section` (120/72 px spacing, white/fog/mint variants) | [ ] |
 | P1-07 | Button | CVA variants (primary, secondary, ghost, link) and sizes (default 44 px, lg 56 px), `asChild` via Radix Slot, focus ring | [ ] |
 | P1-08 | Form primitives | `Input`, `Label`, `FieldError`, `Select` (native) styled on tokens; error state uses brick + `aria-invalid` | [ ] |
