@@ -4,8 +4,10 @@ import { Hero } from "@/components/sections/hero";
 import { HowItWorks } from "@/components/sections/how-it-works";
 import { OwnerStories } from "@/components/sections/owner-stories";
 import { Pricing } from "@/components/sections/pricing";
+import { RecentPurchases } from "@/components/sections/recent-purchases";
 import { Tenants } from "@/components/sections/tenants";
 import { TimeToSale } from "@/components/sections/time-to-sale";
+import { ValuationCalculator } from "@/components/sections/valuation-calculator";
 import { WhatWeBuy } from "@/components/sections/what-we-buy";
 
 export default function Home() {
@@ -17,7 +19,9 @@ export default function Home() {
       <TimeToSale />
       <Tenants />
       <WhatWeBuy />
+      <RecentPurchases />
       <Pricing />
+      <ValuationCalculator />
       <FaqHome />
       <div className="pt-18 md:pt-30" />
       <ClosingCta />

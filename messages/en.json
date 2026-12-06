@@ -682,5 +682,65 @@
     "role": "Your contact person. Speaks Dutch, German and English.",
     "phone": "+49 211 000 000 01",
     "email": "sanne.devries@huurbaken.de"
+  },
+  "Calculator": {
+    "eyebrow": "Indicative value",
+    "title": "What is your building worth to us?",
+    "intro": "Four numbers, a first range in seconds. It uses the same calculation as our written offer, with rounded regional multipliers.",
+    "units": "Rented units",
+    "rent": "Net cold rent per year (€)",
+    "rentHint": "All units together, without service charges.",
+    "region": "State",
+    "regions": {
+      "nrw": "North Rhine-Westphalia",
+      "lower_saxony": "Lower Saxony",
+      "rhineland_palatinate": "Rhineland-Palatinate"
+    },
+    "condition": "Condition",
+    "conditions": {
+      "good": "Good, nothing due",
+      "average": "Some work due in 5 years",
+      "poor": "Needs major work"
+    },
+    "result": "Indicative range",
+    "perUnit": "about {amount} per unit",
+    "empty": "Enter the yearly rent to see a range.",
+    "cta": "Get a fixed offer for these figures",
+    "note": "An estimate, not an offer. Your written offer looks at the actual leases, the street and the building, and can be higher or lower."
+  },
+  "Purchases": {
+    "eyebrow": "Recent purchases",
+    "title": "Bought this year, tenants included",
+    "intro": "A selection of buildings we bought in our three states. Every lease continued unchanged.",
+    "weeks": "{count} weeks to notary",
+    "units": "{count, plural, one {# unit} other {# units}}",
+    "note": "Fictional examples for this design assignment.",
+    "mapLabel": "Map of recent purchases in North Rhine-Westphalia, Lower Saxony and Rhineland-Palatinate",
+    "items": {
+      "krefeld": {
+        "city": "Krefeld",
+        "type": "Apartment building, built 1962"
+      },
+      "essen": {
+        "city": "Essen",
+        "type": "Shop with flats above"
+      },
+      "hannover": {
+        "city": "Hannover",
+        "type": "Rented apartment"
+      },
+      "bielefeld": {
+        "city": "Bielefeld",
+        "type": "Inherited two-family house"
+      },
+      "koblenz": {
+        "city": "Koblenz",
+        "type": "Apartment building, rent arrears"
+      },
+      "mainz": {
+        "city": "Mainz",
+        "type": "Apartment building, roof due"
+      }
+    }
   }
 }

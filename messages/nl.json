@@ -682,5 +682,65 @@
     "role": "Uw contactpersoon. Spreekt Nederlands, Duits en Engels.",
     "phone": "+49 211 000 000 01",
     "email": "sanne.devries@huurbaken.de"
+  },
+  "Calculator": {
+    "eyebrow": "Indicatieve waarde",
+    "title": "Wat is uw pand ons waard?",
+    "intro": "Vier getallen, binnen enkele seconden een eerste bandbreedte. Met dezelfde berekening als ons schriftelijke bod, met afgeronde regionale factoren.",
+    "units": "Verhuurde eenheden",
+    "rent": "Kale huur per jaar (€)",
+    "rentHint": "Alle eenheden samen, zonder servicekosten.",
+    "region": "Deelstaat",
+    "regions": {
+      "nrw": "Noordrijn-Westfalen",
+      "lower_saxony": "Nedersaksen",
+      "rhineland_palatinate": "Rijnland-Palts"
+    },
+    "condition": "Staat",
+    "conditions": {
+      "good": "Goed, niets nodig",
+      "average": "Binnen 5 jaar wat werk",
+      "poor": "Groot onderhoud nodig"
+    },
+    "result": "Indicatieve bandbreedte",
+    "perUnit": "ongeveer {amount} per eenheid",
+    "empty": "Vul de jaarhuur in om een bandbreedte te zien.",
+    "cta": "Vraag een vast bod aan voor deze cijfers",
+    "note": "Een schatting, geen bod. Uw schriftelijke bod kijkt naar de werkelijke huurcontracten, de straat en het gebouw, en kan hoger of lager uitvallen."
+  },
+  "Purchases": {
+    "eyebrow": "Recente aankopen",
+    "title": "Dit jaar gekocht, met huurders",
+    "intro": "Een selectie van panden die wij in onze drie deelstaten kochten. Elk huurcontract liep ongewijzigd door.",
+    "weeks": "{count} weken tot de notaris",
+    "units": "{count, plural, one {# eenheid} other {# eenheden}}",
+    "note": "Fictieve voorbeelden voor deze ontwerpopdracht.",
+    "mapLabel": "Kaart van recente aankopen in Noordrijn-Westfalen, Nedersaksen en Rijnland-Palts",
+    "items": {
+      "krefeld": {
+        "city": "Krefeld",
+        "type": "Appartementengebouw, bouwjaar 1962"
+      },
+      "essen": {
+        "city": "Essen",
+        "type": "Winkel met woningen erboven"
+      },
+      "hannover": {
+        "city": "Hannover",
+        "type": "Verhuurd appartement"
+      },
+      "bielefeld": {
+        "city": "Bielefeld",
+        "type": "Geërfd tweegezinshuis"
+      },
+      "koblenz": {
+        "city": "Koblenz",
+        "type": "Appartementengebouw, huurachterstand"
+      },
+      "mainz": {
+        "city": "Mainz",
+        "type": "Appartementengebouw, dak aan vervanging toe"
+      }
+    }
   }
 }

@@ -248,3 +248,10 @@
   .hiw-visual:first-child { opacity: 1; transform: none; }
   .hiw-desc { grid-template-rows: 1fr; opacity: 1; }
 }
+
+/* Map: brand font in tooltips, night tiles in dark mode. */
+.purchases-map { font: inherit; background: var(--muted); }
+.purchases-map .leaflet-tooltip { font: 500 14px/1.3 var(--font-hanken), system-ui, sans-serif; color: #121a17; border-radius: 8px; }
+@media (prefers-color-scheme: dark) {
+  .purchases-map .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9); }
+}

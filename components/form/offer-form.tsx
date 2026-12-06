@@ -42,7 +42,8 @@ const typeIcons = {
   commercial: Briefcase1Outlined,
 };
 
-type Prefill = { property_type?: string; postcode?: string };
+type Prefill = { property_type?: string; postcode?: string; units?: string; annual_rent?: string };
+const wholeNumber = (v?: string) => (/^d{1,9}$/.test(v ?? "") ? Number(v) : undefined);
 
 export function OfferForm({ prefill }: { prefill: Prefill }) {
   const t = useTranslations("OfferForm");
@@ -70,8 +71,8 @@ export function OfferForm({ prefill }: { prefill: Prefill }) {
       property_type: validType,
       postcode: /^\d{5}$/.test(prefill.postcode ?? "") ? prefill.postcode : "",
       city: "",
-      units: validType === "apartment" || validType === "house" ? 1 : undefined,
-      annual_rent: "",
+      units: wholeNumber(prefill.units) ?? (validType === "apartment" || validType === "house" ? 1 : undefined),
+      annual_rent: wholeNumber(prefill.annual_rent) ?? "",
       situations: [],
       name: "",
       email: "",

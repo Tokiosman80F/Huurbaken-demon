@@ -12,8 +12,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
 // The hero mini-form sends ?type=…&postcode=…; reading them is request-time, hence the Suspense.
 async function PrefilledForm({ searchParams }: { searchParams: PageProps<"/[locale]/request-an-offer">["searchParams"] }) {
-  const { type, postcode } = await searchParams;
-  return <OfferForm prefill={{ property_type: String(type ?? ""), postcode: String(postcode ?? "") }} />;
+  const { type, postcode, units, annual_rent } = await searchParams;
+  const str = (v: unknown) => (typeof v === "string" ? v : "");
+  return <OfferForm prefill={{ property_type: str(type), postcode: str(postcode), units: str(units), annual_rent: str(annual_rent) }} />;
 }
 
 function Aside() {
