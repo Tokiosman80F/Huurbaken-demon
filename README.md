@@ -4,7 +4,7 @@ A bilingual (Dutch and English) lead-generation site for **Huurbaken**, a fictio
 
 The site has one job: get a property owner to fill in the offer form, so Huurbaken can call them back. Every section leads to that form.
 
-- **Live:** _link added after the production deploy_
+- **Live:** https://hurbakenrent.vercel.app
 - **Languages:** Dutch at `/nl` (default) and English at `/en`, with translated URLs (`/nl/bod-aanvragen` and `/en/request-an-offer`)
 
 ![Huurbaken logo](brand/preview.png)
