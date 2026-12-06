@@ -10,6 +10,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <style type="text/tailwindcss">
+  /* Brand gradient: three greens, top to bottom (tiles, buttons, closing CTA). */
+  .bg-brand-grad { background-image: linear-gradient(180deg, #12886A 0%, #0A6B50 55%, #064534 100%); }
+  a.bg-brand-grad:hover { filter: brightness(1.08); }
   @theme {
     --color-background: #ffffff;
     --color-foreground: #3d4743;
@@ -76,7 +79,7 @@
     <span class="text-border">/</span>
     <span class="px-1.5 font-semibold text-heading" title="English">en</span>
   </div>
-      <a href="request-an-offer.html" class="inline-flex h-11 items-center rounded-control bg-primary px-5 font-medium text-white hover:bg-primary-hover">Get an offer</a>
+      <a href="request-an-offer.html" class="inline-flex h-11 items-center rounded-control bg-brand-grad px-5 font-medium text-white">Get an offer</a>
     </div>
   </div></div>
 </header>
@@ -86,7 +89,7 @@
       <p class="font-heading text-[15px] font-semibold text-primary tabular-nums">404</p>
       <h1 class="mt-4 font-heading text-[56px] font-semibold leading-[1.05] tracking-[-0.02em] text-heading">This page does not exist.</h1>
       <p class="mt-5 text-[20px]">The link may be old or mistyped.</p>
-      <div class="mt-10 flex justify-center gap-3"><a href="index.html" class="inline-flex h-14 items-center justify-center gap-2 rounded-control bg-primary px-7 text-[17px] font-medium text-white hover:bg-primary-hover ">Go to the homepage</a><a href="request-an-offer.html" class="inline-flex h-14 items-center justify-center gap-2 rounded-control border border-border bg-background px-7 text-[17px] font-medium text-heading hover:bg-muted ">Request an offer</a></div>
+      <div class="mt-10 flex justify-center gap-3"><a href="index.html" class="inline-flex h-14 items-center justify-center gap-2 rounded-control bg-brand-grad px-7 text-[17px] font-medium text-white ">Go to the homepage</a><a href="request-an-offer.html" class="inline-flex h-14 items-center justify-center gap-2 rounded-control border border-border bg-background px-7 text-[17px] font-medium text-heading hover:bg-muted ">Request an offer</a></div>
     </div></div></section>
 </main>
 

@@ -33,7 +33,7 @@ const header = (eb, title, body) => `<div class="max-w-[720px]">${eb ? eyebrow(e
 const arrowLink = (href, s) =>
   `<a href="${href}" class="inline-flex items-center gap-2 font-medium text-primary hover:underline underline-offset-4">${s}${icon("ArrowRightOutlined", "size-5")}</a>`;
 const btn = (href, s, cls = "") =>
-  `<a href="${href}" class="inline-flex h-14 items-center justify-center gap-2 rounded-control bg-primary px-7 text-[17px] font-medium text-white hover:bg-primary-hover ${cls}">${s}</a>`;
+  `<a href="${href}" class="inline-flex h-14 items-center justify-center gap-2 rounded-control bg-brand-grad px-7 text-[17px] font-medium text-white ${cls}">${s}</a>`;
 const btnSecondary = (href, s, cls = "") =>
   `<a href="${href}" class="inline-flex h-14 items-center justify-center gap-2 rounded-control border border-border bg-background px-7 text-[17px] font-medium text-heading hover:bg-muted ${cls}">${s}</a>`;
 const avatar = (initials, cls = "size-14 text-[20px]") =>
@@ -64,7 +64,7 @@ const siteHeader = (active) => `
     <div class="ml-auto flex items-center gap-5">
       <a href="${tel(phone)}" class="flex items-center gap-2 font-medium tabular-nums text-heading hover:text-primary">${icon("Telephone1Outlined", "size-5 text-primary")}${phone}</a>
       ${langSwitch()}
-      <a href="request-an-offer.html" class="inline-flex h-11 items-center rounded-control bg-primary px-5 font-medium text-white hover:bg-primary-hover">${m.Header.cta}</a>
+      <a href="request-an-offer.html" class="inline-flex h-11 items-center rounded-control bg-brand-grad px-5 font-medium text-white">${m.Header.cta}</a>
     </div>
   </div>`)}
 </header>`;
@@ -127,6 +127,9 @@ const page = (file, title, body, active = "") => {
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <style type="text/tailwindcss">
+  /* Brand gradient: three greens, top to bottom (tiles, buttons, closing CTA). */
+  .bg-brand-grad { background-image: linear-gradient(180deg, #12886A 0%, #0A6B50 55%, #064534 100%); }
+  a.bg-brand-grad:hover { filter: brightness(1.08); }
   @theme {
     --color-background: #ffffff;
     --color-foreground: #3d4743;
@@ -189,9 +192,9 @@ ${siteFooter}
 };
 
 // ---------- reusable blocks ----------
-const reassurance = () =>
-  `<ul class="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium text-muted-foreground">
-    ${m.OfferStart.reassurance.split(" · ").map((s) => `<li class="flex items-center gap-2">${icon("CheckOutlined", "size-4 text-primary")}${s}</li>`).join("")}
+const reassurance = (dark = false) =>
+  `<ul class="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium ${dark ? "text-white/80" : "text-muted-foreground"}">
+    ${m.OfferStart.reassurance.split(" · ").map((s) => `<li class="flex items-center gap-2">${icon("CheckOutlined", `size-4 ${dark ? "text-white" : "text-primary"}`)}${s}</li>`).join("")}
   </ul>`;
 
 const offerStart = () => `
@@ -205,7 +208,7 @@ const offerStart = () => `
       <span class="text-[13px] font-medium text-muted-foreground">${m.OfferStart.typeLabel}</span>
       <span class="flex h-8 items-center justify-between text-[17px] text-muted-foreground/90">${m.OfferStart.typePlaceholder}${icon("ChevronDownOutlined", "size-4 text-heading")}</span>
     </label>
-    <a href="request-an-offer.html" class="inline-flex items-center rounded-control bg-primary px-6 text-[17px] font-medium text-white hover:bg-primary-hover">${m.OfferStart.submit}</a>
+    <a href="request-an-offer.html" class="inline-flex items-center rounded-control bg-brand-grad px-6 text-[17px] font-medium text-white">${m.OfferStart.submit}</a>
   </form>`;
 
 const contactCard = (cls = "") => `
@@ -224,16 +227,16 @@ const contactCard = (cls = "") => `
 const closingCta = () => `
 <section class="pb-[120px] pt-0">
   ${container(`
-  <div class="grid grid-cols-12 items-center gap-6 rounded-card bg-accent px-16 py-20">
+  <div class="grid grid-cols-12 items-center gap-6 rounded-card bg-brand-grad px-16 py-20 text-white">
     <div class="col-span-7">
-      <h2 class="font-heading text-[44px] font-semibold leading-[1.1] tracking-[-0.02em] text-heading">${m.ClosingCta.title}</h2>
-      <p class="mt-5 text-[20px]">${m.ClosingCta.body}</p>
+      <h2 class="font-heading text-[44px] font-semibold leading-[1.1] tracking-[-0.02em] text-white">${m.ClosingCta.title}</h2>
+      <p class="mt-5 text-[20px] text-white/85">${m.ClosingCta.body}</p>
       <div class="mt-10">${offerStart()}</div>
-      ${reassurance()}
+      ${reassurance(true)}
     </div>
     <div class="col-span-4 col-start-9">
       ${contactCard()}
-      <p class="mt-4 px-2 text-[15px]">${fill(m.ClosingCta.contact, { name: sanne.name, phone: `<a href="${tel(sanne.phone)}" class="font-medium text-heading whitespace-nowrap">${sanne.phone}</a>` })}</p>
+      <p class="mt-4 px-2 text-[15px] text-white/85">${fill(m.ClosingCta.contact, { name: sanne.name, phone: `<a href="${tel(sanne.phone)}" class="font-medium text-white whitespace-nowrap">${sanne.phone}</a>` })}</p>
     </div>
   </div>`)}
 </section>`;
@@ -285,7 +288,7 @@ const situationCards = () => {
   };
   return `<div class="mt-16 grid auto-rows-[260px] grid-cols-4 gap-4">
     ${situations.map(tile).join("")}
-    <a href="request-an-offer.html" class="flex flex-col justify-between rounded-card bg-[linear-gradient(180deg,#12886A_0%,#0A6B50_55%,#064534_100%)] p-6 text-white hover:brightness-110">
+    <a href="request-an-offer.html" class="flex flex-col justify-between rounded-card bg-brand-grad p-6 text-white">
       ${icon("Buildings1Outlined", "size-8")}
       <span><span class="block font-heading text-[22px] font-medium leading-tight">${m.Header.cta}</span>
       <span class="mt-3 inline-flex items-center gap-2 text-[15px] text-white/85">${m.WhatWeBuy.more}${icon("ArrowRightOutlined", "size-4")}</span></span>
@@ -475,7 +478,7 @@ const timeline = `
 const tn = m.Tenants;
 const tenants = section(`
   <div class="grid grid-cols-12 gap-4">
-    <div class="relative col-span-6 row-span-2 flex flex-col overflow-hidden rounded-card bg-[linear-gradient(180deg,#12886A_0%,#0A6B50_55%,#064534_100%)] p-10 text-white">
+    <div class="relative col-span-6 row-span-2 flex flex-col overflow-hidden rounded-card bg-brand-grad p-10 text-white">
       <span aria-hidden="true" class="pointer-events-none absolute -right-4 -bottom-10 font-heading text-[220px] font-semibold leading-none tracking-[-0.04em] text-white/[0.07]">§ 566</span>
       <p class="mb-4 text-sm font-semibold tracking-[0.02em] text-white/75">${tn.eyebrow}</p>
       <h2 class="font-heading text-[44px] font-semibold leading-[1.08] tracking-[-0.02em]">${tn.title}</h2>
@@ -730,7 +733,7 @@ const field = (label, value, { hint = "", placeholder = "", error = "", cls = ""
 const formButtons = (backDisabled, next, extra = "") => `
   <div class="mt-10 flex items-center justify-between border-t border-border pt-8">
     <span class="inline-flex h-14 items-center gap-2 rounded-control px-5 font-medium ${backDisabled ? "text-muted-foreground/50" : "text-heading"}">${icon("ArrowLeftOutlined", "size-5")}${of.buttons.back}</span>
-    <div class="flex items-center gap-4">${extra}<span class="inline-flex h-14 items-center gap-2 rounded-control bg-primary px-7 text-[17px] font-medium text-white">${next}${icon("ArrowRightOutlined", "size-5")}</span></div>
+    <div class="flex items-center gap-4">${extra}<span class="inline-flex h-14 items-center gap-2 rounded-control bg-brand-grad px-7 text-[17px] font-medium text-white">${next}${icon("ArrowRightOutlined", "size-5")}</span></div>
   </div>`;
 const card = (inner) => `<div class="rounded-card border border-border bg-background p-10">${inner}</div>`;
 const typeOrder = ["apartment", "house", "apartment_building", "mixed_use", "commercial"];

@@ -10,6 +10,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <style type="text/tailwindcss">
+  /* Brand gradient: three greens, top to bottom (tiles, buttons, closing CTA). */
+  .bg-brand-grad { background-image: linear-gradient(180deg, #12886A 0%, #0A6B50 55%, #064534 100%); }
+  a.bg-brand-grad:hover { filter: brightness(1.08); }
   @theme {
     --color-background: #ffffff;
     --color-foreground: #3d4743;
@@ -76,7 +79,7 @@
     <span class="text-border">/</span>
     <span class="px-1.5 font-semibold text-heading" title="English">en</span>
   </div>
-      <a href="request-an-offer.html" class="inline-flex h-11 items-center rounded-control bg-primary px-5 font-medium text-white hover:bg-primary-hover">Get an offer</a>
+      <a href="request-an-offer.html" class="inline-flex h-11 items-center rounded-control bg-brand-grad px-5 font-medium text-white">Get an offer</a>
     </div>
   </div></div>
 </header>
