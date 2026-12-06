@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { locale as rootLocale } from "next/root-params";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { CursorRing } from "@/components/layout/cursor-ring";
 import { themeScript } from "@/components/layout/theme-toggle";
 import { MotionProvider } from "@/components/ui/motion";
 import { OrganizationJsonLd } from "@/components/seo/json-ld";
@@ -35,6 +36,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
       <body>
         <NextIntlClientProvider>
           <OrganizationJsonLd />
+          <CursorRing />
           <MotionProvider>
             <SiteHeader />
             {children}
