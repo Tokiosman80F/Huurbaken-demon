@@ -11,8 +11,13 @@ const iconSrc = readFileSync(new URL("node_modules/@lineiconshq/free-icons/dist/
 // ---------- helpers ----------
 let seed = 7;
 const rand = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-const starField = (n, size) =>
-  Array.from({ length: n }, () => `${Math.round(rand() * 1600)}px ${Math.round(rand() * 900)}px 0 ${size === 1 ? 0 : 0}px rgb(237 243 240 / ${(0.35 + rand() * 0.55).toFixed(2)})`).join(", ");
+// Each star is a core dot; with glow > 0 it gets a soft halo (second shadow, same spot, blurred).
+const starField = (n, glow = 0) =>
+  Array.from({ length: n }, () => {
+    const x = Math.round(rand() * 1600), y = Math.round(rand() * 900), a = (0.45 + rand() * 0.55).toFixed(2);
+    const core = `${x}px ${y}px 0 0 rgb(237 243 240 / ${a})`;
+    return glow ? `${core}, ${x}px ${y}px ${glow * 4}px ${glow}px rgb(170 240 210 / 0.75)` : core;
+  }).join(", ");
 const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? `{${k}}`);
 const tel = (p) => `tel:${p.replace(/\s/g, "")}`;
 const img = (name) => `../public/images/${name}.webp`;
@@ -156,17 +161,18 @@ const page = (file, title, body, active = "") => {
     .hero-lines { background-image: repeating-linear-gradient(90deg, rgb(237 243 240 / 0.05) 0 1px, transparent 1px 9px) !important; }
   }
   /* Stars: only at night. Two layers, the bigger one twinkles. */
-  .stars, .stars::after { position: absolute; top: 0; left: 0; width: 1px; height: 1px; border-radius: 50%; background: transparent; display: none; }
+  .stars, .stars::before, .stars::after { position: absolute; top: 0; left: 0; width: 1px; height: 1px; border-radius: 50%; background: transparent; display: none; }
   .stars { box-shadow: ${starField(160, 1)}; }
-  .stars::after { content: ""; width: 2px; height: 2px; box-shadow: ${starField(36, 2)}; animation: twinkle 4s ease-in-out infinite alternate; }
+  .stars::after { content: ""; width: 2px; height: 2px; box-shadow: ${starField(40, 2)}; animation: twinkle 4s ease-in-out infinite alternate; }
+  .stars::before { content: ""; width: 4px; height: 4px; box-shadow: ${starField(14, 4)}; animation: twinkle 6s ease-in-out -2s infinite alternate; }
   @keyframes twinkle { from { opacity: 0.35; } to { opacity: 1; } }
   .sky { background: var(--color-muted); }
   @media (prefers-color-scheme: dark) {
-    .stars, .stars::after { display: block; }
+    .stars, .stars::before, .stars::after { display: block; }
     .hero-night { background: linear-gradient(180deg, #08130f 0%, #0e1512 70%); }
     .sky { background: linear-gradient(180deg, #08130f 0%, #0d2219 55%, #163a2c 100%); }
   }
-  @media (prefers-reduced-motion: reduce) { .stars::after { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .stars::before, .stars::after { animation: none; } }
   /* Hero background: fine vertical lines that fade out downwards, drifting slower than the page (parallax). */
   .hero-lines {
     background-image: repeating-linear-gradient(90deg, rgb(18 26 23 / 0.07) 0 1px, transparent 1px 9px);
