@@ -14,6 +14,9 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
   const hero = await getTranslations({ locale, namespace: "Hero" });
   const start = await getTranslations({ locale, namespace: "OfferStart" });
 
+  // The headline carries a <hl> highlight tag for the page; the image wants plain text.
+  const title = (hero.raw("title") as string).replaceAll("<hl>", "").replaceAll("</hl>", "");
+
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 72, background: "#FFFFFF", color: "#121A17" }}>
@@ -27,7 +30,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
           </svg>
           <span style={{ fontSize: 40, fontWeight: 700, color: "#0A6B50", letterSpacing: -1 }}>huurbaken</span>
         </div>
-        <div style={{ display: "flex", fontSize: 76, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2, maxWidth: 1000 }}>{hero("title")}</div>
+        <div style={{ display: "flex", fontSize: 76, fontWeight: 700, lineHeight: 1.05, letterSpacing: -2, maxWidth: 1000 }}>{title}</div>
         <div style={{ display: "flex", gap: 14 }}>
           {start("reassurance")
             .split(" · ")

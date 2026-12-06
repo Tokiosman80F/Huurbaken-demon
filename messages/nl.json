@@ -80,9 +80,10 @@
     "commercial": "Bedrijfspand"
   },
   "Hero": {
-    "title": "Wij kopen uw verhuurde vastgoed. Met huurders en al.",
+    "title": "Wij kopen uw verhuurde vastgoed. <hl>Met huurders en al.</hl>",
     "lead": "Huurbaken koopt verhuurde appartementen en panden in Duitsland rechtstreeks van de eigenaar. Geen bezichtigingen, geen makelaar, niemand hoeft te vertrekken. Binnen twee werkdagen een vast bod.",
-    "imageAlt": "Drie verhuurde gebouwen in doorsnede, met in elke woning de huurders thuis"
+    "imageAlt": "Drie verhuurde gebouwen in doorsnede, met in elke woning de huurders thuis",
+    "eyebrow": "Voor eigenaren van verhuurde woningen en panden in Duitsland"
   },
   "Proof": {
     "title": "Eigenaren die verkochten met de huurders erin",

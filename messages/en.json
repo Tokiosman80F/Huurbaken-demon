@@ -80,9 +80,10 @@
     "commercial": "Commercial building"
   },
   "Hero": {
-    "title": "We buy your rented property. Tenants included.",
+    "title": "We buy your rented property. <hl>Tenants included.</hl>",
     "lead": "Huurbaken buys rented apartments and buildings in Germany directly from their owners. No viewings, no estate agent, no notice for anyone. A fixed offer within two working days.",
-    "imageAlt": "Three rented buildings shown open, with the tenants at home in every flat"
+    "imageAlt": "Three rented buildings shown open, with the tenants at home in every flat",
+    "eyebrow": "For owners of rented homes and buildings in Germany"
   },
   "Proof": {
     "title": "Owners who sold with their tenants in place",
