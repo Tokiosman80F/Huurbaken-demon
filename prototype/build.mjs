@@ -2,6 +2,7 @@
 // Copy comes from messages/en.json so the prototype never drifts from the real site.
 // usage: node prototype/build.mjs   -> writes prototype/*.html (open index.html in a browser)
 import { readFileSync, writeFileSync } from "node:fs";
+import { sceneLabels, scenes, sceneSvg } from "./hero-scenes.mjs";
 
 const root = new URL("../", import.meta.url);
 const m = JSON.parse(readFileSync(new URL("messages/en.json", root), "utf8"));
@@ -144,6 +145,19 @@ const page = (file, title, body, active = "") => {
     --radius-card: 20px;
   }
   body { background: var(--color-background); color: var(--color-foreground); font-family: var(--font-sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .hero-scene { opacity: 0; transform-origin: 50% 95%; animation: hb-scene 18s infinite; }
+  .hero-scene:nth-child(2), .hero-label:nth-child(2), .hero-label:nth-child(2) .hero-progress { animation-delay: 6s; }
+  .hero-scene:nth-child(3), .hero-label:nth-child(3), .hero-label:nth-child(3) .hero-progress { animation-delay: 12s; }
+  @keyframes hb-scene { 0% { opacity: 0; transform: scale(1); } 3% { opacity: 1; } 33.3% { opacity: 1; } 36.3% { opacity: 0; transform: scale(1.025); } 100% { opacity: 0; } }
+  .hero-label { color: var(--color-muted-foreground); animation: hb-label 18s infinite; }
+  @keyframes hb-label { 0%, 33.2% { color: var(--color-heading); } 33.3%, 100% { color: var(--color-muted-foreground); } }
+  .hero-progress { transform: scaleX(0); transform-origin: left; animation: hb-progress 18s linear infinite; }
+  @keyframes hb-progress { 0% { transform: scaleX(0); } 33.3% { transform: scaleX(1); } 33.31%, 100% { transform: scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-scene, .hero-label, .hero-progress { animation: none; }
+    .hero-scene:first-child { opacity: 1; }
+    .hero-label:first-child { color: var(--color-heading); }
+  }
 </style>
 </head>
 <body>
@@ -166,7 +180,7 @@ const reassurance = () =>
   </ul>`;
 
 const offerStart = () => `
-  <form action="request-an-offer.html" class="flex max-w-[620px] items-stretch rounded-[16px] border border-border bg-background p-2">
+  <form action="request-an-offer.html" class="flex w-full max-w-[620px] items-stretch rounded-[16px] border border-border bg-background p-2">
     <label class="flex flex-1 flex-col justify-center px-4">
       <span class="text-[13px] font-medium text-muted-foreground">${m.OfferStart.postcodeLabel}</span>
       <input placeholder="${m.OfferStart.postcodePlaceholder}" inputmode="numeric" class="h-8 bg-transparent text-[17px] text-heading outline-none placeholder:text-muted-foreground/70">
@@ -263,20 +277,29 @@ const pageHero = (title, lead, extra = "") => `
 </section>`;
 
 // ---------- homepage ----------
+const reassuranceChips = () =>
+  `<ul class="mt-4 flex flex-wrap justify-center gap-2">
+    ${m.OfferStart.reassurance.split(" · ").map((t) => `<li class="flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-medium text-heading">${icon("CheckOutlined", "size-4 text-primary")}${t}</li>`).join("")}
+  </ul>`;
+
+// Centred hero; below it three cutaway scenes crossfade like a short looping video.
 const hero = `
-<section class="pt-16 pb-[120px]">
+<section class="pt-12 pb-[96px]">
   ${container(`
-  <div class="grid grid-cols-12 items-center gap-6">
-    <div class="col-span-6 pr-6">
-      <h1 class="font-heading text-[64px] font-semibold leading-[1.05] tracking-[-0.02em] text-heading">${m.Hero.title}</h1>
-      <p class="mt-6 max-w-[560px] text-[20px] leading-[1.55]">${m.Hero.lead}</p>
-      <div class="mt-10">${offerStart()}</div>
-      ${reassurance()}
+  <div class="mx-auto max-w-[880px] text-center">
+    <h1 class="font-heading text-[64px] font-semibold leading-[1.05] tracking-[-0.02em] text-heading">${m.Hero.title}</h1>
+    <p class="mx-auto mt-5 max-w-[640px] text-[20px] leading-[1.55]">${m.Hero.lead}</p>
+    <div class="mt-8 flex justify-center">${offerStart()}</div>
+    ${reassuranceChips()}
+  </div>
+  <figure class="mt-4">
+    <div class="relative aspect-[1200/480] w-full" role="img" aria-label="${m.Hero.imageAlt}">
+      ${scenes.map((sc) => sceneSvg(sc, `class="hero-scene absolute inset-0 h-full w-full" aria-hidden="true" focusable="false"`)).join("")}
     </div>
-    <div class="col-span-6">
-      <img src="${img("hero-building")}" alt="${m.Hero.imageAlt}" class="h-[620px] w-full rounded-card object-cover">
-    </div>
-  </div>`)}
+    <figcaption class="mt-4 flex justify-center gap-10">
+      ${sceneLabels.map((k) => `<span class="hero-label flex flex-col items-center gap-3 text-sm font-medium"><span class="relative block h-[3px] w-24 overflow-hidden rounded-full bg-border"><span class="hero-progress absolute inset-0 rounded-full bg-primary"></span></span>${m.PropertyTypes[k]}</span>`).join("")}
+    </figcaption>
+  </figure>`)}
 </section>`;
 
 const proof = section(
