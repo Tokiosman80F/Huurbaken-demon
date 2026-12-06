@@ -2,7 +2,7 @@
 // Copy comes from messages/en.json so the prototype never drifts from the real site.
 // usage: node prototype/build.mjs   -> writes prototype/*.html (open index.html in a browser)
 import { readFileSync, writeFileSync } from "node:fs";
-import { sceneLabels, scenes, sceneSvg } from "./hero-scenes.mjs";
+import { sceneLabels, scenes, sceneSvg } from "../lib/hero-scenes.mjs";
 
 const root = new URL("../", import.meta.url);
 const m = JSON.parse(readFileSync(new URL("messages/en.json", root), "utf8"));
