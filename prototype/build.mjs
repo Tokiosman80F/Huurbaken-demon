@@ -150,6 +150,8 @@ const page = (file, title, body, active = "") => {
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <style type="text/tailwindcss">
+  .glass { box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.55), inset 0 -1px 0 rgb(255 255 255 / 0.12); }
+  @media (prefers-color-scheme: dark) { .glass { border-color: rgb(255 255 255 / 0.14); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16); } }
   /* Dark mode follows the system setting: same tokens, night values (CLAUDE.md). */
   @media (prefers-color-scheme: dark) {
     :root {
@@ -429,7 +431,9 @@ const proof = `
 // open one at a time with a progress line, like an autoplaying walkthrough (CSS only).
 const sv = m.Steps.visual;
 const stepIcons = ["FilePencilOutlined", "EuroOutlined", "Home2Outlined", "StampOutlined"];
-const glass = "rounded-[16px] border border-white/70 bg-white/90 backdrop-blur-md";
+// Apple-style glass: low-opacity tint of the page colour (so text works in light and dark),
+// heavy blur + saturation, a thin bright edge and a soft top highlight.
+const glass = "glass rounded-[18px] border border-white/45 bg-background/45 backdrop-blur-2xl backdrop-saturate-[1.8]";
 const checkRow = (t) => `<li class="flex items-center gap-3"><span class="flex size-[18px] items-center justify-center rounded-[5px] bg-primary text-white">${icon("CheckOutlined", "size-3")}</span>${t}</li>`;
 const stepVisuals = [
   `<div class="${glass} flex items-center gap-3 px-5 py-4 text-heading">${icon("MapMarker1Outlined", "size-5 text-primary")}${sv.s1.place}</div>
