@@ -269,19 +269,29 @@ const situations = [
   ["arrears", "buy-arrears"],
   ["renovation", "buy-renovation"],
 ];
-const situationCards = () => `
-  <div class="mt-16 grid grid-cols-3 gap-x-6 gap-y-14">
-    ${situations
-      .map(([k, file]) => {
-        const c = m.WhatWeBuy.cards[k];
-        return `<article>
-          <img src="${img(file)}" alt="" class="aspect-[4/3] w-full rounded-card object-cover">
-          <h3 class="mt-6 font-heading text-[22px] font-medium text-heading">${c.title}</h3>
-          <p class="mt-2">${c.body}</p>
-        </article>`;
-      })
-      .join("")}
+const situationCards = () => {
+  const span = { apartment: "col-span-2 row-span-2", building: "col-span-2", mixedUse: "", inherited: "", arrears: "", renovation: "col-span-2" };
+  const tile = ([k, file]) => {
+    const c = m.WhatWeBuy.cards[k];
+    const big = k === "apartment";
+    return `<article class="group relative overflow-hidden rounded-card ${span[k]}">
+      <img src="${img(file)}" alt="" class="absolute inset-0 size-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-[rgb(18_26_23/0.82)] via-[rgb(18_26_23/0.25)] to-transparent"></div>
+      <div class="absolute inset-x-0 bottom-0 p-6 ${big ? "p-8" : ""} text-white">
+        <h3 class="font-heading ${big ? "text-[30px]" : "text-[22px]"} font-medium leading-tight">${c.title}</h3>
+        <p class="mt-2 ${big ? "max-w-[420px] text-[17px]" : "text-[15px]"} leading-snug text-white/85">${c.body}</p>
+      </div>
+    </article>`;
+  };
+  return `<div class="mt-16 grid auto-rows-[260px] grid-cols-4 gap-4">
+    ${situations.map(tile).join("")}
+    <a href="request-an-offer.html" class="flex flex-col justify-between rounded-card bg-primary p-6 text-white hover:bg-[#08563F]">
+      ${icon("Buildings1Outlined", "size-8")}
+      <span><span class="block font-heading text-[22px] font-medium leading-tight">${m.Header.cta}</span>
+      <span class="mt-3 inline-flex items-center gap-2 text-[15px] text-white/85">${m.WhatWeBuy.more}${icon("ArrowRightOutlined", "size-4")}</span></span>
+    </a>
   </div>`;
+};
 
 const pageHero = (title, lead, extra = "") => `
 <section class="pt-24 pb-20">
@@ -464,28 +474,27 @@ const timeline = `
 
 const tn = m.Tenants;
 const tenants = section(`
-  <div class="grid grid-cols-12 gap-6">
-    <div class="col-span-5">
-      ${eyebrow(tn.eyebrow)}
-      ${h2(tn.title)}
-      <p class="mt-6 text-[20px] leading-[1.55]">${tn.lead.replace("Kauf bricht nicht Miete", '<span class="font-medium text-heading">Kauf bricht nicht Miete</span>')}</p>
-      ${note(tn.dutchNote, "mt-6")}
+  <div class="grid grid-cols-12 gap-4">
+    <div class="relative col-span-6 row-span-2 flex flex-col overflow-hidden rounded-card bg-primary p-10 text-white">
+      <span aria-hidden="true" class="pointer-events-none absolute -right-4 -bottom-10 font-heading text-[220px] font-semibold leading-none tracking-[-0.04em] text-white/[0.07]">§ 566</span>
+      <p class="mb-4 text-sm font-semibold tracking-[0.02em] text-white/75">${tn.eyebrow}</p>
+      <h2 class="font-heading text-[44px] font-semibold leading-[1.08] tracking-[-0.02em]">${tn.title}</h2>
+      <p class="mt-6 max-w-[480px] text-[19px] leading-[1.55] text-white/85">${tn.lead.replace("Kauf bricht nicht Miete", '<span class="font-medium text-white">Kauf bricht nicht Miete</span>')}</p>
+      <p class="mt-auto pt-10 text-sm font-medium text-white/70">${tn.dutchNote}</p>
     </div>
-    <div class="col-span-6 col-start-7 grid grid-cols-2 gap-x-10 gap-y-12 pt-2">
-      ${Object.values(tn.points)
-        .map(
-          (p) => `<div>
-          <span class="flex size-12 items-center justify-center rounded-control bg-accent text-primary">${icon("CheckCircle1Outlined")}</span>
-          <h3 class="mt-5 font-heading text-[20px] font-medium text-heading">${p.title}</h3>
-          <p class="mt-2">${p.body}</p>
-        </div>`,
-        )
-        .join("")}
+    ${Object.values(tn.points)
+      .map(
+        (p, i) => `<div class="col-span-3 rounded-card ${i === 0 || i === 3 ? "bg-accent" : "bg-muted"} p-7">
+        <span class="flex size-11 items-center justify-center rounded-control bg-background text-primary">${icon(["FilePencilOutlined", "Wallet1Outlined", "Envelope1Outlined", "Home2Outlined"][i])}</span>
+        <h3 class="mt-8 font-heading text-[20px] font-medium leading-snug text-heading">${p.title}</h3>
+        <p class="mt-2 text-[15px] leading-[1.55]">${p.body}</p>
+      </div>`,
+      )
+      .join("")}
+    <div class="col-span-12 flex items-start gap-5 rounded-card border border-border p-7">
+      ${icon("Shield2CheckOutlined", "size-7 shrink-0 text-primary")}
+      <p class="max-w-[900px] text-heading">${tn.exception}</p>
     </div>
-  </div>
-  <div class="mt-16 flex gap-5 rounded-card bg-accent p-8">
-    ${icon("Shield2CheckOutlined", "size-7 text-primary")}
-    <p class="max-w-[900px] text-heading">${tn.exception}</p>
   </div>`);
 
 const whatWeBuy = section(
@@ -513,27 +522,27 @@ const exampleRows = Object.entries(calc.example.rows)
   .join("");
 const calculation = section(`
   ${header(calc.eyebrow, calc.title, calc.intro)}
-  <div class="mt-16 grid grid-cols-12 gap-6">
-    <div class="col-span-5 grid grid-cols-2 content-start gap-x-10 gap-y-12">
+  <div class="mt-16 grid grid-cols-12 gap-4">
+    <div class="col-span-6 grid grid-cols-2 gap-4">
       ${Object.entries(calc.factors)
         .map(
-          ([k, fct]) => `<div>
-          <span class="text-primary">${icon(factorIcons[k], "size-8")}</span>
-          <h3 class="mt-4 font-heading text-[22px] font-medium text-heading">${fct.title}</h3>
-          <p class="mt-2">${fct.body}</p>
+          ([k, fct]) => `<div class="rounded-card border border-border p-7">
+          <span class="flex size-11 items-center justify-center rounded-control bg-accent text-primary">${icon(factorIcons[k], "size-6")}</span>
+          <h3 class="mt-6 font-heading text-[22px] font-medium text-heading">${fct.title}</h3>
+          <p class="mt-2 text-[15px] leading-[1.55]">${fct.body}</p>
         </div>`,
         )
         .join("")}
     </div>
-    <div class="col-span-6 col-start-7 rounded-card bg-muted p-10">
+    <div class="col-span-6 rounded-card bg-muted p-10">
       <p class="text-sm font-semibold text-primary">${calc.example.title}</p>
       <h3 class="mt-2 font-heading text-[22px] font-medium text-heading">${calc.example.subtitle}</h3>
       <dl class="mt-6">${exampleRows}</dl>
       <p class="mt-8 text-[15px]">${calc.example.costs}</p>
       ${note(calc.example.note, "mt-3")}
     </div>
-  </div>
-  <blockquote class="mt-20 max-w-[880px] border-l-4 border-primary pl-8 font-heading text-[28px] font-medium leading-[1.35] tracking-[-0.01em] text-heading">${calc.promise}</blockquote>`);
+    <blockquote class="col-span-12 rounded-card bg-accent px-10 py-9 font-heading text-[26px] font-medium leading-[1.35] tracking-[-0.01em] text-heading">${calc.promise}</blockquote>
+  </div>`);
 
 const squareBtn = (href, label, name) =>
   `<a href="${href}" aria-label="${label}" title="${label}" class="flex size-12 items-center justify-center rounded-control bg-border/70 text-heading hover:bg-border">${icon(name, "size-5")}</a>`;
