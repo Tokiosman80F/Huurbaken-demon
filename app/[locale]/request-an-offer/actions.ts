@@ -47,11 +47,15 @@ export async function submitOffer(
   }
 
   // The lead is safe in the database; a failed alert email must not fail the request.
-  if (RESEND_API_KEY && LEAD_ALERT_TO) {
+  // Resend returns { error } instead of throwing, so both paths are logged. Quotes pasted into a
+  // dashboard env value ("Name <a@b>") are stripped.
+  if (!RESEND_API_KEY || !LEAD_ALERT_TO) {
+    console.warn("[lead] alert email skipped: RESEND_API_KEY or LEAD_ALERT_TO missing");
+  } else {
     try {
-      await new Resend(RESEND_API_KEY).emails.send({
-        from: LEAD_ALERT_FROM || "Huurbaken leads <onboarding@resend.dev>",
-        to: LEAD_ALERT_TO,
+      const { error } = await new Resend(RESEND_API_KEY.trim()).emails.send({
+        from: LEAD_ALERT_FROM?.trim().replace(/^"|"$/g, "") || "Huurbaken leads <onboarding@resend.dev>",
+        to: LEAD_ALERT_TO.trim(),
         replyTo: lead.email,
         subject: `New lead: ${lead.property_type}, ${lead.postcode} ${lead.city} (${lead.units} units)`,
         text: Object.entries(lead)
