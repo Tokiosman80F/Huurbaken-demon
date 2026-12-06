@@ -225,14 +225,14 @@ const closingCta = () => `
 
 // Each question is its own card; the open one shows the answer inside.
 const accordion = (keys, openFirst = true) =>
-  `<div class="grid gap-3">${keys
+  `<div class="grid gap-2.5">${keys
     .map((k, i) => {
       const it = m.Faq.items[k];
       const open = openFirst && i === 0;
-      return `<div class="rounded-card border ${open ? "border-primary/40" : "border-border"} bg-background px-7">
-        <div class="flex items-center justify-between gap-8 py-6">
-          <h3 class="font-heading text-[19px] font-medium leading-snug text-heading">${it.q}</h3>
-          ${icon(open ? "MinusOutlined" : "PlusOutlined", "size-5 text-primary")}
+      return `<div class="rounded-[18px] border border-b-2 ${open ? "border-primary/40" : "border-border"} bg-background px-7">
+        <div class="flex min-h-[84px] items-center justify-between gap-8 py-5">
+          <h3 class="text-[20px] font-medium leading-snug text-heading">${it.q}</h3>
+          ${icon(open ? "MinusOutlined" : "PlusOutlined", "size-6 text-primary")}
         </div>
         ${open ? `<p class="-mt-1 max-w-[640px] pb-7">${it.a}</p>` : ""}
       </div>`;
@@ -241,9 +241,9 @@ const accordion = (keys, openFirst = true) =>
 
 // Last card in the list: your own question, by email.
 const askCard = () =>
-  `<a href="mailto:${m.Footer.contact.email}?subject=${encodeURIComponent(m.Faq.ask.emailSubject)}" class="mt-3 flex items-center justify-between gap-8 rounded-card border border-border bg-background px-7 py-6 hover:border-primary/40">
-    <span class="font-heading text-[19px] font-medium text-muted-foreground">${m.Faq.ask.title}</span>
-    ${icon("ArrowRightOutlined", "size-5 text-primary")}
+  `<a href="mailto:${m.Footer.contact.email}?subject=${encodeURIComponent(m.Faq.ask.emailSubject)}" class="mt-2.5 flex min-h-[84px] items-center justify-between gap-8 rounded-[18px] border border-b-2 border-border bg-background px-7 py-5 hover:border-primary/40">
+    <span class="text-[20px] font-medium text-muted-foreground">${m.Faq.ask.title}</span>
+    ${icon("ArrowRightOutlined", "size-6 text-primary")}
   </a>`;
 
 const situations = [
@@ -460,18 +460,22 @@ const calculation = section(`
   </div>
   <blockquote class="mt-20 max-w-[880px] border-l-4 border-primary pl-8 font-heading text-[28px] font-medium leading-[1.35] tracking-[-0.01em] text-heading">${calc.promise}</blockquote>`);
 
+const squareBtn = (href, label, name) =>
+  `<a href="${href}" aria-label="${label}" title="${label}" class="flex size-12 items-center justify-center rounded-control bg-border/70 text-heading hover:bg-border">${icon(name, "size-5")}</a>`;
+
 const faqHome = section(
   `
-  <div class="grid grid-cols-12 gap-6">
-    <div class="col-span-4">
-      ${h2(m.Faq.title)}
-      <p class="mt-5 max-w-[380px] text-[18px] text-muted-foreground">${m.FaqPage.lead}</p>
-      <div class="mt-8 flex flex-wrap gap-3">
-        <a href="faq.html" class="inline-flex h-12 items-center rounded-control bg-border/70 px-5 font-medium text-heading hover:bg-border">${m.Faq.more}</a>
-        <a href="${tel(phone)}" class="inline-flex h-12 items-center gap-2 rounded-control bg-border/70 px-5 font-medium text-heading hover:bg-border">${icon("Telephone1Outlined", "size-5 text-primary")}${m.Header.callUs}</a>
+  <div class="mx-auto grid max-w-[1160px] grid-cols-12 gap-6">
+    <div class="col-span-5 pr-10">
+      <h2 class="font-heading text-[52px] font-semibold leading-[1.05] tracking-[-0.025em] text-heading">${m.Faq.title}</h2>
+      <p class="mt-5 max-w-[420px] text-[16px] leading-[1.5] text-muted-foreground">${m.FaqPage.lead}</p>
+      <div class="mt-8 flex items-center gap-3">
+        <a href="faq.html" class="inline-flex h-12 items-center rounded-control bg-border/70 px-6 font-medium text-heading hover:bg-border">${m.Faq.more}</a>
+        ${squareBtn(tel(phone), `${m.Header.callUs}: ${phone}`, "Telephone1Outlined")}
+        ${squareBtn(`mailto:${m.Footer.contact.email}`, m.Footer.contact.email, "Envelope1Outlined")}
       </div>
     </div>
-    <div class="col-span-7 col-start-6">
+    <div class="col-span-7">
       ${accordion(["tenantBuys", "tax", "cost", "sellPart", "changeMind"], false)}
       ${askCard()}
     </div>
