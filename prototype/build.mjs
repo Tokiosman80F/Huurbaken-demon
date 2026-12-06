@@ -130,6 +130,16 @@ const page = (file, title, body, active = "") => {
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 <style type="text/tailwindcss">
+  /* Hero background: fine vertical lines that fade out downwards, drifting slower than the page (parallax). */
+  .hero-lines {
+    background-image: repeating-linear-gradient(90deg, rgb(18 26 23 / 0.07) 0 1px, transparent 1px 9px);
+    mask-image: linear-gradient(180deg, #000 0%, rgb(0 0 0 / 0.6) 45%, transparent 85%);
+    animation: hero-parallax linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 1000px;
+  }
+  @keyframes hero-parallax { to { transform: translateY(380px); } }
+  @media (prefers-reduced-motion: reduce) { .hero-lines { animation: none; } }
   /* Brand gradient: three greens, top to bottom (tiles, buttons, closing CTA). */
   .bg-brand-grad { background-image: linear-gradient(180deg, #12886A 0%, #0A6B50 55%, #064534 100%); }
   a.bg-brand-grad:hover { filter: brightness(1.08); }
@@ -316,7 +326,8 @@ const reassuranceChips = () =>
 
 // Centred hero; below it three cutaway scenes crossfade like a short looping video.
 const hero = `
-<section class="pt-12 pb-[96px]">
+<section class="relative isolate overflow-hidden pt-12 pb-[96px]">
+  <div aria-hidden="true" class="hero-lines pointer-events-none absolute inset-x-0 -top-[120px] -z-10 h-[1100px]"></div>
   ${container(`
   <div class="mx-auto max-w-[880px] text-center">
     <h1 class="font-heading text-[64px] font-semibold leading-[1.05] tracking-[-0.02em] text-heading">${m.Hero.title}</h1>
