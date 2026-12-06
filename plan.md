@@ -51,7 +51,7 @@ Mobile first. Shared parts, then the homepage top to bottom, then the form, then
 | P2-04 | Hero + offer start | Two-sentence headline, one input row (postcode + type + "Get my offer"), reassurance chips, centred; three cutaway SVG scenes crossfading below (from `prototype/hero-scenes.mjs`), static under reduced motion; submits type + postcode to the full form as query params | [ ] |
 | P2-05 | Owner stories | Title + arrows; slider of 4 story cards (first a muted looping video `public/videos/owner-notary.mp4`, then photos), quote + name + city; video paused under reduced motion; fictional note | [ ] |
 | P2-06 | How it works | Photo card with per-step glass cards (`Steps.visual`), 4 steps auto-advancing every 5 s with progress line, link to the full process; static and fully open under reduced motion | [ ] |
-| P2-07 | Timeline comparison | Huurbaken (amber) vs agent (mist) bars on one week scale, grow on view, "estimate" note | [ ] |
+| P2-07 | Time to sale | Two columns of duration-sized phase blocks (12 px per week, striped range), paid cards, amber total pill, photo card, estimate note; blocks grow in on view, static under reduced motion | [ ] |
 | P2-08 | Your tenants stay | § 566 BGB lead, 4 points, § 577 exception, Dutch "koop breekt geen huur" note | [ ] |
 | P2-09 | What we buy | 6 situation cards with photo; 3 per row desktop, swipe row on mobile | [ ] |
 | P2-10 | How we arrive at our price | 4 factors, worked example table with tabular figures, the price promise, costs line | [ ] |

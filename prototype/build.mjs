@@ -404,46 +404,59 @@ const steps = `
   </div>`)}
 </section>`;
 
-// Week scale 0..40. Solid = shortest estimate, lighter tail = longest.
+// Time to sale: two columns where each phase is a block sized by its duration (12 px per week).
+// Solid = shortest estimate, striped tail = how much longer it can take. Estimate, labelled as such.
 const tl = m.Timeline;
-const bar = (minW, maxW, solid, tail) => `
-  <div class="relative h-11 rounded-full bg-muted">
-    <div class="absolute inset-y-0 left-0 rounded-full ${tail}" style="width:${(maxW / 40) * 100}%"></div>
-    <div class="absolute inset-y-0 left-0 rounded-full ${solid}" style="width:${(minW / 40) * 100}%"></div>
-  </div>`;
-const phaseList = (phases, dot) => `
-  <ul class="mt-5 grid grid-cols-4 gap-6 text-[15px]">
-    ${Object.values(phases)
-      .map((p) => {
-        const [a, b] = p.split(": ");
-        return `<li class="flex gap-3"><span class="mt-2 size-2 shrink-0 rounded-full ${dot}"></span><span><span class="font-medium text-heading">${a}</span><br>${b}</span></li>`;
-      })
-      .join("")}
-  </ul>`;
-const timelineRow = (side, minW, maxW, solid, tail, dot) => `
-  <div>
-    <div class="mb-4 flex items-baseline justify-between">
-      <p class="font-heading text-[22px] font-medium text-heading">${side.label}</p>
-      <p class="font-medium text-heading">${side.total}</p>
+const PX = 12;
+const weeks = {
+  huurbaken: { estimate: [0.4, 0.4], visit: [1, 2], draft: [2, 2], payment: [3, 6] },
+  agent: { prepare: [2, 4], market: [9, 26], finance: [3, 6], payment: [4, 8] },
+};
+const stripes = (c) => `bg-[repeating-linear-gradient(135deg,transparent_0_7px,${c}_7px_8px)]`;
+const phaseBlock = (text, [min, max], ours) => {
+  const [label, dur] = text.split(": ");
+  return `<div class="overflow-hidden rounded-[12px] ${ours ? "bg-accent" : "bg-border/70"}">
+    <div class="flex items-start justify-between gap-3 px-4 py-3.5" style="min-height:${Math.max(60, min * PX)}px">
+      <span class="text-[15px] font-medium leading-snug ${ours ? "text-primary" : "text-foreground"}">${label}</span>
+      <span class="shrink-0 pt-0.5 text-[13px] ${ours ? "text-primary" : "text-muted-foreground"}">${dur}</span>
     </div>
-    ${bar(minW, maxW, solid, tail)}
-    ${phaseList(side.phases, dot)}
+    ${max > min ? `<div class="${stripes(ours ? "rgb(10_107_80/0.14)" : "rgb(100_108_104/0.18)")}" style="height:${(max - min) * PX}px"></div>` : ""}
   </div>`;
-const timeline = section(
-  `
-  ${header(tl.eyebrow, tl.title, tl.intro)}
-  <div class="mt-16 rounded-card border border-border bg-background p-12">
-    <div class="ml-0 flex justify-between pb-3 text-sm font-medium text-muted-foreground tabular-nums">
-      ${[0, 8, 16, 24, 32, 40].map((w) => `<span>${w === 0 ? "0" : fill(tl.weeks.replace(/\{count, plural.*\}\}$/, "{count} weeks"), { count: w })}</span>`).join("")}
+};
+const paidCard = (total) => `<div class="rounded-[12px] border border-b-2 border-border bg-background px-4 py-3.5">
+    <p class="font-medium text-heading">${tl.paid}</p><p class="text-[13px] text-muted-foreground">${total}</p></div>`;
+const column = (side, key, header) => {
+  const ours = key === "huurbaken";
+  return `<div class="border-l border-border px-3 ${ours ? "" : "border-r"}">
+    <div class="flex h-14 items-center px-1">${header}</div>
+    <div class="grid gap-2">
+      ${Object.entries(side.phases).map(([k, t]) => phaseBlock(t, weeks[key][k], ours)).join("")}
+      ${paidCard(side.total)}
     </div>
-    <div class="grid gap-14">
-      ${timelineRow(tl.huurbaken, 6, 10, "bg-highlight", "bg-highlight/35", "bg-highlight")}
-      ${timelineRow(tl.agent, 22, 39, "bg-[#cdd5d1]", "bg-border", "bg-[#cdd5d1]")}
+    ${ours ? `<div class="mt-6 flex items-center gap-3 px-1 text-[13px] text-muted-foreground"><span class="h-px flex-1 bg-border"></span><span class="max-w-[200px] text-center">${side.after}</span><span class="h-px flex-1 bg-border"></span></div>` : ""}
+  </div>`;
+};
+const timeline = `
+<section class="overflow-hidden bg-muted py-[120px]">
+  ${container(`
+  <div class="grid grid-cols-12 gap-6">
+    <div class="relative col-span-5 pt-24">
+      <p class="font-heading text-[20px] font-medium text-muted-foreground">${tl.eyebrow}</p>
+      <h2 class="mt-2 font-heading text-[56px] font-semibold leading-[1.02] tracking-[-0.025em] text-heading">${tl.title}</h2>
+      <p class="mt-5 max-w-[420px] text-[17px] text-foreground">${tl.intro}</p>
+      ${btn("request-an-offer.html", m.OfferStart.submit, "mt-8")}
+      <figure class="absolute top-[480px] left-[90px] w-[280px] -rotate-[4deg] rounded-[6px] border border-border bg-background p-3 pb-4">
+        <img src="${img("buy-apartment")}" alt="" class="aspect-[4/3] w-full rounded-[3px] object-cover">
+        <figcaption class="mt-3 px-1 text-[14px] leading-snug text-heading">${tl.photoCaption}</figcaption>
+      </figure>
+    </div>
+    <div class="col-span-7 grid grid-cols-2">
+      ${column(tl.huurbaken, "huurbaken", `<img src="../brand/logo.svg" alt="${tl.huurbaken.label}" class="h-6 w-auto"><span class="ml-auto rounded-full bg-highlight px-2.5 py-1 text-[12px] font-semibold text-heading">${tl.huurbaken.total}</span>`)}
+      ${column(tl.agent, "agent", `<span class="font-heading text-[20px] font-medium text-muted-foreground">${tl.agent.label}</span>`)}
     </div>
   </div>
-  ${note(tl.note, "mt-6 max-w-[760px]")}`,
-  { tone: "muted" },
-);
+  ${note(tl.note, "mt-10 max-w-[760px]")}`)}
+</section>`;
 
 const tn = m.Tenants;
 const tenants = section(`

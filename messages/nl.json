@@ -173,7 +173,8 @@
         "visit": "Bezoek en bindend bod: 1 tot 2 weken",
         "draft": "Conceptcontract en 14 dagen bedenktijd: 2 weken",
         "payment": "Notaris tot betaling: 3 tot 6 weken"
-      }
+      },
+      "after": "Verkocht. Via een makelaar wordt de woning dan nog aangeboden."
     },
     "agent": {
       "label": "Verkopen via een makelaar",
@@ -186,7 +187,9 @@
       }
     },
     "weeks": "{count, plural, one {# week} other {# weken}}",
-    "note": "Schatting, op basis van gebruikelijke verkopen van verhuurde woningen in Duitsland. Een erfenis, meerdere eigenaren of een ontbrekend energielabel kunnen bij beide routes tijd kosten."
+    "note": "Schatting, op basis van gebruikelijke verkopen van verhuurde woningen in Duitsland. Een erfenis, meerdere eigenaren of een ontbrekend energielabel kunnen bij beide routes tijd kosten.",
+    "paid": "Geld op uw rekening",
+    "photoCaption": "Krefeld, 6 woningen: van eerste gesprek tot notaris in 8 weken"
   },
   "Tenants": {
     "eyebrow": "Uw huurders",

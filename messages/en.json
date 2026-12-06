@@ -173,7 +173,8 @@
         "visit": "Visit and binding offer: 1 to 2 weeks",
         "draft": "Draft contract and 14-day review: 2 weeks",
         "payment": "Notary to payment: 3 to 6 weeks"
-      }
+      },
+      "after": "Sold. Through an agent, the sale is still being marketed."
     },
     "agent": {
       "label": "Selling through an agent",
@@ -186,7 +187,9 @@
       }
     },
     "weeks": "{count, plural, one {# week} other {# weeks}}",
-    "note": "Estimate, based on typical sales of tenanted residential property in Germany. Inheritances, several owners or a missing energy certificate can add time to either route."
+    "note": "Estimate, based on typical sales of tenanted residential property in Germany. Inheritances, several owners or a missing energy certificate can add time to either route.",
+    "paid": "Money in your account",
+    "photoCaption": "Krefeld, 6 flats: from first call to notary in 8 weeks"
   },
   "Tenants": {
     "eyebrow": "Your tenants",
