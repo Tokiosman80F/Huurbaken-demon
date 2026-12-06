@@ -282,3 +282,12 @@
 @media (prefers-reduced-motion: reduce) {
   .hb-p { animation: none; }
 }
+
+/* Night sky in the hero scenes: only in dark mode, stars twinkle. */
+.hb-night { display: none; }
+:root[data-theme="dark"] .hb-night { display: inline; }
+.hb-star { animation: hb-twinkle 3s ease-in-out infinite; }
+@keyframes hb-twinkle { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) {
+  .hb-star { animation: none; }
+}
